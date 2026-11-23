@@ -1,0 +1,7 @@
+.env
+.env.txt
+.env.local
+__pycache__/
+*.pyc
+.venv/
+state/segcache/

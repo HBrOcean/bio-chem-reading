@@ -1,0 +1,54 @@
+name: weekly-paper-reading
+on:
+  schedule:
+    - cron: '30 1 * * *'   # 错开整点排队高峰；GitHub cron 到点可能延迟几分钟，属正常
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Run pipeline
+        env:
+          ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
+        run: |
+          python scripts/pipeline.py --subject bio
+          python scripts/pipeline.py --subject chem
+      - name: Commit output
+        run: |
+          git config user.name "reading-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/ terms/ state/
+          git commit -m "daily reading $(date +%F)" || echo "no change"
+          git push
+
+  # 失败通知：手机上装 Bark（iOS）或用 Server酱（微信），在仓库 Secrets 里配一个即可。
+  # 都不配则静默跳过，不影响运行。
+  notify:
+    needs: [build]
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Push failure notification
+        env:
+          BARK_URL: ${{ secrets.BARK_URL }}          # 形如 https://api.day.app/你的key
+          SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}  # Server酱 SendKey
+        run: |
+          TITLE="精读流水线失败"
+          BODY="日期 $(date +%F)，查看日志: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if [ -n "$BARK_URL" ]; then
+            curl -s -X POST "$BARK_URL/push" -H 'Content-Type: application/json' \
+              -d "{\"title\":\"$TITLE\",\"body\":\"$BODY\",\"group\":\"biochem\"}" && echo "Bark 已推送"
+          fi
+          if [ -n "$SERVERCHAN_KEY" ]; then
+            curl -s "https://sctapi.ftqq.com/$SERVERCHAN_KEY.send" \
+              --data-urlencode "title=$TITLE" --data-urlencode "desp=$BODY" && echo "Server酱 已推送"
+          fi
+          if [ -z "$BARK_URL" ] && [ -z "$SERVERCHAN_KEY" ]; then
+            echo "未配置通知渠道（可选）：仓库 Settings → Secrets → 添加 BARK_URL 或 SERVERCHAN_KEY"
+          fi

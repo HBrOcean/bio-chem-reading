@@ -1,0 +1,28 @@
+# 你自己的术语对照表 —— 这是整个系统里"越用越准"的关键
+#
+# 用法：模型每次翻译前会先读这里，遇到这些术语强制用你指定的译法。
+# 你在读的时候发现某个词被翻错了，就加一行，下次自动生效。
+# 这是唯一能让免费模型的输出质量"长成你的形状"的机制。
+
+# 格式：英文（小写即可）: 中文
+glossary:
+  phosphofructokinase-1: 磷酸果糖激酶-1
+  allosteric inhibition: 别构抑制
+  energy charge: 能荷
+  oxidative phosphorylation: 氧化磷酸化
+  substrate-level phosphorylation: 底物水平磷酸化
+  electron transport chain: 电子传递链
+  chemiosmosis: 化学渗透
+  nucleophilic substitution: 亲核取代
+  electrophile: 亲电试剂
+  nucleophile: 亲核试剂
+  stereocenter: 手性中心
+  enantiomer: 对映体
+  diastereomer: 非对映体
+  racemization: 外消旋化
+  Nernst equation: 能斯特方程
+  standard electrode potential: 标准电极电势
+  overpotential: 过电位
+  turnover number: 转换数
+  Michaelis constant: 米氏常数
+  cooperativity: 协同效应

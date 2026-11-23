@@ -1,0 +1,231 @@
+# 生物 / 化学竞赛考纲 → 文献检索清单
+# ────────────────────────────────────────────────
+# 字段说明：
+#   name      模块名（对应你的考纲）
+#   subject   bio / chem
+#   query     Europe PMC 检索式
+#   provider  review   = 研究综述（知识密度最高，主力）
+#             teaching = 教学期刊（讲清概念，适合教材型考点）
+#             both     = 两者都收
+#   max       本主题最多出几篇
+#
+# 每天按日期轮值取 1 个生物 + 1 个化学，轮完一圈自动循环。
+
+topics:
+  # ══════════ 生物（13 个模块）══════════
+  - name: "生物化学·酶与蛋白质"
+    subject: bio
+    query: "enzyme kinetics allosteric regulation protein structure"
+    provider: review
+    max: 1
+
+  - name: "分子生物学·复制转录翻译"
+    subject: bio
+    query: "DNA replication transcription translation mechanism"
+    provider: review
+    max: 1
+
+  - name: "分子生物学·基因表达调控"
+    subject: bio
+    query: "operon gene regulation epigenetics histone methylation"
+    provider: review
+    max: 1
+
+  - name: "细胞生物学·膜与信号转导"
+    subject: bio
+    query: "membrane transport signal transduction receptor kinase"
+    provider: review
+    max: 1
+
+  - name: "细胞生物学·细胞器与骨架"
+    subject: bio
+    query: "organelle function cytoskeleton microtubule"
+    provider: review
+    max: 1
+
+  - name: "微生物学·结构与代谢多样性"
+    subject: bio
+    query: "bacteria archaea cell wall metabolic diversity"
+    provider: review
+    max: 1
+
+  - name: "微生物学·病毒与噬菌体"
+    subject: bio
+    query: "bacteriophage lysogeny lytic cycle virus"
+    provider: review
+    max: 1
+
+  - name: "植物学·组织与器官解剖"
+    subject: bio
+    query: "plant tissue vascular bundle root stem leaf anatomy"
+    provider: teaching
+    max: 1
+
+  - name: "植物学·分类与系统发育"
+    subject: bio
+    query: "plant phylogeny classification bryophyte fern angiosperm"
+    provider: teaching
+    max: 1
+
+  - name: "植物生理·光合与水分"
+    subject: bio
+    query: "photosynthesis C4 CAM photorespiration water potential"
+    provider: review
+    max: 1
+
+  - name: "植物生理·激素与发育"
+    subject: bio
+    query: "plant hormone auxin gibberellin ABA ethylene signaling"
+    provider: review
+    max: 1
+
+  - name: "动物学·体制与比较解剖"
+    subject: bio
+    query: "invertebrate vertebrate comparative anatomy morphology"
+    provider: teaching
+    max: 1
+
+  - name: "动物生理·神经与内分泌"
+    subject: bio
+    query: "action potential Hodgkin-Huxley synapse hormone feedback"
+    provider: review
+    max: 1
+
+  - name: "动物生理·免疫"
+    subject: bio
+    query: "humoral cellular immunity antibody structure"
+    provider: review
+    max: 1
+
+  - name: "生态学·种群与群落"
+    subject: bio
+    query: "population growth logistic life table community succession"
+    provider: review
+    max: 1
+
+  - name: "生态学·生态系统与保护"
+    subject: bio
+    query: "ecosystem energy flow nutrient cycling biodiversity"
+    provider: review
+    max: 1
+
+  - name: "动物行为学"
+    subject: bio
+    query: "animal behavior ethology imprinting foraging"
+    provider: review
+    max: 1
+
+  - name: "遗传学·连锁交换与群体"
+    subject: bio
+    query: "genetic linkage crossing over Hardy-Weinberg population"
+    provider: review
+    max: 1
+
+  - name: "演化生物学"
+    subject: bio
+    query: "speciation reproductive isolation natural selection phylogeny"
+    provider: review
+    max: 1
+
+  - name: "生物信息学·比对与建树"
+    subject: bio
+    query: "sequence alignment phylogenetic tree BLAST"
+    provider: review
+    max: 1
+
+  # ══════════ 化学（16 个模块）══════════
+  - name: "物理化学·热力学与平衡"
+    subject: chem
+    query: "thermodynamics Gibbs free energy chemical equilibrium"
+    provider: review
+    max: 1
+
+  - name: "物理化学·电化学与动力学"
+    subject: chem
+    query: "Nernst equation electrode potential reaction kinetics"
+    provider: review
+    max: 1
+
+  - name: "原子结构与周期律"
+    subject: chem
+    query: "electron configuration periodic trends ionization energy"
+    provider: teaching
+    max: 1
+
+  - name: "化学键与分子结构"
+    subject: chem
+    query: "chemical bonding VSEPR hybridization molecular orbital"
+    provider: teaching
+    max: 1
+
+  - name: "晶体结构"
+    subject: chem
+    query: "crystal structure unit cell lattice packing"
+    provider: teaching
+    max: 1
+
+  - name: "配位化学"
+    subject: chem
+    query: "coordination complex crystal field ligand"
+    provider: review
+    max: 1
+
+  - name: "元素化学"
+    subject: chem
+    query: "main group element chemistry halogen nitrogen sulfur"
+    provider: teaching
+    max: 1
+
+  - name: "分析化学·容量与误差"
+    subject: chem
+    query: "titration analytical chemistry error standardization"
+    provider: teaching
+    max: 1
+
+  - name: "有机化学·机理与立体化学"
+    subject: chem
+    query: "nucleophilic substitution chirality stereochemistry mechanism"
+    provider: review
+    max: 1
+
+  - name: "有机化学·合成与波谱"
+    subject: chem
+    query: "retrosynthesis total synthesis NMR structure elucidation"
+    provider: review
+    max: 1
+
+  - name: "反应机理·催化"
+    subject: chem
+    query: "reaction mechanism catalysis rate determining step"
+    provider: review
+    max: 1
+
+  - name: "高分子化学"
+    subject: chem
+    query: "polymer synthesis block copolymer micelle"
+    provider: review
+    max: 1
+
+  - name: "生物有机化学"
+    subject: chem
+    query: "carbohydrate amino acid nucleic acid chemistry"
+    provider: review
+    max: 1
+
+  - name: "超分子化学"
+    subject: chem
+    query: "supramolecular host-guest hydrogen bonding"
+    provider: review
+    max: 1
+
+  - name: "药物与材料化学"
+    subject: chem
+    query: "drug delivery micelle lithium-ion battery cathode"
+    provider: review
+    max: 1
+
+  - name: "环境化学与绿色化学"
+    subject: chem
+    query: "CO2 capture green chemistry sustainable"
+    provider: review
+    max: 1
