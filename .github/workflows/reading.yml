@@ -1,4 +1,6 @@
 name: weekly-paper-reading
+permissions:
+  contents: write
 on:
   schedule:
     - cron: '30 1 * * *'   # 错开整点排队高峰；GitHub cron 到点可能延迟几分钟，属正常
