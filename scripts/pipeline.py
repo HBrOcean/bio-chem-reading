@@ -585,7 +585,6 @@ def build_paper_md(
             lines += [f"### {sec}", ""]
             last_sec = sec
         lines.append("> **原文**：" + text)
-        lines.append("")
         if res:
             lines.append("> **译文**：" + res.get("zh", "（缺）"))
             if res.get("suspect"):
@@ -632,6 +631,7 @@ h3{{font-size:16px;margin:22px 0 8px;color:var(--dim)}}
 .zh{{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}}
 .tag{{display:block;margin:6px 0;font-size:14px;line-height:1.6;padding-left:2px}}
 .t{{color:#0b5cad}} .w{{color:#8a4b00}} .c{{color:#0a7a4a}}
+.warn{{color:#b45309;background:#fef3c7;border-radius:6px;padding:4px 8px}}
 figure{{margin:16px 0;text-align:center}}
 figure img{{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}}
 figcaption{{font-size:12.5px;color:var(--dim);margin-top:6px;text-align:left}}
@@ -647,20 +647,35 @@ def split_marker(body: str, marker: str = "：") -> str:
     return body.split(marker, 1)[1] if marker in body else body
 
 
+def inline_md(s: str) -> str:
+    """轻量行内 Markdown：`code`、**粗体**、*斜体*。先转义再替换，避免注入。"""
+    s = html.escape(s, quote=False)
+    s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
+    s = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", s)
+    s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<i>\1</i>", s)
+    return s
+
+
 def md_to_html(md_lines: list[str], title: str) -> str:
-    """极简 Markdown -> HTML（只处理本篇用到的语法），并把 > 引用块转成卡片。"""
+    """极简 Markdown -> HTML（只处理本篇用到的语法），并把 > 引用块转成卡片。
+
+    坑：build_paper_md 会输出裸 ">" 行（引用块续行），若当普通文本处理，
+    页面上每个段落卡之间都会漏出一个多余的 ">" 字符。
+    """
     out, in_quote = [], False
     for ln in md_lines:
         s = ln.rstrip()
-        if s.startswith("> "):
-            body = s[2:]
+        if s.startswith("> ") or s == ">":
+            body = s[2:] if len(s) > 1 else ""
             if not in_quote:
                 out.append('<div class="para">')
                 in_quote = True
+            if not body.strip() or body.strip() == ">":
+                continue                      # 裸 ">" / 空引用行：卡片继续，不输出任何内容
             if body.startswith("**原文**"):
-                out.append(f'<div class="en">{html.escape(split_marker(body))}</div>')
+                out.append(f'<div class="en">{inline_md(split_marker(body))}</div>')
             elif body.startswith("**译文**"):
-                out.append(f'<div class="zh">{html.escape(split_marker(body))}</div>')
+                out.append(f'<div class="zh">{inline_md(split_marker(body))}</div>')
             elif body.startswith("🎧"):
                 m2 = re.search(r"\(([^)]+\.mp3)\)", body)
                 if m2:
@@ -669,17 +684,17 @@ def md_to_html(md_lines: list[str], title: str) -> str:
                         f'src="{html.escape(m2.group(1))}"></audio></span>'
                     )
                 else:
-                    out.append(f'<span class="tag">{html.escape(body)}</span>')
+                    out.append(f'<span class="tag">{inline_md(body)}</span>')
             elif body.startswith("🔬"):
-                out.append(f'<span class="tag t">{html.escape(body)}</span>')
+                out.append(f'<span class="tag t">{inline_md(body)}</span>')
             elif body.startswith("⭐"):
-                out.append(f'<span class="tag w">{html.escape(body)}</span>')
+                out.append(f'<span class="tag w">{inline_md(body)}</span>')
             elif body.startswith("📐"):
-                out.append(f'<span class="tag c">{html.escape(body)}</span>')
-            elif body.strip() == ">":
-                pass
+                out.append(f'<span class="tag c">{inline_md(body)}</span>')
+            elif body.startswith("⚠️"):
+                out.append(f'<span class="tag warn">{inline_md(body)}</span>')
             else:
-                out.append(f'<span class="tag">{html.escape(body)}</span>')
+                out.append(f'<span class="tag">{inline_md(body)}</span>')
         else:
             if in_quote:
                 out.append("</div>")
@@ -688,16 +703,20 @@ def md_to_html(md_lines: list[str], title: str) -> str:
             if m:
                 out.append(
                     f'<figure><img src="{html.escape(m.group(2))}" alt="figure" '
-                    f'style="max-width:100%;height:auto"><figcaption>{html.escape(m.group(1))}</figcaption></figure>'
+                    f'style="max-width:100%;height:auto"><figcaption>{inline_md(m.group(1))}</figcaption></figure>'
                 )
             elif s.startswith("## "):
-                out.append(f"<h2>{html.escape(s[3:])}</h2>")
+                out.append(f"<h2>{inline_md(s[3:])}</h2>")
             elif s.startswith("### "):
-                out.append(f"<h3>{html.escape(s[4:])}</h3>")
+                out.append(f"<h3>{inline_md(s[4:])}</h3>")
+            elif s.startswith("# "):
+                out.append(f"<h1>{inline_md(s[2:])}</h1>")
+            elif s.strip() == "---":
+                out.append("<hr>")
             elif s.startswith("> "):
                 pass
             elif s.strip():
-                out.append(html.escape(s.strip()))
+                out.append(inline_md(s.strip()))
     if in_quote:
         out.append("</div>")
     return HTML_TPL.format(title=html.escape(title), body="\n".join(out))
@@ -1039,7 +1058,9 @@ def build_weekly_docx(out_dir: Path, today: str, subject: str | None) -> bool:
 
     def add_note_line(body: str, color) -> None:
         para = doc.add_paragraph()
-        clean = re.sub(r"\*\*|\*", "", body).replace("｜考纲：", "（考纲：") + "）"
+        clean = re.sub(r"\*\*|\*", "", body)
+        if "｜考纲：" in clean:            # 只有术语行带考纲，才补右括号（避免每行多出一个孤立"）"）
+            clean = clean.replace("｜考纲：", "（考纲：") + "）"
         run = para.add_run(clean)
         set_font(run, size=9.5, color=color)
         para.paragraph_format.space_after = Pt(2)
@@ -1191,6 +1212,8 @@ def main() -> None:
         topics = matched
         print(f"指定主题：{topics[0].get('name')}")
     elif args.only is not None:
+        if not 0 <= args.only < len(topics):
+            sys.exit(f"--only {args.only} 超出范围：共 {len(topics)} 个主题（0 ~ {len(topics)-1}）")
         topics = [topics[args.only]]
     elif not args.all and len(topics) > 1:
         # 每日轮值：按年内第几天取模，每天自动换一个方向，轮完一圈再循环
@@ -1248,7 +1271,8 @@ def main() -> None:
             papers = papers[:1]
         seen |= {p.title for p in papers}
         seen = sorted(seen)[-500:]           # 只留最近 500 条，防止无限膨胀
-        json.dump(seen, open(seen_path, "w", encoding="utf-8"), ensure_ascii=False)
+        if not args.dry_run:                 # dry-run 不写已读记录，否则正式跑会跳过这些论文
+            json.dump(seen, open(seen_path, "w", encoding="utf-8"), ensure_ascii=False)
         series_hist = load_series(state_dir, topic_name)
         series_line = build_series_line(series_hist, topic_name)
         if series_line:
@@ -1344,7 +1368,8 @@ def main() -> None:
                 zh_audio_parts.append(res.get("zh", ""))
             series_top = [tt.get("en", "") for _, _, res in results if res
                           for tt in res.get("terms", [])][:3]
-            record_series(state_dir, topic_name, now, p.title, series_top)
+            if not args.dry_run:
+                record_series(state_dir, topic_name, now, p.title, series_top)
 
     if used_papers == 0:
         print("\n没有产出新精读，跳过后续步骤")
@@ -1374,54 +1399,93 @@ def main() -> None:
                 md_to_html(md_text.splitlines(), page_title), encoding="utf-8"
             )
 
-    # ---- 索引（posts.json / index.html，链接带 archive 相对路径）----
-    import html as _html
-    posts_path = root_out / "posts.json"
-    try:
-        posts = json.load(open(posts_path, encoding="utf-8"))
-    except Exception:
-        posts = []
-    first_title = first_paper_title
-    posts.append({
-        "date": now,
-        "subject": args.subject or "all",
-        "topic": str(topics[0].get("name") or ""),
-        "title": first_title or f"{args.subject or 'reading'} {now}",
-        "file": f"{rel_dir}/{prefix}.html",
-        "md": f"{rel_dir}/{prefix}.md",
-        "audio": audio_rel,
-        "terms": len(all_rows),
-    })
-    posts = sorted(posts, key=lambda x: x["date"], reverse=True)[:400]
-    json.dump(posts, open(posts_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # ---- 索引（posts.json / index.html）：dry-run 只出预览页，不动聚合产物 ----
+    if not args.dry_run:
+        import html as _html
+        posts_path = root_out / "posts.json"
+        try:
+            posts = json.load(open(posts_path, encoding="utf-8"))
+        except Exception:
+            posts = []
+        # 同一天同一学科重跑：覆盖旧条目而不是追加，避免索引出现重复文章
+        subj_key = args.subject or "all"
+        posts = [p for p in posts
+                 if not (p.get("date") == now and p.get("subject") == subj_key)]
+        posts.append({
+            "date": now,
+            "subject": subj_key,
+            "topic": str(topics[0].get("name") or ""),
+            "title": first_paper_title or f"{args.subject or 'reading'} {now}",
+            "file": f"{rel_dir}/{prefix}.html",
+            "md": f"{rel_dir}/{prefix}.md",
+            "audio": audio_rel,
+            "terms": len(all_rows),
+        })
+        posts = sorted(posts, key=lambda x: x["date"], reverse=True)[:400]
+        json.dump(posts, open(posts_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-    items = []
-    for it in posts:
-        badge = "🧬" if it["subject"] == "bio" else ("⚗️" if it["subject"] == "chem" else "📄")
-        items.append(
-            f'<li>{it["date"]} {badge} '
-            f'<a href="{_html.escape(it["file"])}">{_html.escape(it["title"][:60])}</a>'
-            f' <span style="color:#888">{it["terms"]} 张卡片</span></li>'
-        )
-    index = (
-        '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-        '<title>每日精读 · 文章列表</title>'
-        '<body style="font:16px/1.7 -apple-system,PingFang SC,Microsoft YaHei;max-width:820px;margin:0 auto;padding:20px">'
-        '<h1>每日精读 · 文章列表</h1>'
-        '<p style="color:#666">每天一篇生物 + 一篇化学，自动生成。'
-        '<a href="coverage.md">考纲覆盖地图</a> ｜ <a href="terms-master.md">累积术语册</a></p>'
-        "<ul>" + "".join(items) + "</ul>"
-        "</body>"
-    )
-    (root_out / "index.html").write_text(index, encoding="utf-8")
+        badges = {"bio": "🧬 生物", "chem": "⚗️ 化学"}
+        cards = []
+        for it in posts:
+            badge = badges.get(it.get("subject"), "📄 精读")
+            audio = (f'<a href="{_html.escape(str(it["audio"]))}">🎧 听朗读</a>'
+                     if it.get("audio") else "")
+            md_link = (f'· <a href="{_html.escape(str(it.get("md")))}" download>Markdown</a>'
+                       if it.get("md") else "")
+            cards.append(
+                f'<li><div class="top"><span class="b">{badge}</span>'
+                f'<span class="tp">{_html.escape(str(it.get("topic") or ""))}</span>'
+                f'<span class="d">{_html.escape(str(it.get("date") or ""))}</span></div>'
+                f'<a class="ti" href="{_html.escape(str(it.get("file") or ""))}">'
+                f'{_html.escape(str(it.get("title") or "")[:80])}</a>'
+                f'<div class="m">{it.get("terms", 0)} 张卡片 ｜ {audio} {md_link}</div></li>'
+            )
+        n_terms = sum(p.get("terms", 0) for p in posts)
+        n_audio = sum(1 for p in posts if p.get("audio"))
+        index = f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日精读 · 文章列表</title><style>
+:root{{--fg:#1f2328;--dim:#656d76;--line:#e5e7eb;--bg:#fbfaf8}}
+*{{box-sizing:border-box}}
+body{{margin:0;padding:24px 14px 60px;background:var(--bg);color:var(--fg);
+font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:760px;margin:0 auto}}
+h1{{font-size:22px;margin:0 0 4px}}
+.sub{{color:var(--dim);font-size:14px;margin:0 0 14px}}
+.sub a{{color:#0d6efd;text-decoration:none;margin-right:10px}}
+.stats{{display:flex;gap:10px;margin:0 0 18px}}
+.stats div{{flex:1;background:#fff;border:1px solid var(--line);border-radius:10px;
+padding:10px 12px;text-align:center}}
+.stats b{{font-size:20px;display:block}}
+.stats span{{font-size:12px;color:var(--dim)}}
+ul{{list-style:none;padding:0;margin:0}}
+li{{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}}
+.top{{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--dim);margin-bottom:4px}}
+.b{{background:#eef4ff;border-radius:99px;padding:1px 8px;color:#0b5cad}}
+.tp{{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+.ti{{display:block;color:var(--fg);text-decoration:none;font-weight:600;font-size:15px;line-height:1.5}}
+.ti:hover{{color:#0d6efd}}
+.m{{font-size:12.5px;color:var(--dim);margin-top:6px}}
+.m a{{color:#0d6efd;text-decoration:none;margin-right:8px}}
+</style></head><body>
+<h1>每日精读 · 文章列表</h1>
+<p class="sub">每天自动精读一篇生物 + 一篇化学。<a href="coverage.md">考纲覆盖地图</a>
+<a href="terms-master.md">累积术语册</a><a href="anki-extra.tsv" download>Anki 生词卡</a></p>
+<div class="stats">
+<div><b>{len(posts)}</b><span>文章</span></div>
+<div><b>{n_terms}</b><span>术语/词汇卡</span></div>
+<div><b>{n_audio}</b><span>语音朗读</span></div>
+</div>
+<ul>{''.join(cards)}</ul>
+</body></html>"""
+        (root_out / "index.html").write_text(index, encoding="utf-8")
 
-    # ---- 单日卡片 CSV ----
-    terms_dir = Path(args.terms) / month
-    terms_dir.mkdir(parents=True, exist_ok=True)
-    with open(terms_dir / f"terms-{prefix}.csv", "w", newline="", encoding="utf-8-sig") as f:
-        w = csv.writer(f)
-        w.writerow(["术语", "中文", "解释/例句", "出处", "考纲"])
-        w.writerows(all_rows)
+        # ---- 单日卡片 CSV ----
+        terms_dir = Path(args.terms) / month
+        terms_dir.mkdir(parents=True, exist_ok=True)
+        with open(terms_dir / f"terms-{prefix}.csv", "w", newline="", encoding="utf-8-sig") as f:
+            w = csv.writer(f)
+            w.writerow(["术语", "中文", "解释/例句", "出处", "考纲"])
+            w.writerows(all_rows)
 
     # ---- 学习闭环（dry-run 不写）----
     if not args.dry_run:
