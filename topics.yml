@@ -12,16 +12,34 @@
 # 每天按日期轮值取 1 个生物 + 1 个化学，轮完一圈自动循环。
 
 topics:
-  # ══════════ 生物（13 个模块）══════════
-  - name: "生物化学·酶与蛋白质"
+  # ══════════ 生物（25 个模块，对应考纲 13 大区）══════════
+  - name: "生物化学·氨基酸与蛋白质"
     subject: bio
-    query: "enzyme kinetics allosteric regulation protein structure"
+    query: "amino acid protein structure denaturation UV absorption"
+    provider: review
+    max: 1
+
+  - name: "生物化学·酶与米氏动力学"
+    subject: bio
+    query: "enzyme kinetics allosteric regulation Michaelis inhibition coenzyme"
+    provider: review
+    max: 1
+
+  - name: "生物化学·代谢与生物能学"
+    subject: bio
+    query: "glycolysis citric acid cycle oxidative phosphorylation ATP"
+    provider: review
+    max: 1
+
+  - name: "生物化学·代谢联系与调控"
+    subject: bio
+    query: "metabolic pathway integration regulation lipid amino acid metabolism"
     provider: review
     max: 1
 
   - name: "分子生物学·复制转录翻译"
     subject: bio
-    query: "DNA replication transcription translation mechanism"
+    query: "DNA replication transcription translation mechanism genetic code"
     provider: review
     max: 1
 
@@ -31,21 +49,33 @@ topics:
     provider: review
     max: 1
 
+  - name: "分子生物学·基因工程与CRISPR"
+    subject: bio
+    query: "CRISPR gene editing PCR plasmid vector cloning"
+    provider: review
+    max: 1
+
   - name: "细胞生物学·膜与信号转导"
     subject: bio
-    query: "membrane transport signal transduction receptor kinase"
+    query: "membrane transport signal transduction GPCR second messenger"
     provider: review
     max: 1
 
   - name: "细胞生物学·细胞器与骨架"
     subject: bio
-    query: "organelle function cytoskeleton microtubule"
+    query: "organelle mitochondria chloroplast cytoskeleton microtubule"
     provider: review
     max: 1
 
-  - name: "微生物学·结构与代谢多样性"
+  - name: "细胞生物学·细胞周期与死亡"
     subject: bio
-    query: "bacteria archaea cell wall metabolic diversity"
+    query: "cell cycle checkpoint mitosis meiosis apoptosis autophagy"
+    provider: review
+    max: 1
+
+  - name: "微生物学·原核结构与代谢"
+    subject: bio
+    query: "bacteria archaea gram stain cell wall metabolic diversity"
     provider: review
     max: 1
 
@@ -57,14 +87,14 @@ topics:
 
   - name: "植物学·组织与器官解剖"
     subject: bio
-    query: "plant tissue vascular bundle root stem leaf anatomy"
-    provider: teaching
+    query: "plant anatomy root stem leaf vascular tissue"
+    provider: both
     max: 1
 
   - name: "植物学·分类与系统发育"
     subject: bio
-    query: "plant phylogeny classification bryophyte fern angiosperm"
-    provider: teaching
+    query: "plant phylogeny classification evolution bryophyte angiosperm"
+    provider: both
     max: 1
 
   - name: "植物生理·光合与水分"
@@ -81,13 +111,19 @@ topics:
 
   - name: "动物学·体制与比较解剖"
     subject: bio
-    query: "invertebrate vertebrate comparative anatomy morphology"
-    provider: teaching
+    query: "animal morphology comparative anatomy invertebrate vertebrate"
+    provider: both
     max: 1
 
   - name: "动物生理·神经与内分泌"
     subject: bio
     query: "action potential Hodgkin-Huxley synapse hormone feedback"
+    provider: review
+    max: 1
+
+  - name: "动物生理·循环呼吸排泄"
+    subject: bio
+    query: "cardiovascular respiratory renal nephron digestion physiology"
     provider: review
     max: 1
 
@@ -99,13 +135,13 @@ topics:
 
   - name: "生态学·种群与群落"
     subject: bio
-    query: "population growth logistic life table community succession"
+    query: "population growth logistic life table community succession niche"
     provider: review
     max: 1
 
   - name: "生态学·生态系统与保护"
     subject: bio
-    query: "ecosystem energy flow nutrient cycling biodiversity"
+    query: "ecosystem energy flow nutrient cycling biodiversity conservation"
     provider: review
     max: 1
 
@@ -115,9 +151,15 @@ topics:
     provider: review
     max: 1
 
+  - name: "遗传学·孟德尔定律与变异"
+    subject: bio
+    query: "Mendelian inheritance gene interaction chromosomal mutation genetic disease"
+    provider: review
+    max: 1
+
   - name: "遗传学·连锁交换与群体"
     subject: bio
-    query: "genetic linkage crossing over Hardy-Weinberg population"
+    query: "genetic linkage crossing over Hardy-Weinberg population genetics"
     provider: review
     max: 1
 
@@ -129,15 +171,21 @@ topics:
 
   - name: "生物信息学·比对与建树"
     subject: bio
-    query: "sequence alignment phylogenetic tree BLAST"
+    query: "sequence alignment phylogenetic tree BLAST primer genomics"
     provider: review
     max: 1
 
-  # ══════════ 化学（16 个模块）══════════
+  # ══════════ 化学（18 个模块，对应考纲 16 大区）══════════
   - name: "物理化学·热力学与平衡"
     subject: chem
     query: "thermodynamics Gibbs free energy chemical equilibrium"
     provider: review
+    max: 1
+
+  - name: "物理化学·气体溶液与核化学"
+    subject: chem
+    query: "ideal gas law chemistry education"
+    provider: both
     max: 1
 
   - name: "物理化学·电化学与动力学"
@@ -148,20 +196,20 @@ topics:
 
   - name: "原子结构与周期律"
     subject: chem
-    query: "electron configuration periodic trends ionization energy"
-    provider: teaching
+    query: "electron configuration periodic table trends atomic structure"
+    provider: both
     max: 1
 
   - name: "化学键与分子结构"
     subject: chem
-    query: "chemical bonding VSEPR hybridization molecular orbital"
-    provider: teaching
+    query: "chemical bonding VSEPR hybridization molecular structure"
+    provider: both
     max: 1
 
   - name: "晶体结构"
     subject: chem
     query: "crystal structure unit cell lattice packing"
-    provider: teaching
+    provider: both
     max: 1
 
   - name: "配位化学"
@@ -172,13 +220,19 @@ topics:
 
   - name: "元素化学"
     subject: chem
-    query: "main group element chemistry halogen nitrogen sulfur"
-    provider: teaching
+    query: "main group elements periodic table chemistry"
+    provider: both
     max: 1
 
   - name: "分析化学·容量与误差"
     subject: chem
-    query: "titration analytical chemistry error standardization"
+    query: "titration volumetric analysis acid-base indicator"
+    provider: both
+    max: 1
+
+  - name: "分析化学·仪器分析"
+    subject: chem
+    query: "spectrophotometry chromatography spectroscopy analysis"
     provider: teaching
     max: 1
 
@@ -194,9 +248,9 @@ topics:
     provider: review
     max: 1
 
-  - name: "反应机理·催化"
+  - name: "反应机理·电子效应与催化"
     subject: chem
-    query: "reaction mechanism catalysis rate determining step"
+    query: "reaction mechanism catalysis carbocation intermediate electronic effect"
     provider: review
     max: 1
 
@@ -218,9 +272,15 @@ topics:
     provider: review
     max: 1
 
-  - name: "药物与材料化学"
+  - name: "药物化学"
     subject: chem
-    query: "drug delivery micelle lithium-ion battery cathode"
+    query: "drug delivery controlled release prodrug anticancer"
+    provider: review
+    max: 1
+
+  - name: "材料化学"
+    subject: chem
+    query: "battery materials hydrogen storage quantum dots functional material"
     provider: review
     max: 1
 
@@ -228,4 +288,10 @@ topics:
     subject: chem
     query: "CO2 capture green chemistry sustainable"
     provider: review
+    max: 1
+
+  - name: "实验化学"
+    subject: chem
+    query: "laboratory experiment technique titration safety chemistry education"
+    provider: teaching
     max: 1

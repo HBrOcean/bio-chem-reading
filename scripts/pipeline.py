@@ -441,7 +441,7 @@ SYSTEM_PROMPT = """你是给中国高中生物/化学竞赛生做文献精读的
 
 规则：
 1. terms 只收真正的学科概念（酶名、通路名、化学机理、结构术语），每段 2~5 个，不要凑数。
-2. words 只收「高中认识但在此语境含义特殊」的词（如 yield 产率、charge 电荷、express 表达），每段 2~4 个。纯生僻词不收。
+2. words 收「高中及以上」词汇：常见高中词（如 by-product 副产物、algae 藻类、pigment 色素、drought 干旱、intensity 强度、potential 电位/势）和学术拓展词都要收；一词多义时必须给「该语境」的准确中文释义；每段 2~6 个。初中以下基础词（the/of/big/very 这类）不收。
 3. chunks 每段 0~2 个，没有就给空数组。
 4. 译文必须完整覆盖全段，不许省略、不许总结。
 5. 严格输出 JSON。"""
@@ -500,14 +500,15 @@ def translation_ok(en: str, zh: str) -> bool:
     return zh_density(en, zh) >= 0.45
 
 
-def call_llm(text: str, retries: int = 4) -> dict | None:
+def call_llm(text: str, retries: int = 4, system: str | None = None) -> dict | None:
     key = os.environ.get("ZHIPU_API_KEY", "").strip()
     if not key:
         return None
     payload = {
         "model": MODEL,
         "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT + GLOSSARY_BLOCK},
+            {"role": "system",
+             "content": system if system is not None else (SYSTEM_PROMPT + GLOSSARY_BLOCK)},
             {"role": "user", "content": text},
         ],
         "temperature": 0.3,
@@ -585,7 +586,6 @@ def build_paper_md(
             lines += [f"### {sec}", ""]
             last_sec = sec
         lines.append("> **原文**：" + text)
-        lines.append("")
         if res:
             lines.append("> **译文**：" + res.get("zh", "（缺）"))
             if res.get("suspect"):
@@ -632,6 +632,7 @@ h3{{font-size:16px;margin:22px 0 8px;color:var(--dim)}}
 .zh{{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}}
 .tag{{display:block;margin:6px 0;font-size:14px;line-height:1.6;padding-left:2px}}
 .t{{color:#0b5cad}} .w{{color:#8a4b00}} .c{{color:#0a7a4a}}
+.warn{{color:#b45309;background:#fef3c7;border-radius:6px;padding:4px 8px}}
 figure{{margin:16px 0;text-align:center}}
 figure img{{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}}
 figcaption{{font-size:12.5px;color:var(--dim);margin-top:6px;text-align:left}}
@@ -647,20 +648,35 @@ def split_marker(body: str, marker: str = "：") -> str:
     return body.split(marker, 1)[1] if marker in body else body
 
 
+def inline_md(s: str) -> str:
+    """轻量行内 Markdown：`code`、**粗体**、*斜体*。先转义再替换，避免注入。"""
+    s = html.escape(s, quote=False)
+    s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
+    s = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", s)
+    s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<i>\1</i>", s)
+    return s
+
+
 def md_to_html(md_lines: list[str], title: str) -> str:
-    """极简 Markdown -> HTML（只处理本篇用到的语法），并把 > 引用块转成卡片。"""
+    """极简 Markdown -> HTML（只处理本篇用到的语法），并把 > 引用块转成卡片。
+
+    坑：build_paper_md 会输出裸 ">" 行（引用块续行），若当普通文本处理，
+    页面上每个段落卡之间都会漏出一个多余的 ">" 字符。
+    """
     out, in_quote = [], False
     for ln in md_lines:
         s = ln.rstrip()
-        if s.startswith("> "):
-            body = s[2:]
+        if s.startswith("> ") or s == ">":
+            body = s[2:] if len(s) > 1 else ""
             if not in_quote:
                 out.append('<div class="para">')
                 in_quote = True
+            if not body.strip() or body.strip() == ">":
+                continue                      # 裸 ">" / 空引用行：卡片继续，不输出任何内容
             if body.startswith("**原文**"):
-                out.append(f'<div class="en">{html.escape(split_marker(body))}</div>')
+                out.append(f'<div class="en">{inline_md(split_marker(body))}</div>')
             elif body.startswith("**译文**"):
-                out.append(f'<div class="zh">{html.escape(split_marker(body))}</div>')
+                out.append(f'<div class="zh">{inline_md(split_marker(body))}</div>')
             elif body.startswith("🎧"):
                 m2 = re.search(r"\(([^)]+\.mp3)\)", body)
                 if m2:
@@ -669,17 +685,17 @@ def md_to_html(md_lines: list[str], title: str) -> str:
                         f'src="{html.escape(m2.group(1))}"></audio></span>'
                     )
                 else:
-                    out.append(f'<span class="tag">{html.escape(body)}</span>')
+                    out.append(f'<span class="tag">{inline_md(body)}</span>')
             elif body.startswith("🔬"):
-                out.append(f'<span class="tag t">{html.escape(body)}</span>')
+                out.append(f'<span class="tag t">{inline_md(body)}</span>')
             elif body.startswith("⭐"):
-                out.append(f'<span class="tag w">{html.escape(body)}</span>')
+                out.append(f'<span class="tag w">{inline_md(body)}</span>')
             elif body.startswith("📐"):
-                out.append(f'<span class="tag c">{html.escape(body)}</span>')
-            elif body.strip() == ">":
-                pass
+                out.append(f'<span class="tag c">{inline_md(body)}</span>')
+            elif body.startswith("⚠️"):
+                out.append(f'<span class="tag warn">{inline_md(body)}</span>')
             else:
-                out.append(f'<span class="tag">{html.escape(body)}</span>')
+                out.append(f'<span class="tag">{inline_md(body)}</span>')
         else:
             if in_quote:
                 out.append("</div>")
@@ -688,16 +704,20 @@ def md_to_html(md_lines: list[str], title: str) -> str:
             if m:
                 out.append(
                     f'<figure><img src="{html.escape(m.group(2))}" alt="figure" '
-                    f'style="max-width:100%;height:auto"><figcaption>{html.escape(m.group(1))}</figcaption></figure>'
+                    f'style="max-width:100%;height:auto"><figcaption>{inline_md(m.group(1))}</figcaption></figure>'
                 )
             elif s.startswith("## "):
-                out.append(f"<h2>{html.escape(s[3:])}</h2>")
+                out.append(f"<h2>{inline_md(s[3:])}</h2>")
             elif s.startswith("### "):
-                out.append(f"<h3>{html.escape(s[4:])}</h3>")
+                out.append(f"<h3>{inline_md(s[4:])}</h3>")
+            elif s.startswith("# "):
+                out.append(f"<h1>{inline_md(s[2:])}</h1>")
+            elif s.strip() == "---":
+                out.append("<hr>")
             elif s.startswith("> "):
                 pass
             elif s.strip():
-                out.append(html.escape(s.strip()))
+                out.append(inline_md(s.strip()))
     if in_quote:
         out.append("</div>")
     return HTML_TPL.format(title=html.escape(title), body="\n".join(out))
@@ -1039,7 +1059,9 @@ def build_weekly_docx(out_dir: Path, today: str, subject: str | None) -> bool:
 
     def add_note_line(body: str, color) -> None:
         para = doc.add_paragraph()
-        clean = re.sub(r"\*\*|\*", "", body).replace("｜考纲：", "（考纲：") + "）"
+        clean = re.sub(r"\*\*|\*", "", body)
+        if "｜考纲：" in clean:            # 只有术语行带考纲，才补右括号（避免每行多出一个孤立"）"）
+            clean = clean.replace("｜考纲：", "（考纲：") + "）"
         run = para.add_run(clean)
         set_font(run, size=9.5, color=color)
         para.paragraph_format.space_after = Pt(2)
@@ -1120,6 +1142,322 @@ def tts_zh(text: str, out_path: Path) -> bool:
 
 
 # ----------------------------------------------------------------------------
+# 六点五、竞赛风格出题 + 每篇 Word 文档
+# ----------------------------------------------------------------------------
+
+
+QUESTION_SYSTEM_PROMPT = """你是生物/化学竞赛教练，基于文献精读内容出课后练习题。
+
+【真题风格要点】
+{style}
+
+对给定文献概要，输出严格 JSON（不要任何解释、不要 markdown 代码块）：
+{{
+  "questions": [
+    {{"type": "单选", "difficulty": "基础", "syllabus": "考纲模块",
+      "q": "题干", "options": ["A. ", "B. ", "C. ", "D. "],
+      "answer": "B", "explain": "正确项推导过程 + 每个错误项错在哪"}}
+  ]
+}}
+
+规则：
+1. 出 4 道题：2 道单选 + 1 道多选（answer 写全部正确选项字母，如 "ABD"）+ 1 道简答（options 给空数组，answer 给要点文本）。
+2. 题干优先取材文献里的术语、机理与结论，模仿上面的真题风格；禁止编造真题出处。
+3. 每题标注难度（基础/进阶/竞赛）与考纲模块（参考概要里的主题模块）。
+4. 严格输出 JSON。"""
+
+
+def load_style(subject: str) -> str:
+    """读取真题风格库 questions/style-{subject}.md（省赛/联赛/国赛出题要点），缺失返回空串。"""
+    p = Path("questions") / f"style-{subject or 'bio'}.md"
+    try:
+        return p.read_text(encoding="utf-8")
+    except Exception:
+        return ""
+
+
+def make_questions(paper: Paper, results, subject: str, topic_name: str,
+                   state_dir: Path) -> list | None:
+    """基于本篇文献概要出 4 道竞赛风格练习题。
+
+    缓存在 state/qcache/（断点续跑不重复出题）。风格库来自 questions/style-*.md。
+    无 API Key 或出题失败返回 None，文档里只影响习题部分，不影响正文。
+    """
+    ident = re.sub(r"[^\w]", "_", (paper.doi or paper.pmcid or paper.title[:40]).strip())[:60]
+    cache = state_dir / "qcache" / f"{ident}.json"
+    if cache.exists():
+        try:
+            return json.loads(cache.read_text(encoding="utf-8")).get("questions") or None
+        except Exception:
+            pass
+    if not os.environ.get("ZHIPU_API_KEY", "").strip():
+        return None
+    secs, terms = [], []
+    for sec, _t, res in results:
+        if sec and (not secs or secs[-1] != sec):
+            secs.append(sec)
+        if res:
+            for t in res.get("terms", []):
+                en = (t.get("en") or "").strip()
+                if en:
+                    terms.append(f"{en} = {t.get('zh', '')}（{t.get('note', '')}）")
+    summary = (f"主题模块：{topic_name}\n标题：{paper.title}\n"
+               f"章节：{'、'.join(secs[:12]) or '—'}\n"
+               f"核心术语：{'；'.join(terms[:15]) or '—'}")
+    res = call_llm(summary, system=QUESTION_SYSTEM_PROMPT.format(style=load_style(subject)))
+    qs = res.get("questions") if isinstance(res, dict) else None
+    if qs:
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_text(json.dumps({"questions": qs}, ensure_ascii=False), encoding="utf-8")
+        print(f"    习题：{len(qs)} 道（仿竞赛风格）")
+        return qs
+    print("    习题生成失败（不影响正文）")
+    return None
+
+
+def _set_docx_font(run, cn: str = "宋体", en: str = "Times New Roman", size=None,
+                   color=None, bold=None, italic=None) -> None:
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+    from docx.shared import Pt
+    run.font.name = en
+    rPr = run._element.get_or_add_rPr()
+    rFonts = rPr.find(qn("w:rFonts"))
+    if rFonts is None:
+        rFonts = OxmlElement("w:rFonts")
+        rPr.insert(0, rFonts)
+    rFonts.set(qn("w:eastAsia"), cn)
+    rFonts.set(qn("w:ascii"), en)
+    rFonts.set(qn("w:hAnsi"), en)
+    if size is not None:
+        run.font.size = Pt(size)
+    if bold is not None:
+        run.font.bold = bold
+    if italic is not None:
+        run.font.italic = italic
+    if color is not None:
+        run.font.color.rgb = color
+
+
+def _mark_english(para, text: str, terms: list, words: list) -> None:
+    """英文段内标注：专有名词 = 粗体深蓝；高中/拓展生词 = 斜体橙 + [语境中文]。
+
+    长匹配优先（electron transport chain 不会被 transport 抢走）、
+    只标首次出现、互不重叠，避免嵌套替换。
+    """
+    from docx.shared import RGBColor
+    c_term, c_word, c_br = (RGBColor(0x0B, 0x5C, 0xAD), RGBColor(0x8A, 0x4B, 0x00),
+                            RGBColor(0x80, 0x80, 0x80))
+    spans, seen = [], set()
+    for kind, items in (("term", terms), ("word", words)):
+        for it in items:
+            en = (it.get("en") or "").strip()
+            low = en.lower()
+            if not en or low in seen:
+                continue
+            try:
+                pat = re.compile(r"(?<![A-Za-z])" + re.escape(en) + r"(?![A-Za-z])", re.I)
+            except re.error:
+                continue
+            m = pat.search(text)
+            if m:
+                seen.add(low)
+                spans.append((m.start(), m.end(), kind, it))
+    spans.sort(key=lambda s: (-(s[1] - s[0]), s[0]))     # 长匹配优先
+    picked, used = [], []
+    for st, ed, kind, it in spans:
+        if any(st < b and ed > a for a, b in used):
+            continue
+        used.append((st, ed))
+        picked.append((st, ed, kind, it))
+    picked.sort(key=lambda s: s[0])
+    pos = 0
+    for st, ed, kind, it in picked:
+        if st > pos:
+            _set_docx_font(para.add_run(text[pos:st]), size=10.5)
+        if kind == "term":
+            _set_docx_font(para.add_run(text[st:ed]), size=10.5, bold=True, color=c_term)
+        else:
+            _set_docx_font(para.add_run(text[st:ed]), size=10.5, italic=True, color=c_word)
+            zh = (it.get("zh") or "").strip()
+            if zh:
+                _set_docx_font(para.add_run(f" [{zh}]"), size=9.5, color=c_br)
+        pos = ed
+    if pos < len(text):
+        _set_docx_font(para.add_run(text[pos:]), size=10.5)
+
+
+def build_paper_docx(parts: list, out_path: Path) -> bool:
+    """每日精读 Word 文档（一天一份，含当日全部文章）：
+
+    一、英文原文（原文配图；专有名词粗体标蓝，高考/拓展生词斜体标橙并括注语境中文）
+    二、中文翻译（另起一页）
+    三、课后习题（仿竞赛风格）
+    四、答案与解析（另起一页，与题目分开）
+    五、高考3500 词汇与拓展词汇表（另起一页，按语境释义，一词多义各义项分行）
+
+    parts: [(paper, results, figure, questions, topic_name), ...]
+    figure: (图片路径, 图注) 或 None
+    """
+    try:
+        from docx import Document
+        from docx.enum.text import WD_ALIGN_PARAGRAPH
+        from docx.shared import Cm, RGBColor
+    except ImportError:
+        print("Word 文档跳过（pip install python-docx）")
+        return False
+
+    c_dim, c_ans = RGBColor(0x60, 0x60, 0x60), RGBColor(0x0B, 0x5C, 0xAD)
+
+    def heading(d, text, level, size=None):
+        h = d.add_heading(text, level=level)
+        if h.runs:
+            _set_docx_font(h.runs[0], cn="黑体", size=size)
+        return h
+
+    def note(d, text, color=c_dim, size=9):
+        p = d.add_paragraph()
+        _set_docx_font(p.add_run(text), size=size, color=color)
+        return p
+
+    doc = Document()
+    for sec in doc.sections:
+        sec.top_margin = sec.bottom_margin = Cm(2.0)
+        sec.left_margin = sec.right_margin = Cm(2.4)
+
+    for pi, (paper, results, figure, questions, topic_name) in enumerate(parts):
+        if pi:
+            doc.add_page_break()
+        heading(doc, paper.title, level=1, size=16)
+        meta = doc.add_paragraph()
+        _set_docx_font(meta.add_run(
+            f"{paper.citation} ｜ 被引 {paper.cited} ｜ DOI: {paper.doi or '—'}"
+            f" ｜ 考纲模块：{topic_name}"
+            + (" ｜ ⚠️ 本篇由摘要生成" if paper.from_abstract else "")),
+            size=9, color=c_dim)
+
+        # ---- 一、英文原文（配图 + 生词标注）----
+        heading(doc, "一、英文原文（专有名词加粗标蓝，生词斜体标橙并括注语境中文）",
+                level=2, size=13)
+        if figure:
+            fpath, cap = figure
+            try:
+                doc.add_picture(str(fpath), width=Cm(12))
+                doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
+                cp = doc.add_paragraph()
+                cp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                _set_docx_font(cp.add_run(cap), size=8.5, color=c_dim)
+            except Exception:
+                pass
+        last_sec = None
+        for sec, text, res in results:
+            terms = res.get("terms", []) if res else []
+            words = res.get("words", []) if res else []
+            if sec and sec != last_sec:
+                heading(doc, sec, level=3, size=11)
+                last_sec = sec
+            para = doc.add_paragraph()
+            if res:
+                _mark_english(para, text, terms, words)
+            else:
+                _set_docx_font(para.add_run(text), size=10.5)
+
+        # ---- 二、中文翻译（另起一页）----
+        doc.add_page_break()
+        heading(doc, "二、中文翻译", level=2, size=13)
+        last_sec = None
+        for sec, text, res in results:
+            zh = (res or {}).get("zh", "")
+            if not zh:
+                continue
+            if sec and sec != last_sec:
+                heading(doc, sec, level=3, size=11)
+                last_sec = sec
+            para = doc.add_paragraph()
+            _set_docx_font(para.add_run(zh), size=10.5)
+            if res.get("suspect"):
+                note(doc, "⚠️ 本段译文疑似不完整（自动检测），建议对照原文。")
+
+        # ---- 三、课后习题 ----
+        doc.add_page_break()
+        heading(doc, "三、课后习题（仿竞赛风格）", level=2, size=13)
+        if questions:
+            for i, q in enumerate(questions, 1):
+                note(doc, f"第 {i} 题 ｜ {q.get('type', '单选')} ｜ "
+                          f"难度：{q.get('difficulty', '')} ｜ 考纲：{q.get('syllabus', '')}")
+                qp = doc.add_paragraph()
+                _set_docx_font(qp.add_run(str(q.get("q", ""))), size=10.5, bold=True)
+                for opt in q.get("options") or []:
+                    op = doc.add_paragraph()
+                    op.paragraph_format.left_indent = Cm(0.6)
+                    _set_docx_font(op.add_run(str(opt)), size=10.5)
+        else:
+            note(doc, "（习题未生成：配置 ZHIPU_API_KEY 后重跑同一天即可自动补上）")
+
+        # ---- 四、答案与解析（与题目分开，另起一页）----
+        doc.add_page_break()
+        heading(doc, "四、答案与解析", level=2, size=13)
+        if questions:
+            for i, q in enumerate(questions, 1):
+                ap = doc.add_paragraph()
+                _set_docx_font(ap.add_run(f"第 {i} 题答案：{q.get('answer', '')}"),
+                               size=10.5, bold=True, color=c_ans)
+                ep = doc.add_paragraph()
+                _set_docx_font(ep.add_run(str(q.get("explain", ""))), size=10)
+
+        # ---- 五、高考3500 词汇与拓展词汇表（另起一页）----
+        doc.add_page_break()
+        heading(doc, "五、高考3500 词汇与拓展词汇（语境释义）", level=2, size=13)
+        seen_t, seen_w = set(), set()
+        term_rows, word_rows = [], []
+        for _sec, _text, res in results:
+            if not res:
+                continue
+            for t in res.get("terms", []):
+                en = (t.get("en") or "").strip()
+                key = (en.lower(), (t.get("zh") or "").strip())
+                if en and key not in seen_t:
+                    seen_t.add(key)
+                    term_rows.append([en, t.get("zh", ""), t.get("note", ""),
+                                      t.get("syllabus", "通用") or "通用"])
+            for w in res.get("words", []):
+                en = (w.get("en") or "").strip()
+                zh = (w.get("zh") or "").strip()
+                key = (en.lower(), zh)
+                if en and zh and key not in seen_w:
+                    seen_w.add(key)
+                    cat = "高考3500" if (GAO_KAO_WORDS and en.lower() in GAO_KAO_WORDS) else "拓展词"
+                    word_rows.append([en, w.get("pos", ""), zh, w.get("example", ""), cat])
+        if term_rows:
+            heading(doc, "术语速查", level=3, size=11)
+            tbl = doc.add_table(rows=1, cols=4)
+            tbl.style = "Table Grid"
+            for j, htxt in enumerate(["术语", "中文", "说明", "考纲"]):
+                _set_docx_font(tbl.rows[0].cells[j].paragraphs[0].add_run(htxt),
+                               size=9.5, bold=True)
+            for row in term_rows[:40]:
+                cells = tbl.add_row().cells
+                for j, val in enumerate(row):
+                    _set_docx_font(cells[j].paragraphs[0].add_run(str(val)), size=9)
+        if word_rows:
+            heading(doc, "词汇表（一词多义按语境分行）", level=3, size=11)
+            tbl = doc.add_table(rows=1, cols=5)
+            tbl.style = "Table Grid"
+            for j, htxt in enumerate(["词汇", "词性", "本语境释义", "原文例句", "词表"]):
+                _set_docx_font(tbl.rows[0].cells[j].paragraphs[0].add_run(htxt),
+                               size=9.5, bold=True)
+            for row in word_rows[:60]:
+                cells = tbl.add_row().cells
+                for j, val in enumerate(row):
+                    _set_docx_font(cells[j].paragraphs[0].add_run(str(val)), size=9)
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    doc.save(str(out_path))
+    print(f"Word 文档已生成：{out_path.name}")
+    return True
+
+
+# ----------------------------------------------------------------------------
 # 七、主流程
 # ----------------------------------------------------------------------------
 
@@ -1191,6 +1529,8 @@ def main() -> None:
         topics = matched
         print(f"指定主题：{topics[0].get('name')}")
     elif args.only is not None:
+        if not 0 <= args.only < len(topics):
+            sys.exit(f"--only {args.only} 超出范围：共 {len(topics)} 个主题（0 ~ {len(topics)-1}）")
         topics = [topics[args.only]]
     elif not args.all and len(topics) > 1:
         # 每日轮值：按年内第几天取模，每天自动换一个方向，轮完一圈再循环
@@ -1222,6 +1562,7 @@ def main() -> None:
     syllabus_counter: Counter = Counter()
     master_items: list[tuple[str, str, str, str]] = []
     zh_audio_parts: list[str] = []
+    docx_parts: list = []       # (paper, results, figure, questions, topic_name) → 每日 Word
     used_papers = 0
     first_paper_title = ""   # 索引用：md_all 里存的是整篇多行字符串块，不能从中抽标题（会吞全文）
 
@@ -1248,7 +1589,8 @@ def main() -> None:
             papers = papers[:1]
         seen |= {p.title for p in papers}
         seen = sorted(seen)[-500:]           # 只留最近 500 条，防止无限膨胀
-        json.dump(seen, open(seen_path, "w", encoding="utf-8"), ensure_ascii=False)
+        if not args.dry_run:                 # dry-run 不写已读记录，否则正式跑会跳过这些论文
+            json.dump(seen, open(seen_path, "w", encoding="utf-8"), ensure_ascii=False)
         series_hist = load_series(state_dir, topic_name)
         series_line = build_series_line(series_hist, topic_name)
         if series_line:
@@ -1344,7 +1686,14 @@ def main() -> None:
                 zh_audio_parts.append(res.get("zh", ""))
             series_top = [tt.get("en", "") for _, _, res in results if res
                           for tt in res.get("terms", [])][:3]
-            record_series(state_dir, topic_name, now, p.title, series_top)
+            questions = None
+            fig = (str(out_dir / "img" / figure[0]), figure[1]) if figure else None
+            if not args.dry_run:
+                # ---- 竞赛风格习题（缓存续跑）+ 收集 Word 组装材料 ----
+                questions = make_questions(p, results, (args.subject or "all"),
+                                           topic_name, state_dir)
+                record_series(state_dir, topic_name, now, p.title, series_top)
+            docx_parts.append((p, results, fig, questions, topic_name))
 
     if used_papers == 0:
         print("\n没有产出新精读，跳过后续步骤")
@@ -1374,54 +1723,102 @@ def main() -> None:
                 md_to_html(md_text.splitlines(), page_title), encoding="utf-8"
             )
 
-    # ---- 索引（posts.json / index.html，链接带 archive 相对路径）----
-    import html as _html
-    posts_path = root_out / "posts.json"
-    try:
-        posts = json.load(open(posts_path, encoding="utf-8"))
-    except Exception:
-        posts = []
-    first_title = first_paper_title
-    posts.append({
-        "date": now,
-        "subject": args.subject or "all",
-        "topic": str(topics[0].get("name") or ""),
-        "title": first_title or f"{args.subject or 'reading'} {now}",
-        "file": f"{rel_dir}/{prefix}.html",
-        "md": f"{rel_dir}/{prefix}.md",
-        "audio": audio_rel,
-        "terms": len(all_rows),
-    })
-    posts = sorted(posts, key=lambda x: x["date"], reverse=True)[:400]
-    json.dump(posts, open(posts_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # ---- 每日 Word 文档（英文标注原文 → 中文翻译 → 习题 → 答案 → 词汇表）----
+    docx_rel = ""
+    if not args.dry_run and docx_parts:
+        if build_paper_docx(docx_parts, out_dir / f"{prefix}.docx"):
+            docx_rel = f"{rel_dir}/{prefix}.docx"
 
-    items = []
-    for it in posts:
-        badge = "🧬" if it["subject"] == "bio" else ("⚗️" if it["subject"] == "chem" else "📄")
-        items.append(
-            f'<li>{it["date"]} {badge} '
-            f'<a href="{_html.escape(it["file"])}">{_html.escape(it["title"][:60])}</a>'
-            f' <span style="color:#888">{it["terms"]} 张卡片</span></li>'
-        )
-    index = (
-        '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-        '<title>每日精读 · 文章列表</title>'
-        '<body style="font:16px/1.7 -apple-system,PingFang SC,Microsoft YaHei;max-width:820px;margin:0 auto;padding:20px">'
-        '<h1>每日精读 · 文章列表</h1>'
-        '<p style="color:#666">每天一篇生物 + 一篇化学，自动生成。'
-        '<a href="coverage.md">考纲覆盖地图</a> ｜ <a href="terms-master.md">累积术语册</a></p>'
-        "<ul>" + "".join(items) + "</ul>"
-        "</body>"
-    )
-    (root_out / "index.html").write_text(index, encoding="utf-8")
+    # ---- 索引（posts.json / index.html）：dry-run 只出预览页，不动聚合产物 ----
+    if not args.dry_run:
+        import html as _html
+        posts_path = root_out / "posts.json"
+        try:
+            posts = json.load(open(posts_path, encoding="utf-8"))
+        except Exception:
+            posts = []
+        # 同一天同一学科重跑：覆盖旧条目而不是追加，避免索引出现重复文章
+        subj_key = args.subject or "all"
+        posts = [p for p in posts
+                 if not (p.get("date") == now and p.get("subject") == subj_key)]
+        posts.append({
+            "date": now,
+            "subject": subj_key,
+            "topic": str(topics[0].get("name") or ""),
+            "title": first_paper_title or f"{args.subject or 'reading'} {now}",
+            "file": f"{rel_dir}/{prefix}.html",
+            "md": f"{rel_dir}/{prefix}.md",
+            "docx": docx_rel,
+            "audio": audio_rel,
+            "terms": len(all_rows),
+        })
+        posts = sorted(posts, key=lambda x: x["date"], reverse=True)[:400]
+        json.dump(posts, open(posts_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-    # ---- 单日卡片 CSV ----
-    terms_dir = Path(args.terms) / month
-    terms_dir.mkdir(parents=True, exist_ok=True)
-    with open(terms_dir / f"terms-{prefix}.csv", "w", newline="", encoding="utf-8-sig") as f:
-        w = csv.writer(f)
-        w.writerow(["术语", "中文", "解释/例句", "出处", "考纲"])
-        w.writerows(all_rows)
+        badges = {"bio": "🧬 生物", "chem": "⚗️ 化学"}
+        cards = []
+        for it in posts:
+            badge = badges.get(it.get("subject"), "📄 精读")
+            audio = (f'<a href="{_html.escape(str(it["audio"]))}">🎧 听朗读</a>'
+                     if it.get("audio") else "")
+            md_link = (f'· <a href="{_html.escape(str(it.get("md")))}" download>Markdown</a>'
+                       if it.get("md") else "")
+            word_link = (f'· <a href="{_html.escape(str(it.get("docx")))}" download>Word</a>'
+                         if it.get("docx") else "")
+            cards.append(
+                f'<li><div class="top"><span class="b">{badge}</span>'
+                f'<span class="tp">{_html.escape(str(it.get("topic") or ""))}</span>'
+                f'<span class="d">{_html.escape(str(it.get("date") or ""))}</span></div>'
+                f'<a class="ti" href="{_html.escape(str(it.get("file") or ""))}">'
+                f'{_html.escape(str(it.get("title") or "")[:80])}</a>'
+                f'<div class="m">{it.get("terms", 0)} 张卡片 ｜ {audio} {md_link} {word_link}</div></li>'
+            )
+        n_terms = sum(p.get("terms", 0) for p in posts)
+        n_audio = sum(1 for p in posts if p.get("audio"))
+        index = f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日精读 · 文章列表</title><style>
+:root{{--fg:#1f2328;--dim:#656d76;--line:#e5e7eb;--bg:#fbfaf8}}
+*{{box-sizing:border-box}}
+body{{margin:0;padding:24px 14px 60px;background:var(--bg);color:var(--fg);
+font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:760px;margin:0 auto}}
+h1{{font-size:22px;margin:0 0 4px}}
+.sub{{color:var(--dim);font-size:14px;margin:0 0 14px}}
+.sub a{{color:#0d6efd;text-decoration:none;margin-right:10px}}
+.stats{{display:flex;gap:10px;margin:0 0 18px}}
+.stats div{{flex:1;background:#fff;border:1px solid var(--line);border-radius:10px;
+padding:10px 12px;text-align:center}}
+.stats b{{font-size:20px;display:block}}
+.stats span{{font-size:12px;color:var(--dim)}}
+ul{{list-style:none;padding:0;margin:0}}
+li{{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}}
+.top{{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--dim);margin-bottom:4px}}
+.b{{background:#eef4ff;border-radius:99px;padding:1px 8px;color:#0b5cad}}
+.tp{{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+.ti{{display:block;color:var(--fg);text-decoration:none;font-weight:600;font-size:15px;line-height:1.5}}
+.ti:hover{{color:#0d6efd}}
+.m{{font-size:12.5px;color:var(--dim);margin-top:6px}}
+.m a{{color:#0d6efd;text-decoration:none;margin-right:8px}}
+</style></head><body>
+<h1>每日精读 · 文章列表</h1>
+<p class="sub">每天自动精读一篇生物 + 一篇化学。<a href="coverage.md">考纲覆盖地图</a>
+<a href="terms-master.md">累积术语册</a><a href="anki-extra.tsv" download>Anki 生词卡</a></p>
+<div class="stats">
+<div><b>{len(posts)}</b><span>文章</span></div>
+<div><b>{n_terms}</b><span>术语/词汇卡</span></div>
+<div><b>{n_audio}</b><span>语音朗读</span></div>
+</div>
+<ul>{''.join(cards)}</ul>
+</body></html>"""
+        (root_out / "index.html").write_text(index, encoding="utf-8")
+
+        # ---- 单日卡片 CSV ----
+        terms_dir = Path(args.terms) / month
+        terms_dir.mkdir(parents=True, exist_ok=True)
+        with open(terms_dir / f"terms-{prefix}.csv", "w", newline="", encoding="utf-8-sig") as f:
+            w = csv.writer(f)
+            w.writerow(["术语", "中文", "解释/例句", "出处", "考纲"])
+            w.writerows(all_rows)
 
     # ---- 学习闭环（dry-run 不写）----
     if not args.dry_run:
