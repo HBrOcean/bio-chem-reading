@@ -1,1 +1,161 @@
-{}
+{
+ "extracellular cues": {
+  "en": "extracellular cues",
+  "zh": "胞外信号",
+  "note": "细胞外发出的、能被细胞识别并响应的信号分子",
+  "syllabus": "信号转导",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "receptors": {
+  "en": "receptors",
+  "zh": "受体",
+  "note": "能与特定配体结合并启动细胞内反应的蛋白质",
+  "syllabus": "细胞通讯",
+  "count": 2,
+  "last": "2026-12-02"
+ },
+ "ligand": {
+  "en": "ligand",
+  "zh": "配体",
+  "note": "能与受体特异性结合的信号分子（第一信使）",
+  "syllabus": "信号转导",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "conformational changes": {
+  "en": "conformational changes",
+  "zh": "构象变化",
+  "note": "蛋白质分子空间结构的改变",
+  "syllabus": "信号转导",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "second messengers": {
+  "en": "second messengers",
+  "zh": "第二信使",
+  "note": "在细胞内传递信号的小分子物质",
+  "syllabus": "信号转导",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "signaling intermediates": {
+  "en": "signaling intermediates",
+  "zh": "信号中介体",
+  "note": "在信号通路中传递信号的蛋白质或分子",
+  "syllabus": "信号转导",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "effector functions": {
+  "en": "effector functions",
+  "zh": "效应器功能",
+  "note": "信号最终产生的可测量生理效应",
+  "syllabus": "信号转导",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "cellular signaling": {
+  "en": "Cellular signaling",
+  "zh": "细胞信号传导",
+  "note": "细胞间传递信息的过程",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "phototropism": {
+  "en": "Phototropism",
+  "zh": "光向性",
+  "note": "植物向光生长的现象",
+  "syllabus": "植物激素调节",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "coleoptile": {
+  "en": "Coleoptile",
+  "zh": "胚芽鞘",
+  "note": "植物幼苗的第一片叶鞘（保护幼芽）",
+  "syllabus": "植物激素调节",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "auxin": {
+  "en": "Auxin",
+  "zh": "生长素",
+  "note": "一种植物激素，主要促进细胞伸长",
+  "syllabus": "植物激素调节",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "pyrrolidine scaffold": {
+  "en": "pyrrolidine scaffold",
+  "zh": "吡咯烷骨架",
+  "note": "一种五元含氮杂环结构，常作为药物分子的核心骨架",
+  "syllabus": "有机化学·杂环化合物",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "privileged structural motif": {
+  "en": "privileged structural motif",
+  "zh": "特权结构基序",
+  "note": "在药物设计中因活性高而常被采用的特定结构模式",
+  "syllabus": "药物化学·药物设计",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "medicinal chemistry": {
+  "en": "medicinal chemistry",
+  "zh": "药物化学",
+  "note": "研究药物的发现、开发、利用等化学过程的学科",
+  "syllabus": "药物化学·学科概述",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "synthetic chemistry": {
+  "en": "synthetic chemistry",
+  "zh": "合成化学",
+  "note": "研究如何通过化学反应构建复杂分子的学科",
+  "syllabus": "有机化学·合成反应",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "organocatalysts": {
+  "en": "organocatalysts",
+  "zh": "有机催化剂",
+  "note": "利用有机分子作为催化剂来加速化学反应的物质",
+  "syllabus": "有机化学·催化反应",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "photochemical approaches": {
+  "en": "photochemical approaches",
+  "zh": "光化学方法",
+  "note": "利用光能引发化学反应的方法",
+  "syllabus": "有机合成·光化学反应",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "enantioselective": {
+  "en": "enantioselective",
+  "zh": "对映选择性的",
+  "note": "反应产物中一种对映体占优的反应",
+  "syllabus": "有机合成·立体化学",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "multicomponent reactions": {
+  "en": "multicomponent reactions",
+  "zh": "多组分反应",
+  "note": "在一个反应步骤中同时使用三个或更多反应物的合成方法",
+  "syllabus": "有机合成·反应类型",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "oxidative addition": {
+  "en": "oxidative addition",
+  "zh": "氧化加成",
+  "note": "金属催化剂将底物（如卤代烃）插入金属中心，氧化态升高的反应步骤",
+  "syllabus": "有机合成·金属催化",
+  "count": 1,
+  "last": "2026-12-02"
+ }
+}

@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-02",
+  "subject": "bio",
+  "topic": "动物生理·神经与内分泌",
+  "title": "Conceptual Evolution of Cell Signaling.",
+  "file": "archive/2026-12/bio-2026-12-02.html",
+  "md": "archive/2026-12/bio-2026-12-02.md",
+  "docx": "archive/2026-12/bio-2026-12-02.docx",
+  "audio": "",
+  "terms": 24
+ },
+ {
+  "date": "2026-12-02",
+  "subject": "chem",
+  "topic": "反应机理·电子效应与催化",
+  "title": "Recent Advances in Intramolecular C─N Bond Formation for Pyrrolidine Synthesis.",
+  "file": "archive/2026-12/chem-2026-12-02.html",
+  "md": "archive/2026-12/chem-2026-12-02.md",
+  "docx": "archive/2026-12/chem-2026-12-02.docx",
+  "audio": "",
+  "terms": 22
+ },
+ {
   "date": "2026-11-27",
   "subject": "chem",
   "topic": "高分子化学",
