@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-03",
+  "subject": "bio",
+  "topic": "动物生理·循环呼吸排泄",
+  "title": "The gut as a central hub for multi-organ crosstalk in aging.",
+  "file": "archive/2026-12/bio-2026-12-03.html",
+  "md": "archive/2026-12/bio-2026-12-03.md",
+  "docx": "archive/2026-12/bio-2026-12-03.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
+  "date": "2026-12-03",
+  "subject": "chem",
+  "topic": "高分子化学",
+  "title": "Advances in Polymer Micelles for Cancer Therapy: From Conventional to Smart Delivery Systems.",
+  "file": "archive/2026-12/chem-2026-12-03.html",
+  "md": "archive/2026-12/chem-2026-12-03.md",
+  "docx": "archive/2026-12/chem-2026-12-03.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
   "date": "2026-12-02",
   "subject": "bio",
   "topic": "动物生理·神经与内分泌",
