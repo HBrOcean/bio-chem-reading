@@ -1,1 +1,70 @@
-{}
+{
+ "ligands": {
+  "en": "ligands",
+  "zh": "配体",
+  "note": "能与受体结合的分子（如激素、药物）",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "cytokines": {
+  "en": "cytokines",
+  "zh": "细胞因子",
+  "note": "由免疫细胞产生的调节免疫反应的蛋白质",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "vasodilation": {
+  "en": "vasodilation",
+  "zh": "血管舒张",
+  "note": "血管扩张，增加血流量",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "signaling cascades": {
+  "en": "signaling cascades",
+  "zh": "信号级联",
+  "note": "一系列生化反应，信号沿通路逐级放大",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "cell-surface receptors": {
+  "en": "Cell-surface receptors",
+  "zh": "细胞表面受体",
+  "note": "跨越细胞膜，感受胞外信号并启动胞内反应的受体。",
+  "syllabus": "细胞信号转导",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "conformational change": {
+  "en": "Conformational change",
+  "zh": "构象改变",
+  "note": "受体蛋白空间结构的改变，通常由配体结合引起。",
+  "syllabus": "细胞信号转导",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "second messengers": {
+  "en": "Second messengers",
+  "zh": "第二信使",
+  "note": "细胞内信号分子，用于放大和传递胞外信号。",
+  "syllabus": "细胞信号转导",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "g-protein coupled receptors": {
+  "en": "G-protein coupled receptors",
+  "zh": "G蛋白偶联受体",
+  "note": "通过G蛋白介导信号转导的受体。",
+  "syllabus": "细胞信号转导",
+  "count": 1,
+  "last": "2026-12-02"
+ },
+ "receptor tyrosine kinases": {
+  "en": "Receptor tyrosine kinases",
+  "zh": "受体酪氨酸激酶",
+  "note": "具有激酶活性，通过酪氨酸磷酸化传递信号的受体。",
+  "syllabus": "细胞信号转导",
+  "count": 1,
+  "last": "2026-12-02"
+ }
+}
