@@ -8,7 +8,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60   # 免费模型高峰限流时重试多，20 分钟会杀掉任务（11-28~11-30 三次实测被超时取消）
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
