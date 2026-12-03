@@ -157,5 +157,194 @@
   "syllabus": "有机合成·金属催化",
   "count": 1,
   "last": "2026-12-02"
+ },
+ "life expectancy": {
+  "en": "life expectancy",
+  "zh": "预期寿命",
+  "note": "指在当前死亡率水平下，预期某人能存活的平均年数",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "aging population": {
+  "en": "aging population",
+  "zh": "老龄化人口",
+  "note": "指年龄较大（通常指60岁或65岁以上）的人口群体",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "public health": {
+  "en": "public health",
+  "zh": "公共卫生",
+  "note": "关注群体健康、疾病预防和健康促进的学科领域",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "physiological reserves": {
+  "en": "physiological reserves",
+  "zh": "生理储备",
+  "note": "机体维持稳态和应对压力的潜在能力",
+  "syllabus": "稳态与调节",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "neurodegenerative disorders (ndds)": {
+  "en": "neurodegenerative disorders (NDDs)",
+  "zh": "神经退行性疾病",
+  "note": "以神经元退行性变为特征的疾病",
+  "syllabus": "神经调节",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "fibrosis": {
+  "en": "fibrosis",
+  "zh": "纤维化",
+  "note": "组织因瘢痕组织增生而变硬",
+  "syllabus": "免疫调节",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "healthspan": {
+  "en": "healthspan",
+  "zh": "健康寿命",
+  "note": "不患严重疾病、保持良好功能的生存时间",
+  "syllabus": "生物进化与衰老·衰老机制",
+  "count": 2,
+  "last": "2026-12-03"
+ },
+ "gut microbiome": {
+  "en": "gut microbiome",
+  "zh": "肠道微生物组",
+  "note": "生活在肠道内的所有微生物（细菌、真菌、病毒等）及其遗传物质的总和",
+  "syllabus": "微生物与免疫·肠道菌群",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "gut microbiota": {
+  "en": "gut microbiota",
+  "zh": "肠道菌群",
+  "note": "肠道内的微生物群落",
+  "syllabus": "微生物与免疫·肠道菌群",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "host homeostasis": {
+  "en": "host homeostasis",
+  "zh": "宿主稳态",
+  "note": "宿主（如人体）内部环境保持相对稳定的状态",
+  "syllabus": "稳态与调节·内环境稳态",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "age-associated changes": {
+  "en": "age-associated changes",
+  "zh": "年龄相关变化",
+  "note": "随年龄增长而发生的生理或结构上的改变",
+  "syllabus": "生物进化与衰老·衰老机制",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "microbial community": {
+  "en": "microbial community",
+  "zh": "微生物群落",
+  "note": "肠道内的细菌等微生物集合",
+  "syllabus": "微生物与发酵·肠道菌群",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "inter-organ communication": {
+  "en": "inter-organ communication",
+  "zh": "器官间通讯",
+  "note": "不同器官之间传递信息的过程",
+  "syllabus": "细胞与分子生物学·细胞通讯",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "gut–brain axis": {
+  "en": "gut–brain axis",
+  "zh": "肠-脑轴",
+  "note": "肠道与大脑之间双向通讯的通路",
+  "syllabus": "生理学·神经-内分泌调节",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "microbiota dysbiosis": {
+  "en": "microbiota dysbiosis",
+  "zh": "微生物群失调",
+  "note": "肠道菌群结构或功能的异常改变",
+  "syllabus": "微生物与发酵·菌群失调",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "chemotherapy": {
+  "en": "Chemotherapy",
+  "zh": "化疗",
+  "note": "利用化学物质治疗疾病（特别是癌症）的方法",
+  "syllabus": "癌症治疗",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "pharmacokinetics": {
+  "en": "Pharmacokinetics",
+  "zh": "药代动力学",
+  "note": "研究药物在体内的吸收、分布、代谢和排泄过程",
+  "syllabus": "药物代谢·药代动力学",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "biodistribution": {
+  "en": "Biodistribution",
+  "zh": "生物分布",
+  "note": "药物或物质在生物体内的分布情况",
+  "syllabus": "药物代谢·生物分布",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "drug delivery strategies": {
+  "en": "Drug delivery strategies",
+  "zh": "药物递送策略",
+  "note": "将药物输送到靶点的方法（如纳米载体、脂质体等）",
+  "syllabus": "药物递送·纳米药物",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "amphiphilicity": {
+  "en": "amphiphilicity",
+  "zh": "两亲性",
+  "note": "分子同时具有亲水和疏水性质",
+  "syllabus": "结构基础·分子结构",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "hydrophobic": {
+  "en": "hydrophobic",
+  "zh": "疏水",
+  "note": "排斥水的性质",
+  "syllabus": "结构基础·分子结构",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "hydrophilic": {
+  "en": "hydrophilic",
+  "zh": "亲水",
+  "note": "吸引水的性质",
+  "syllabus": "结构基础·分子结构",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "surfactant": {
+  "en": "surfactant",
+  "zh": "表面活性剂",
+  "note": "能显著降低液体表面张力的物质",
+  "syllabus": "生物化学·表面活性剂",
+  "count": 1,
+  "last": "2026-12-03"
+ },
+ "non-covalent interactions": {
+  "en": "non-covalent interactions",
+  "zh": "非共价相互作用",
+  "note": "不涉及共用电子对的相互作用",
+  "syllabus": "生物化学·分子间作用力",
+  "count": 1,
+  "last": "2026-12-03"
  }
 }
