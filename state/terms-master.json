@@ -346,5 +346,267 @@
   "syllabus": "生物化学·分子间作用力",
   "count": 1,
   "last": "2026-12-03"
+ },
+ "pro-inflammatory immune activation": {
+  "en": "pro-inflammatory immune activation",
+  "zh": "促炎免疫激活",
+  "note": "指免疫系统被激活并产生炎症反应的过程",
+  "syllabus": "免疫调节·炎症反应",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "vaccine hesitancy": {
+  "en": "vaccine hesitancy",
+  "zh": "疫苗犹豫",
+  "note": "指公众对接种疫苗的犹豫或推迟行为",
+  "syllabus": "免疫学·公共卫生",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "adjuvants": {
+  "en": "adjuvants",
+  "zh": "佐剂",
+  "note": "添加在疫苗中以增强免疫反应的物质",
+  "syllabus": "免疫学·疫苗机制",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "delivery systems": {
+  "en": "delivery systems",
+  "zh": "递送系统",
+  "note": "用于将疫苗成分输送到靶组织的载体或方式",
+  "syllabus": "生物化学·药物递送",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "inflammatory responses": {
+  "en": "inflammatory responses",
+  "zh": "炎症反应",
+  "note": "机体对损伤或刺激产生的防御性反应",
+  "syllabus": "免疫调节·炎症反应",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "mrna": {
+  "en": "mRNA",
+  "zh": "信使核糖核酸",
+  "note": "携带遗传信息指导蛋白质合成的分子",
+  "syllabus": "遗传信息传递·中心法则",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "lipid nanoparticle (lnp)": {
+  "en": "lipid nanoparticle (LNP)",
+  "zh": "脂质纳米颗粒",
+  "note": "用于包裹mRNA疫苗的纳米级载体",
+  "syllabus": "细胞膜结构·物质运输",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "ionizable lipid": {
+  "en": "ionizable lipid",
+  "zh": "可电离脂质",
+  "note": "在特定pH下带电以促进细胞摄取的脂质",
+  "syllabus": "生物化学·脂质代谢",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "endosomal damage": {
+  "en": "endosomal damage",
+  "zh": "内体损伤",
+  "note": "疫苗递送过程中对细胞内囊泡结构的破坏",
+  "syllabus": "细胞生物学·细胞器功能",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "cytokine circuits": {
+  "en": "cytokine circuits",
+  "zh": "细胞因子回路",
+  "note": "细胞因子相互作用的网络系统",
+  "syllabus": "免疫调节·细胞因子作用",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "rna engineering": {
+  "en": "RNA engineering",
+  "zh": "RNA 工程",
+  "note": "对 RNA 分子进行改造和优化的技术领域",
+  "syllabus": "遗传学·基因工程",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "endosomal escape": {
+  "en": "endosomal escape",
+  "zh": "内体逃逸",
+  "note": "纳米颗粒或病毒进入细胞后从内体囊泡中释放到细胞质的过程",
+  "syllabus": "细胞生物学·细胞膜运输",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "antigen expression": {
+  "en": "antigen expression",
+  "zh": "抗原表达",
+  "note": "细胞合成并展示抗原分子的过程",
+  "syllabus": "免疫学·抗原抗体反应",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "innate immune cells": {
+  "en": "innate immune cells",
+  "zh": "先天免疫细胞",
+  "note": "机体出生时就有的免疫细胞，如巨噬细胞、中性粒细胞等",
+  "syllabus": "免疫学·免疫细胞",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "immunogenicity": {
+  "en": "immunogenicity",
+  "zh": "免疫原性",
+  "note": "疫苗诱导机体产生免疫反应的能力",
+  "syllabus": "免疫学·抗原与抗体",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "reactogenicity": {
+  "en": "reactogenicity",
+  "zh": "反应原性",
+  "note": "疫苗引起的不良反应（如发热、局部红肿）",
+  "syllabus": "免疫学·疫苗",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "neutralizing antibodies": {
+  "en": "neutralizing antibodies",
+  "zh": "中和抗体",
+  "note": "能结合病原体并阻止其入侵细胞的抗体",
+  "syllabus": "免疫学·抗体功能",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "germinal centers (gcs)": {
+  "en": "germinal centers (GCs)",
+  "zh": "生发中心",
+  "note": "淋巴结中 B 细胞进行增殖、分化和亲和力成熟的区域",
+  "syllabus": "免疫学·体液免疫",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "innate immune activation": {
+  "en": "innate immune activation",
+  "zh": "先天免疫激活",
+  "note": "非特异性免疫系统的快速反应，如炎症反应",
+  "syllabus": "免疫学·免疫应答",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "adaptive immunity": {
+  "en": "Adaptive immunity",
+  "zh": "适应性免疫",
+  "note": "机体针对特定病原体产生的特异性免疫反应",
+  "syllabus": "免疫调节·特异性免疫",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "innate immune pathways": {
+  "en": "Innate immune pathways",
+  "zh": "先天免疫通路",
+  "note": "机体非特异性、先天具备的免疫防御机制",
+  "syllabus": "免疫调节·先天免疫",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "mrna–lnp vaccines": {
+  "en": "mRNA–LNP vaccines",
+  "zh": "mRNA-脂质纳米颗粒疫苗",
+  "note": "利用脂质纳米颗粒递送 mRNA 的疫苗技术",
+  "syllabus": "生物化学·蛋白质工程",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "protective immunity": {
+  "en": "Protective immunity",
+  "zh": "保护性免疫",
+  "note": "能保护机体免受病原体侵害的免疫状态",
+  "syllabus": "免疫调节·免疫应答",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "upstream sensor": {
+  "en": "upstream sensor",
+  "zh": "上游传感器",
+  "note": "指信号传导通路中最早被激活的检测分子",
+  "syllabus": "免疫调节·信号传导",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "cytokine": {
+  "en": "cytokine",
+  "zh": "细胞因子",
+  "note": "由免疫细胞分泌的调节免疫反应的小分子蛋白质",
+  "syllabus": "免疫调节·细胞因子",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "il-1β": {
+  "en": "IL-1β",
+  "zh": "白介素-1β",
+  "note": "一种重要的促炎细胞因子",
+  "syllabus": "免疫调节·细胞因子",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "cellular source": {
+  "en": "cellular source",
+  "zh": "细胞来源",
+  "note": "指产生某种物质的具体细胞类型",
+  "syllabus": "细胞生物学·细胞分化",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "systemic ars": {
+  "en": "Systemic ARs",
+  "zh": "全身不良反应",
+  "note": "指疫苗引起的全身性副作用",
+  "syllabus": "免疫调节·疫苗机制",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "mediator": {
+  "en": "Mediator",
+  "zh": "介质",
+  "note": "指在细胞间传递信号的分子",
+  "syllabus": "免疫调节·细胞因子",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "host-dependent manner": {
+  "en": "Host-dependent manner",
+  "zh": "宿主依赖的方式",
+  "note": "指反应程度因人而异",
+  "syllabus": "免疫调节·个体差异",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "in vitro": {
+  "en": "In vitro",
+  "zh": "体外",
+  "note": "指在试管或细胞培养环境中进行的实验",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "induction": {
+  "en": "Induction",
+  "zh": "诱导",
+  "note": "指触发某种生物过程或产生某种物质",
+  "count": 1,
+  "last": "2026-12-04"
+ },
+ "cytokine network": {
+  "en": "Cytokine network",
+  "zh": "细胞因子网络",
+  "note": "指多种细胞因子相互作用的信号网络",
+  "syllabus": "免疫调节·细胞因子",
+  "count": 1,
+  "last": "2026-12-04"
  }
 }

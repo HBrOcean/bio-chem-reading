@@ -101,3 +101,76 @@ architecture<br>complex architecture	结构/架构<br>(n.)	biochem chem word gao
 ionogenic<br>ionogenic or non-ionogenic amphiphilic molecules	离子型的<br>(adj.)	biochem chem word
 non-ionogenic<br>non-ionogenic amphiphilic molecules	非离子型的<br>(adj.)	biochem chem word
 aqueous<br>In an aqueous environment	水的/水溶性的<br>(adj.)	biochem chem word
+pro-inflammatory immune activation	促炎免疫激活<br>指免疫系统被激活并产生炎症反应的过程	biochem bio term
+vaccine hesitancy	疫苗犹豫<br>指公众对接种疫苗的犹豫或推迟行为	biochem bio term
+adjuvants	佐剂<br>添加在疫苗中以增强免疫反应的物质	biochem bio term
+delivery systems	递送系统<br>用于将疫苗成分输送到靶组织的载体或方式	biochem bio term
+inflammatory responses	炎症反应<br>机体对损伤或刺激产生的防御性反应	biochem bio term
+systemic<br>systemic symptoms	全身的<br>(adj.)	biochem bio word
+manifesting<br>manifesting as	表现出，显现<br>(v.)	biochem bio word
+transient<br>transient symptoms	短暂的<br>(adj.)	biochem bio word
+self-limited<br>self-limited reactions	自限性的<br>(adj.)	biochem bio word
+clinically relevant<br>clinically relevant	具有临床相关性的<br>(adj.)	biochem bio word
+hesitancy<br>vaccine hesitancy	犹豫<br>(n.)	biochem bio word
+mRNA	信使核糖核酸<br>携带遗传信息指导蛋白质合成的分子	biochem bio term
+lipid nanoparticle (LNP)	脂质纳米颗粒<br>用于包裹mRNA疫苗的纳米级载体	biochem bio term
+ionizable lipid	可电离脂质<br>在特定pH下带电以促进细胞摄取的脂质	biochem bio term
+endosomal damage	内体损伤<br>疫苗递送过程中对细胞内囊泡结构的破坏	biochem bio term
+cytokine circuits	细胞因子回路<br>细胞因子相互作用的网络系统	biochem bio term
+emerging<br>emerging mechanisms	新兴的，出现的<br>(adj.)	biochem bio word
+mechanism<br>mechanisms of ARs	机制<br>(n.)	biochem bio word gaokao3500
+vaccination<br>following vaccination	接种疫苗<br>(n.)	biochem bio word
+particular<br>with a particular focus on	特定的，特别的<br>(adj.)	biochem bio word gaokao3500
+systemic<br>systemic inflammation	全身的，全身性的<br>(adj.)	biochem bio word
+emphasis<br>with an emphasis on	重点，强调<br>(n.)	biochem bio word
+RNA engineering	RNA 工程<br>对 RNA 分子进行改造和优化的技术领域	biochem bio term
+endosomal escape	内体逃逸<br>纳米颗粒或病毒进入细胞后从内体囊泡中释放到细胞质的过程	biochem bio term
+antigen expression	抗原表达<br>细胞合成并展示抗原分子的过程	biochem bio term
+innate immune cells	先天免疫细胞<br>机体出生时就有的免疫细胞，如巨噬细胞、中性粒细胞等	biochem bio term
+breakthrough<br>breakthrough innovations	突破<br>(n.)	biochem bio word gaokao3500
+innovation<br>breakthrough innovations	创新<br>(n.)	biochem bio word
+degradation<br>protect mRNA from degradation	降解<br>(n.)	biochem bio word
+uptake<br>promote uptake by host cells	摄取<br>(n.)	biochem bio word
+immunogenic<br>immunogenic entities	免疫原性的<br>(adj.)	biochem bio word
+innate<br>innate immune cells	先天的<br>(adj.)	biochem bio word
+immunogenicity	免疫原性<br>疫苗诱导机体产生免疫反应的能力	biochem bio term
+reactogenicity	反应原性<br>疫苗引起的不良反应（如发热、局部红肿）	biochem bio term
+neutralizing antibodies	中和抗体<br>能结合病原体并阻止其入侵细胞的抗体	biochem bio term
+germinal centers (GCs)	生发中心<br>淋巴结中 B 细胞进行增殖、分化和亲和力成熟的区域	biochem bio term
+innate immune activation	先天免疫激活<br>非特异性免疫系统的快速反应，如炎症反应	biochem bio term
+highlighted<br>studies highlighted their immunogenicity	强调，突出<br>(v.)	biochem bio word
+characterized by<br>characterized by frequent local and systemic ARs	以……为特征<br>(phrase)	biochem bio word
+induction<br>robust induction of neutralizing antibodies	诱导（产生反应）<br>(n.)	biochem bio word
+durable<br>durable and robust B-cell responses	持久的<br>(adj.)	biochem bio word
+preceding<br>preceding robust B-cell responses	先于……的<br>(adj.)	biochem bio word
+associated with<br>cellular changes associated with ARs	与……相关<br>(phrase)	biochem bio word
+Adaptive immunity	适应性免疫<br>机体针对特定病原体产生的特异性免疫反应	biochem bio term
+Innate immune pathways	先天免疫通路<br>机体非特异性、先天具备的免疫防御机制	biochem bio term
+mRNA–LNP vaccines	mRNA-脂质纳米颗粒疫苗<br>利用脂质纳米颗粒递送 mRNA 的疫苗技术	biochem bio term
+Protective immunity	保护性免疫<br>能保护机体免受病原体侵害的免疫状态	biochem bio term
+manifestations<br>clinical manifestations	表现，症状<br>(n.)	biochem bio word
+prerequisite<br>prerequisite for	先决条件，前提<br>(n.)	biochem bio word
+perturbation<br>membrane perturbation	扰动，紊乱<br>(n.)	biochem bio word
+profiling<br>immune profiling	特征分析，分析<br>(n.)	biochem bio word
+uncoupled<br>uncoupled from	解耦的，分离的<br>(adj.)	biochem bio word
+upstream sensor	上游传感器<br>指信号传导通路中最早被激活的检测分子	biochem bio term
+cytokine	细胞因子<br>由免疫细胞分泌的调节免疫反应的小分子蛋白质	biochem bio term
+IL-1β	白介素-1β<br>一种重要的促炎细胞因子	biochem bio term
+cellular source	细胞来源<br>指产生某种物质的具体细胞类型	biochem bio term
+integrated<br>integrated across different cell types	整合<br>(v.)	biochem bio word
+produce<br>produce cytokines	产生<br>(v.)	biochem bio word gaokao3500
+biological<br>biological effects	生物的<br>(adj.)	biochem bio word
+effects<br>biological effects	效应<br>(n.)	biochem bio word
+depend on<br>depend on the timing	取决于<br>(v. phr.)	biochem bio word
+timing<br>timing of production	时机<br>(n.)	biochem bio word
+Systemic ARs	全身不良反应<br>指疫苗引起的全身性副作用	biochem bio term
+Mediator	介质<br>指在细胞间传递信号的分子	biochem bio term
+Host-dependent manner	宿主依赖的方式<br>指反应程度因人而异	biochem bio term
+In vitro	体外<br>指在试管或细胞培养环境中进行的实验	biochem bio term
+Induction	诱导<br>指触发某种生物过程或产生某种物质	biochem bio term
+Cytokine network	细胞因子网络<br>指多种细胞因子相互作用的信号网络	biochem bio term
+Stimulate<br>stimulated by mRNA–LNP vaccines	刺激<br>(v.)	biochem bio word
+Shape<br>shape inflammatory responses	塑造<br>(v.)	biochem bio word gaokao3500
+Predominantly<br>predominantly IL-1β	主要地<br>(adv.)	biochem bio word
+Subsequently<br>subsequently amplified	随后<br>(adv.)	biochem bio word
+Amplify<br>amplified a broader inflammatory program	放大<br>(v.)	biochem bio word

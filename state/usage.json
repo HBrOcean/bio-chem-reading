@@ -21,10 +21,10 @@
   "fail": 2
  },
  "2026-12-04": {
-  "requests": 0,
-  "input": 0,
-  "output": 0,
+  "requests": 7,
+  "input": 5783,
+  "output": 24812,
   "vlm": 0,
-  "fail": 0
+  "fail": 2
  }
 }
