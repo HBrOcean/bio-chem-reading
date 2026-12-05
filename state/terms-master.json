@@ -608,5 +608,164 @@
   "syllabus": "免疫调节·细胞因子",
   "count": 1,
   "last": "2026-12-04"
+ },
+ "intervention studies": {
+  "en": "intervention studies",
+  "zh": "干预研究",
+  "note": "医学或生物统计中，对某种干预措施（如药物、手术）效果进行评估的研究",
+  "syllabus": "实验设计·干预研究",
+  "count": 2,
+  "last": "2026-12-05"
+ },
+ "meta-analyses": {
+  "en": "meta-analyses",
+  "zh": "荟萃分析",
+  "note": "对多项研究结果进行统计合并分析的高级研究方法",
+  "syllabus": "生物统计学·荟萃分析",
+  "count": 2,
+  "last": "2026-12-05"
+ },
+ "systematic approach": {
+  "en": "systematic approach",
+  "zh": "系统性方法",
+  "note": "按照预设的严格方案和步骤进行研究和分析的方法",
+  "syllabus": "生物统计·研究方法",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "dairy cattle reproduction": {
+  "en": "dairy cattle reproduction",
+  "zh": "奶牛繁殖",
+  "note": "关于奶牛生殖生理及繁殖管理的研究领域",
+  "syllabus": "动物生理·生殖系统",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "internal and external validity": {
+  "en": "Internal and external validity",
+  "zh": "内部效度与外部效度",
+  "note": "衡量研究结果是否真实可靠（内部）以及是否具有普遍推广性（外部）的指标。",
+  "syllabus": "实验设计·实验效度",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "systematic reviews": {
+  "en": "Systematic reviews",
+  "zh": "系统综述",
+  "note": "对某一特定主题的所有相关研究进行系统性收集、评估和综合的文献综述方法。",
+  "syllabus": "生物统计学·文献综述",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "hydrogels": {
+  "en": "Hydrogels",
+  "zh": "水凝胶",
+  "note": "具有高含水量和三维网络结构的高分子材料",
+  "syllabus": "高分子化学·交联",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "crosslinked": {
+  "en": "Crosslinked",
+  "zh": "交联的",
+  "note": "聚合物链之间通过化学键连接形成网络",
+  "syllabus": "高分子化学·交联",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "biocompatibility": {
+  "en": "Biocompatibility",
+  "zh": "生物相容性",
+  "note": "材料与生物体接触时不产生毒性或免疫排斥反应",
+  "syllabus": "生物化学·蛋白质/细胞外基质",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "controlled drug delivery": {
+  "en": "Controlled drug delivery",
+  "zh": "控释给药",
+  "note": "按照预定速率和模式释放药物的技术",
+  "syllabus": "药物化学",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "localized depots": {
+  "en": "Localized depots",
+  "zh": "局部储库",
+  "note": "药物在给药部位的储存库，用于持续释放",
+  "syllabus": "药物化学",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "hydrogel": {
+  "en": "hydrogel",
+  "zh": "水凝胶",
+  "note": "一种含有大量水分的三维网络聚合物材料，常用于药物递送载体。",
+  "syllabus": "高分子化学",
+  "count": 2,
+  "last": "2026-12-05"
+ },
+ "systemic administration": {
+  "en": "systemic administration",
+  "zh": "全身给药",
+  "note": "药物进入血液循环，作用于全身的治疗方式。",
+  "syllabus": "生物化学·物质代谢",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "off-target exposure": {
+  "en": "off-target exposure",
+  "zh": "脱靶暴露",
+  "note": "药物作用于非预期的靶点或组织，通常指副作用。",
+  "syllabus": "生物化学·酶促反应",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "residence time": {
+  "en": "residence time",
+  "zh": "滞留时间",
+  "note": "药物或物质在特定部位停留的时间。",
+  "syllabus": "生物化学·物质运输",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "polymers": {
+  "en": "polymers",
+  "zh": "聚合物",
+  "note": "由重复单元通过共价键连接而成的大分子。",
+  "syllabus": "有机化学·有机合成",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "polymer network": {
+  "en": "polymer network",
+  "zh": "聚合物网络",
+  "note": "由聚合物链交联形成的三维结构",
+  "syllabus": "高分子化学",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "release kinetics": {
+  "en": "release kinetics",
+  "zh": "释放动力学",
+  "note": "药物释放的速度和速率",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "crosslinking density": {
+  "en": "crosslinking density",
+  "zh": "交联密度",
+  "note": "单位体积内交联点的数量",
+  "syllabus": "高分子化学",
+  "count": 1,
+  "last": "2026-12-05"
+ },
+ "mesh size": {
+  "en": "mesh size",
+  "zh": "网孔尺寸",
+  "note": "网络中孔洞的平均大小",
+  "syllabus": "高分子化学",
+  "count": 1,
+  "last": "2026-12-05"
  }
 }
