@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-07",
+  "subject": "bio",
+  "topic": "动物行为学",
+  "title": "The social life of Norway rats (Rattus norvegicus).",
+  "file": "archive/2026-12/bio-2026-12-07.html",
+  "md": "archive/2026-12/bio-2026-12-07.md",
+  "docx": "archive/2026-12/bio-2026-12-07.docx",
+  "audio": "",
+  "terms": 11
+ },
+ {
+  "date": "2026-12-07",
+  "subject": "chem",
+  "topic": "材料化学",
+  "title": "Zero-dimensional anodes across monovalent and multivalent batteries: a critical review of interfacial dynamics, bottlenecks, and solutions.",
+  "file": "archive/2026-12/chem-2026-12-07.html",
+  "md": "archive/2026-12/chem-2026-12-07.md",
+  "docx": "archive/2026-12/chem-2026-12-07.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
   "date": "2026-12-06",
   "subject": "bio",
   "topic": "生态学·生态系统与保护",

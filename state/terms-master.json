@@ -767,5 +767,40 @@
   "syllabus": "高分子化学",
   "count": 1,
   "last": "2026-12-05"
+ },
+ "direct reciprocity": {
+  "en": "Direct reciprocity",
+  "zh": "直接互惠",
+  "note": "一种互惠行为策略，指个体基于对方过去的帮助而给予回报。",
+  "count": 1,
+  "last": "2026-12-07"
+ },
+ "domesticated rats": {
+  "en": "Domesticated rats",
+  "zh": "家养大鼠",
+  "note": "由人类驯化培育的大鼠。",
+  "count": 1,
+  "last": "2026-12-07"
+ },
+ "wild-derived rats": {
+  "en": "Wild-derived rats",
+  "zh": "野生起源大鼠",
+  "note": "源自野生种群的大鼠。",
+  "count": 1,
+  "last": "2026-12-07"
+ },
+ "quality of received help": {
+  "en": "Quality of received help",
+  "zh": "收到的帮助的质量",
+  "note": "指帮助行为的有效性、有用程度或质量高低。",
+  "count": 1,
+  "last": "2026-12-07"
+ },
+ "eagerness": {
+  "en": "Eagerness",
+  "zh": "积极性/急切程度",
+  "note": "指个体提供帮助的意愿、急切状态或积极性。",
+  "count": 1,
+  "last": "2026-12-07"
  }
 }
