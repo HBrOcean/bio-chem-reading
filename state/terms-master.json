@@ -802,5 +802,77 @@
   "note": "指个体提供帮助的意愿、急切状态或积极性。",
   "count": 1,
   "last": "2026-12-07"
+ },
+ "congenital vertebral malformations": {
+  "en": "Congenital vertebral malformations",
+  "zh": "先天性椎体畸形",
+  "note": "指出生时就存在的椎体结构异常，是本段的核心主题。",
+  "syllabus": "胚胎发育·体节形成",
+  "count": 1,
+  "last": "2026-12-08"
+ },
+ "segmentation": {
+  "en": "Segmentation",
+  "zh": "分节",
+  "note": "指脊椎在发育过程中分裂成独立节段的过程。",
+  "syllabus": "胚胎发育·体节形成",
+  "count": 1,
+  "last": "2026-12-08"
+ },
+ "hemivertebrae": {
+  "en": "Hemivertebrae",
+  "zh": "半椎体",
+  "note": "一种常见的先天性椎体畸形，指椎体的一半缺失或发育不全。",
+  "syllabus": "骨骼发育·畸形",
+  "count": 1,
+  "last": "2026-12-08"
+ },
+ "congenital scoliosis": {
+  "en": "Congenital scoliosis",
+  "zh": "先天性脊柱侧弯",
+  "note": "由先天性结构缺陷引起的脊柱侧弯，区别于其他类型的脊柱侧弯。",
+  "syllabus": "骨骼发育·畸形",
+  "count": 1,
+  "last": "2026-12-08"
+ },
+ "pedigree": {
+  "en": "pedigree",
+  "zh": "家系",
+  "note": "记录个体或群体从祖先传下来的谱系，用于遗传分析。",
+  "syllabus": "遗传学·家系分析",
+  "count": 1,
+  "last": "2026-12-08"
+ },
+ "biallelic": {
+  "en": "biallelic",
+  "zh": "双等位基因的",
+  "note": "指一个基因的两个等位基因都发生了变异或分析。",
+  "syllabus": "遗传学·基因型",
+  "count": 1,
+  "last": "2026-12-08"
+ },
+ "pathogenicity": {
+  "en": "pathogenicity",
+  "zh": "致病性",
+  "note": "病原体或变异导致疾病的能力。",
+  "syllabus": "分子生物学·基因功能",
+  "count": 1,
+  "last": "2026-12-08"
+ },
+ "variant": {
+  "en": "variant",
+  "zh": "变异",
+  "note": "基因序列中与标准序列不同的部分，常指基因突变。",
+  "syllabus": "遗传学·基因突变",
+  "count": 1,
+  "last": "2026-12-08"
+ },
+ "vus (variants of uncertain significance)": {
+  "en": "VUS (Variants of Uncertain Significance)",
+  "zh": "意义未明变异",
+  "note": "临床意义尚不明确的基因变异。",
+  "syllabus": "遗传学·基因检测",
+  "count": 1,
+  "last": "2026-12-08"
  }
 }
