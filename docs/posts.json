@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-09",
+  "subject": "bio",
+  "topic": "遗传学·连锁交换与群体",
+  "title": "Challenges in quantifying genome erosion for conservation.",
+  "file": "archive/2026-12/bio-2026-12-09.html",
+  "md": "archive/2026-12/bio-2026-12-09.md",
+  "docx": "archive/2026-12/bio-2026-12-09.docx",
+  "audio": "",
+  "terms": 13
+ },
+ {
+  "date": "2026-12-09",
+  "subject": "chem",
+  "topic": "实验化学",
+  "title": "The python project: a unique model for extending research opportunities to undergraduate students.",
+  "file": "archive/2026-12/chem-2026-12-09.html",
+  "md": "archive/2026-12/chem-2026-12-09.md",
+  "docx": "archive/2026-12/chem-2026-12-09.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
   "date": "2026-12-08",
   "subject": "bio",
   "topic": "遗传学·孟德尔定律与变异",

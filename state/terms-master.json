@@ -874,5 +874,45 @@
   "syllabus": "遗传学·基因检测",
   "count": 1,
   "last": "2026-12-08"
+ },
+ "genetic load": {
+  "en": "Genetic load",
+  "zh": "遗传负荷",
+  "note": "群体中因有害基因而导致的适应度损失",
+  "syllabus": "进化与遗传·遗传负荷",
+  "count": 1,
+  "last": "2026-12-09"
+ },
+ "fitness": {
+  "en": "Fitness",
+  "zh": "适应度",
+  "note": "生物体生存和繁殖的能力",
+  "syllabus": "进化与遗传·自然选择",
+  "count": 1,
+  "last": "2026-12-09"
+ },
+ "deleterious recessive genes": {
+  "en": "Deleterious recessive genes",
+  "zh": "有害隐性基因",
+  "note": "在隐性状态下对生物体有害的基因",
+  "syllabus": "进化与遗传·基因频率改变",
+  "count": 1,
+  "last": "2026-12-09"
+ },
+ "fixated": {
+  "en": "Fixated",
+  "zh": "固定",
+  "note": "在群体中达到 100% 的频率",
+  "syllabus": "进化与遗传·基因频率改变",
+  "count": 1,
+  "last": "2026-12-09"
+ },
+ "genetic screening": {
+  "en": "Genetic screening",
+  "zh": "遗传筛选",
+  "note": "识别携带特定基因的个体",
+  "syllabus": "进化与遗传·人工选择",
+  "count": 1,
+  "last": "2026-12-09"
  }
 }
