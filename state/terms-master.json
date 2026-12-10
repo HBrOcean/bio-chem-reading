@@ -914,5 +914,117 @@
   "syllabus": "进化与遗传·人工选择",
   "count": 1,
   "last": "2026-12-09"
+ },
+ "floral organs": {
+  "en": "Floral organs",
+  "zh": "花器官",
+  "note": "植物学中构成花朵的基本结构单位",
+  "syllabus": "植物学·花的基本结构",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "symmetry": {
+  "en": "Symmetry",
+  "zh": "对称性",
+  "note": "生物体或结构的对称类型",
+  "syllabus": "植物学·花的形态",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "appendages": {
+  "en": "Appendages",
+  "zh": "附属物",
+  "note": "植物体上生长的额外结构",
+  "syllabus": "植物学·花的形态",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "morphologies": {
+  "en": "Morphologies",
+  "zh": "形态学",
+  "note": "研究生物体形态和结构的学科",
+  "syllabus": "植物学·花的形态",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "development": {
+  "en": "Development",
+  "zh": "发育",
+  "note": "生物体从受精卵到成体的生长过程",
+  "syllabus": "植物学·花的发育",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "floral meristem": {
+  "en": "floral meristem",
+  "zh": "花分生组织",
+  "note": "植物发育过程中产生花器官的原始组织",
+  "syllabus": "植物激素与生长调节·植物发育",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "proliferate": {
+  "en": "proliferate",
+  "zh": "增殖",
+  "note": "细胞数量增加的过程",
+  "syllabus": "细胞分裂·细胞周期",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "differentiate": {
+  "en": "differentiate",
+  "zh": "分化",
+  "note": "细胞从一种类型转变为另一种功能特化的类型",
+  "syllabus": "细胞分化",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "morphological variation": {
+  "en": "morphological variation",
+  "zh": "形态学变异",
+  "note": "生物体在形态结构上的差异",
+  "syllabus": "进化与适应·形态多样性",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "nectar spurs": {
+  "en": "nectar spurs",
+  "zh": "蜜距",
+  "note": "花瓣特化形成的管状结构，用于容纳花蜜",
+  "syllabus": "进化与适应·特化结构",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "cell differentiation": {
+  "en": "cell differentiation",
+  "zh": "细胞分化",
+  "note": "指细胞从一种类型转变为另一种类型的过程",
+  "syllabus": "细胞代谢·细胞分化",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "epidermal cell": {
+  "en": "epidermal cell",
+  "zh": "表皮细胞",
+  "note": "覆盖植物体表面的细胞层",
+  "syllabus": "细胞代谢·细胞结构",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "accessions": {
+  "en": "accessions",
+  "zh": "品系",
+  "note": "指从特定来源收集的植物群体",
+  "syllabus": "遗传进化·种群遗传",
+  "count": 1,
+  "last": "2026-12-10"
+ },
+ "petal patterning": {
+  "en": "petal patterning",
+  "zh": "花瓣图案",
+  "note": "花瓣表面的颜色或形状分布模式",
+  "syllabus": "遗传进化·进化发育生物学",
+  "count": 1,
+  "last": "2026-12-10"
  }
 }
