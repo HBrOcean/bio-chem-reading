@@ -1,0 +1,207 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日精读 · bio · 2026-12-11</title><style>
+:root{--fg:#1f2328;--dim:#656d76;--line:#e5e7eb;--bg:#fbfaf8;--accent:#0d6efd}
+*{box-sizing:border-box}
+body{margin:0;padding:16px 14px 60px;background:var(--bg);color:var(--fg);
+font:16px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:860px;margin:0 auto}
+h1{font-size:22px;line-height:1.4;margin:8px 0 4px}
+h2{font-size:19px;margin:32px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:16px;margin:22px 0 8px;color:var(--dim)}
+.meta{color:var(--dim);font-size:13px;margin-bottom:18px}
+.para{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0}
+.en{color:#3b4252;font-size:15px;font-style:italic}
+.zh{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.tag{display:block;margin:6px 0;font-size:14px;line-height:1.6;padding-left:2px}
+.t{color:#0b5cad} .w{color:#8a4b00} .c{color:#0a7a4a}
+.warn{color:#b45309;background:#fef3c7;border-radius:6px;padding:4px 8px}
+figure{margin:16px 0;text-align:center}
+figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+figcaption{font-size:12.5px;color:var(--dim);margin-top:6px;text-align:left}
+audio{width:100%;margin:8px 0}
+.nav{position:sticky;bottom:0;background:rgba(251,250,248,.95);backdrop-filter:blur(6px);
+border-top:1px solid var(--line);padding:8px 0;font-size:13px;color:var(--dim)}
+</style></head><body><h1>每日精读（生物）｜ 2026-12-11</h1>
+<h2>A survey of k-mer methods and applications in bioinformatics.</h2>
+<div class="para">
+<span class="tag">Moeckel C et al. (2024) Computational and structural biotechnology journal ｜ 被引 113 ｜ DOI: <code>10.1016/j.csbj.2024.05.025</code></span>
+</div>
+<h3>Introduction</h3>
+<div class="para">
+<div class="en">In recent years, the field of genomics has undergone a significant transformation due to advances in sequencing technologies and the generation of both large and diverse datasets [1], [2]. The advancements have enabled the efficient acquisition of vast amounts of genomic information within a short timeframe [3]. However, this also poses the challenge of deriving meaningful insights from complex, high-dimensional datasets to address sequence analysis problems. Conventional analytical approaches have struggled with the unprecedented scale and complexity of genomic datasets [4], [5], necessitating the development of efficient algorithms for extracting relevant information.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">K-mers, defined as contiguous nucleotide or amino acid sequences of fixed length k (Table 1; Fig. 1A), have become integral in addressing these challenges. K-mer-based algorithms are widely utilized across genomic and proteomic applications and offer several advantages as fundamental units for analyses [6], [7]. First, they enable the fast retrieval of targeted sequences from next-generation sequencing data, facilitating efficient exploration and downstream analysis-based tasks [8], [9]. Moreover, k-mers can have intrinsic biological significance, and their distribution and frequency can provide insights into genomic characteristics such as repetitive elements, functional regions, genomic variation, and DNA damage and repair mechanisms [8], [9], [10], [11], [12], [13], [14], [15], [16].</div>
+<div class="zh">K-mers（固定长度 k 的连续核苷酸或氨基酸序列），在解决这些挑战方面已成为不可或缺的。基于 K-mers 的算法在基因组学和蛋白质组学应用中广泛使用，并作为分析的基本单元提供几个优势。首先，它们能够从下一代测序数据中快速检索目标序列，促进高效探索和下游基于分析的任务。此外，K-mers 可能具有内在的生物意义，它们的分布和频率可以提供关于基因组特征（如重复元件、功能区域、基因组变异以及 DNA 损伤和修复机制）的见解。</div>
+<span class="tag t">🔬 <b>K-mers</b> K-mers（固定长度 k 的连续核苷酸或氨基酸序列） —— 生物信息学中的基本分析单元｜考纲：生物信息学/通用</span>
+<span class="tag t">🔬 <b>Nucleotide</b> 核苷酸 —— DNA 和 RNA 的基本组成单位｜考纲：DNA/RNA 结构</span>
+<span class="tag t">🔬 <b>Amino acid</b> 氨基酸 —— 蛋白质的基本组成单位｜考纲：蛋白质合成</span>
+<span class="tag t">🔬 <b>Next-generation sequencing</b> 下一代测序 —— 一种高通量的 DNA 测序技术｜考纲：遗传学</span>
+<span class="tag t">🔬 <b>DNA damage and repair mechanisms</b> DNA 损伤和修复机制 —— 细胞维持基因组完整性的过程｜考纲：遗传学</span>
+<span class="tag w">⭐ <b>Contiguous</b> <i>adj.</i> 连续的 — <i>contiguous sequences</i></span>
+<span class="tag w">⭐ <b>Integral</b> <i>adj.</i> 不可或缺的 — <i>have become integral in addressing</i></span>
+<span class="tag w">⭐ <b>Utilized</b> <i>v.</i> 使用 — <i>are widely utilized across</i></span>
+<span class="tag w">⭐ <b>Retrieval</b> <i>n.</i> 检索 — <i>fast retrieval of targeted sequences</i></span>
+<span class="tag w">⭐ <b>Facilitating</b> <i>v.</i> 促进 — <i>facilitating efficient exploration</i></span>
+<span class="tag w">⭐ <b>Downstream</b> <i>adj.</i> 下游的 — <i>downstream analysis-based tasks</i></span>
+<span class="tag c">📐 <b>X, defined as ..., have become integral in addressing Y.</b> 定义句式，引出核心概念及其重要性 — 仿写：X = 核心概念, defined as = 定义为, integral = 不可或缺的, addressing Y = 解决 Y 问题</span>
+<span class="tag c">📐 <b>First, they enable ..., facilitating ...</b> 列举优势的句式，先陈述功能，再引出结果 — 仿写：First = 首先, enable = 使能够, facilitating = 促进/使容易</span>
+</div>
+<div class="para">
+<div class="en">K-mers can serve as valuable clinical biomarkers for detecting pathogens [17], [18], [19], antimicrobial resistance [17], [20], [21], and human diseases [16], [22], [23], [24]. Additionally, k-mers identified from genomic or transcriptomic data from tumor samples or liquid biopsies prove valuable in cancer diagnosis, prognosis, and treatment [16], [22], [25], [26], [27]. K-mers can be categorized into various subtypes, each with distinct applications. Notably, nullomers and nullpeptides are k-mers missing from a genome or proteome, respectively (Fig. 1B). The emergence of nullomers and nullpeptides during cancer development can be used as a biomarker for cancer detection (Fig. 1C) [22], [28], [29], with certain nullpeptides even exhibiting cancer cell-killing properties [30], [31].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">This review provides a comprehensive overview of the applications of k-mers in addressing analytic challenges across genomics and proteomics. It explores the development of k-mer-based tools and reviews research on the utilization of subsets of k-mers as informative indicators that reveal insights into genome variation, population genetics, and disease associations. As new k-mer-based algorithms are developed that broaden the applications for sequence analysis, the biological implications of k-mers will continue to grow.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>The selection of k</h3>
+<div class="para">
+<div class="en">Any genomic sequence can be fragmented into consecutive k-mers of length k. The selection of k can vary significantly depending on both the dataset and application. For example, in de novo genome assembly, shorter k-mer lengths may reduce the quality of the resulting contigs, whereas longer k-mers have a higher chance of including errors [32]. The complexity of the k-mer set, or all possible k-mers, increases exponentially with k and is equal to 4k with the four base pair alphabet for DNA and RNA. For smaller values of k, the complexity may be insufficient to represent or distinguish long sequences because the possible k-mers may appear in a genome many times and be observed in a multitude of species.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Alternatively, longer k-mers can lead to a sparser representation of the dataset in the k-mer space, allowing better differentiation between samples due to k-mers appearing in a very small number of species [33]. However, this also increases computational complexity and can result in too few common k-mers, rendering some applications, such as phylogenetic analysis or biomarker detection, impossible. For instance, in a three Gbp genome, the probability of observing a given 16-mer is 0.5. However, due to the exponential growth of the k-mer space, this probability drops to 0.01 at k = 19 [34].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">This conundrum emphasizes one of the inherent limitations of some k-mer-based approaches. Although longer k-mers may more accurately reflect the biological function of sequences such as transcription factor binding sites, they can result in severe overfitting problems due to sparse k-mer counts. To address this issue, some methods using gapped k-mers as features have been introduced [13], [35].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Applications of k-mers</h3>
+<div class="para">
+<div class="en">The introduction of k-mers has made it possible to process large and complex genetic data with reasonable time complexity. This improvement has allowed for the extraction of essential patterns and characteristics within both genomes and proteomes, tasks that were previously inefficient or unfeasible. As a result, the past decade has seen the development of numerous applications that utilize the capabilities of k-mers. These include methods for k-mer counting and frequency analysis, sequence alignment, genome assembly, comparative genomics, metagenomics, metaproteomics, and protein structure prediction (Table 2; Supplementary Table 1).</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>K-mer counting</h3>
+<div class="para">
+<div class="en">Counting the occurrence of all distinct k-mers in biological sequences is a crucial step in many bioinformatic applications such as genome assembly, sequence alignment, sequence clustering, error correction of sequencing reads, and genome size estimation (Fig. 1A; Fig. 2A; Table 2) [36]. Pattern recognition tasks in sequence analysis can be efficiently reduced to counting k-mers of length k. For example, k-mer counting tools are often used in the identification of repetitive elements, such as transposable elements and tandem repeats. Repetitive elements are characterized by high k-mer counts [37], [38]. In contrast, variable genomic regions, including single nucleotide polymorphisms [39] and structural variations associated with phenotypic differences or diseases, may exhibit differences in k-mer counts during alignment across various genomes (Fig. 2B) [25], [40].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Unique genomic regions are defined by lower k-mer counts [25], [41], [42], [43], [44].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">In 2018, Manekar and Sathe performed a benchmark study comparing several common k-mer counting methods [10]. Bioinformatic tools such as Jellyfish [8], KMC3 [45], Meryl [46], REINDEER [47], and Squeakr [48] leverage optimized data structures and algorithms and are commonly written in low-level programming languages to process large-scale genomic datasets and accurately determine k-mer abundance (Supplementary Table 1) [9]. Jellyfish is a simple k-mer counter toolkit for lengths up to 31 bases that utilizes a combination of a Bloom filter and lock-free hash table, but is slower than more recent applications [8]. Squeakr uses a counting quotient filter, providing memory efficiency, faster processing for larger k-mers, and also the option to obtain approximate counts at a much lower computational cost for applications where exact counts are not required [48].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">REINDEER was constructed to efficiently store and query exact k-mer abundances across multiple datasets, utilizing De Bruijn graphs for optimal indexing. Other tools include COBS, an inverted index based on Bloom filters [49], and MetaProFi, which utilizes k-mers to profile and query protein and nucleotide sequence data based on k-mer signatures [50]. MetaProFi uses Bloom filters for rapid searches in large sequence datasets and builds indexes of nucleic acid or amino acid sequences, enabling protein-level sequence comparison.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>K-mer distribution and frequency analysis</h3>
+<div class="para">
+<div class="en">A sequencing dataset can be characterized using the distribution of k-mers, and this is referred to as the k-mer spectrum or histogram. Different taxonomic domains are known to have differing distributions of genomic k-mer spectra [51]. Chor et al. discovered that archaeal and bacterial species display a unimodal spectra, while tetrapods are represented by multimodal spectra [51]. Tetrapods’ spectra are characterized by specific GC content and CpG suppression. Notably, the protozoa Entamoeba histolytica exhibits CpG suppression but lacks multimodal k-mer spectra, suggesting CpG suppression alone does not determine modality [51].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Typically, a moderately heterozygous diploid organism has a k-mer spectrum with four apparent coverage peaks: sequencing errors (low coverage), unique genomic sequences from heterozygous loci, all homozygous loci in the genome, and genomic duplications, which is usually a smaller peak. In terms of the first peak, k-mer spectrum-based algorithms have been developed to identify and remove sequencing read errors based on the infrequency of these k-mers [52], [53], [54].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The frequency of specific k-mers can reveal various aspects of the genomic structure and complexity of a biological sample (Fig. 1A; Fig. 2A) [9], [10], [51], [55]. By examining the empirical frequencies of k-mers, the GC-content, CpG suppression, repeat content, heterozygosity, and sequencing coverage of the sample can be inferred [51], [56], [57]. Bussi et al. analyzed k-mer frequency patterns in over 5000 archaea, bacteria, and eukaryotic complete genomes and found that sequence space coverage (SSC) depends heavily on both genome length and GC-content [56], a result that was consistent with findings by Liu et al. [56], [57]. Bussi et al. also found that maintaining a non-0.5 GC-content was shown to influence the prevalence of specific k-mers, leading to decreased sequence entropy and SSC [56].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Analyzing transcriptomic data, especially in non-model organisms or meta-transcriptomes, can be challenging due to the levels of complexity, variability, and noise. In such cases, k-mer frequency analysis can be utilized to quantify and detect subtle differences in gene expression or organism composition that may be missed by other methods [58]. K-mer-based software such as Salmon [59] and RNA-Skim [60] can accurately quantify transcript abundance levels from RNA-Seq data. Importantly, Salmon, the successor of Sailfish [61], corrects for fragment GC-content bias to improve the accuracy of abundance estimates [59].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">In a proteomic analysis, Poznanski et al. utilized k-mer frequency analysis to analyze five-mer peptide frequencies in proteins and highlight deviations from expected patterns [62]. Enrichment was noted in the majority of permutation groups with numerous outlier sequences; this aligned across protein families and evolutionary lineages, suggesting non-random variations. Interestingly, the identified outlier sequences often contained known motifs, and over-represented five-mer peptides were significantly related to known functional motifs. Therefore, k-mer frequency analysis has numerous advantages for interpreting biologically relevant information from sequence analysis across the genome, transcriptome, and proteome.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Despite varied methodologies for analyzing k-mer frequency, approaches were limited in that they did not provide a measure of the rarity of nucleic or peptide sequences. In response, Chantzi et al. estimated the rarity of nucleic and peptide k-mers across organismal genomes and proteomes and introduced an index of k-mer rarity across organisms [63]. Ultimately, the study found that the rarity of k-mers can be inferred by their amino acid and nucleotide composition.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Sequence alignment</h3>
+<div class="para">
+<div class="en">One of the challenges of analyzing biological sequences is finding the optimal alignment between two or more sequences that may have variations such as insertions, deletions, or substitutions. Programs such as Basic Local Alignment Search Tool (BLAST) are sequence similarity search programs that compare combinations of nucleotide or peptide sequence queries with genomic, transcriptomic, or protein databases [64]. Subsequently, they find short matches between two sequences and attempt to start alignments based on a measure of local similarity, the maximal segment pair (MSP) score.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Similar in many ways to BLAST, BLAT is a mRNA/DNA and translated protein alignment algorithm, and its speed originates from an index of all nonoverlapping k-mers in the genome [65]. BLAT utilizes the index to identify potentially homologous regions, performs an alignment between them, assembles these aligned segments into larger alignments, and then revisits small internal exons while adjusting large gap boundaries with canonical splice sites when possible. Recently, k-mer-based alignment algorithms have been utilized in detecting and filtering out contamination by comparing observed k-mers against a reference database of potential contaminants (Fig. 2D) [66], [67].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">In sequence alignment algorithms (Fig. 2B) [68], k-mers can serve as effective minimizers to reduce memory and computational requirements for genomic data analysis (Table 1) [69]. The basic idea behind minimizers, or k-mers that represent groups of k-mers, is that it is not necessary to consider every possible k-mer in a sequence but that it is often sufficient to focus on a smaller, representative subset for an analysis. The selection of the minimizer k-mer is done through a deterministic procedure; traditionally, the smallest k-mer in lexicographical ordering is chosen, but more recently, other alternatives such as ordering based on universal hitting sets have also been proposed [70]. This approach allows indexing a single minimizer as a representative of multiple k-mer sequences, significantly reducing memory requirements as well as the time taken to compare subsets.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Currently, minimizers are used to accelerate aligners such as Minimap2 [71] and assist algorithms such as Mash [72] in estimating the similarity between genomes.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Genome assembly</h3>
+<div class="para">
+<div class="en">Genome assembly is the process of reconstructing the original DNA sequence of an organism from sequencing reads. It is a crucial step in bioinformatic analyses, but accurate assembly is often challenging due to sequencing errors, repetitive regions, and structural variations in DNA. There are two forms of genomic assembly: reference-based and de novo, which does not utilize a reference genome for alignment.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Reference-based genome assembly can be utilized when a high quality reference genome is available [73]. Tools include RaGOO [74], which utilizes Minimap2 [71] alignments to a closely related reference genome with a k-mer size of 19 base pairs to cluster, order, and orient genome assembly contigs into pseudomolecules. While reference-based methods might introduce a bias towards the reference genome, it typically offers a significantly quicker and more cost-effective alternative to de novo methods.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">In de novo genome assemblers such as SPAdes [75] and multiple others [76], a common approach is to first divide sequencing reads into k-mers and use each unique k-mer to represent a node in a De Brujin Graph [77]. K-mers with an overlap of k-1 bases are represented as adjacent nodes. Valid paths through the graph are then used to identify longer contiguous sequences or contigs, which are then arranged and oriented to create larger units called scaffolds. Ultimately, the scaffolds are utilized to reconstruct the original genomic sequence (Fig. 2C) (Fig. 2C) [78], [79], [80], [81].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">In genome assembly, pangenome graphs, which model direct relationships between all genomes in the analysis, can be utilized to capture genetic diversity and understand genetic variations across different populations and species [82]. K-mers are utilized for genotyping known variants directly from raw sequencing reads without alignment. Algorithms such as Pangenome-based Genome Inference or PanGenie use haplotype-resolved pangenome references and k-mer counts from short-read sequencing data to analyze genetic variation [83].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Error correction</h3>
+<div class="para">
+<div class="en">Short-read sequencing technologies such as Illumina allow for the high-throughput production of short reads at a low cost, but produced reads can contain various errors [84]. However, k-mers can play a significant role in error correction for de novo genome assembly and short-read mapping. Short-read error correction algorithms include RECKONER [85], [86] and RACER [87], which correct substitution errors, are dedicated to Illumina reads, and rely on k-mer counting. The workflow of RECKONER, whose new version also corrects indel errors, specifically includes k-mer counting, determining the threshold of number of k-mer appearances, removing untrusted k-mers from the database, and correcting the reads [85], [86]. Other algorithms for short-read error correction include the k-mer spectrum-based error correctors Musket [52] and BLESS [53], which utilize both k-mer counting and a Bloom filter.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Interestingly, the tool Lighter fully avoids k-mer counting and relies instead on a pair of Bloom filters [88], while Karect [89], SAMDUDE [90], and CARE [91] utilize alignment-based approaches. Lastly, Rcorrector is a k-mer-based method that relies on De Brujin graphs for correcting random sequencing errors in Illumina RNA-seq reads specifically [92].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Long-read sequencing technologies such as those developed by Pacific Biosciences (PacBio) and Oxford Nanopore provide long reads, which, unlike short-reads, are able to span repeated elements or repetitive regions in de novo genome assembly and structural variant calling [93]. One caveat of these methods is that they suffer from significantly higher error rates, necessitating novel methods of error correction [94], [95], [96]. In response to these issues, multiple hybrid approaches based on k-mers were proposed, utilizing long reads for scaffolding and short Illumina reads for correcting errors [97], [98], [99], [100]. For a detailed comparison, readers can also refer to a number of publications evaluating the strengths of individual approaches [101], [102], [103].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Genome editing</h3>
+<div class="para">
+<div class="en">CRISPR-Cas9 (Clustered Regularly Interspaced Short Palindromic Repeats) enables precise and efficient genome editing, but encounters various analytical challenges such as understanding off-target effects and improving delivery efficiency [104], [105]. K-mers have been employed as a strategy to improve the performance and accuracy of CRISPR-Cas9 technology [106], [107], [108], [109]. This is achieved by refining the specificity of guide RNA design, reducing false positives of target detection, and identifying genomic variation (Fig. 2E). For example, k-mer-based technologies like Redk-mer and BoostMEC analyze k-mer distributions to identify unique target sites with a low likelihood of off-target effects [106], [107]. JACKIE, a k-mer-based tool, was developed to improve the creation of guide RNAs (gRNAs) complementary to specific target sequences [108].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">In addition, a web application named KmerKeys, which facilitates rapid querying of k-mers in genome assemblies, holds potential for CRISPR/Cas9 target design [110]. Its efficient k-mer indexing enables the identification of primer candidates with off-target site potential and allows for the representation of variants at the population level.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Comparative genomics</h3>
+<div class="para">
+<div class="en">The study of genomic differences and similarities across and within taxonomic levels has benefited from k-mer-based approaches (Fig. 2D) [56]. These methods enable comparative analysis of k-mer occurrences and distributions across genomes, facilitating the identification of conserved regions, gene families, regulatory motifs, and genomic rearrangements to better understand evolutionary relationships [51], [111], [112], [113]. One primary application of k-mers in comparative genomics is constructing phylogenetic trees by quantifying the genetic distance between species based on k-mer frequencies [114], [115], [116], [117], [118]. Recent phylogenetic analyses have led to discoveries like the novel picorna-like viral sequences found in gut metagenomes [119], [120].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Kmer-db is an efficient tool for estimating evolutionary relationships between pathogens based on derived k-mers [121]. This makes it well-suited for processing large and diverse bacterial genome datasets, enabling more accurate comparisons for phylogeny reconstruction even among distantly related genomes with limited shared k-mers. Mash, which extends the MinHash dimensionality-reduction technique, has been used for phylogeny reconstruction and allows for efficient clustering, search, and mutation distance estimation in large sequence collections [72]. However, Kmer-db is roughly 26 times faster than Mash and is subsequently better equipped to process larger datasets [121].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Additional sketch-based methods that utilize k-mers in comparative genomics include Bindash 1.0 [122] and 2.0 [123], Dashing 1.0 [124] and 2.0 [125], NIQKI [126], SuperSampler [127], and fmh-funprofiler [128] (Table 2).</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Metagenomics</h3>
+<div class="para">
+<div class="en">Determining the abundance of taxonomic communities within diverse environments has important implications for agriculture, wildlife conservation, and healthcare improvements [129]. However, metagenomic profiling, such as the analysis of entire microbial communities, encounters challenges associated with the diversity, complexity, and quality of the data (Fig. 2D) [119]. By efficiently characterizing genetic material with k-mer-based approaches, diverse taxonomic groups can be identified and profiled [130]. Low abundance species in metagenomics data containing tens of millions of reads can be detected (Fig. 2F) [19].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">K-mer-based methods for profiling taxa consist of three steps: first, k-mer profiles are compared to reference datasets, the individual sequences are then labeled, and lastly, the abundance of microbial taxa in large-scale metagenomic datasets is estimated [118], [131], [132]. K-mers can be utilized to label these individual sequences, facilitating metabarcoding across various organisms or individual cells [133]. Additionally, to understand the functional potential of metagenomic data, the distribution of k-mers associated with functional genes or metabolic pathways can be analyzed [134], [135].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Modeling protein structure</h3>
+<div class="para">
+<div class="en">Protein structures can be modeled and predicted using k-mer-based algorithms that analyze the distribution of specific k-mers within protein sequences. K-mers prove effective in capturing and predicting information about protein folding patterns [153], secondary structure elements [153], and tertiary structures [154]. Additionally, k-mers are utilized to identify antigenic regions and potential epitopes within protein sequences [155], [156]. Analyzing k-mer distribution in known epitopes aids in developing models to predict the likelihood of specific regions acting as antigenic determinants or antimicrobial peptides [157], [158]. This approach enhances our understanding of antibody-epitope interactions and proves valuable in the design of diagnostics, therapeutic antibodies, and vaccines [157].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Overview of nullomers, nullpeptides, MAWs, primes, and quasi-primes</h3>
+<div class="para">
+<div class="en">Nullomers, defined initially as the shortest k-mers absent from a specific genome (Table 1; Fig. 1B) [159], have gained attention across various fields due to their usefulness in different applications. They serve as distinctive markers for pathogens [160] and cancer [22], are used in barcoding [161], and have potential applications in drug discovery [31]. Their absence has been attributed to detrimental effects on an organism, higher mutation rates, and stochastic effects [162], [163], [164]. Research into the potentially deleterious effects of absent sequences has also included investigation into nullpeptides, which are peptide sequences that do not exist within a given proteome (Table 1; Fig. 1B) [159], [162], [163].</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<hr></body></html>

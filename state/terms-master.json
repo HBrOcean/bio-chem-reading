@@ -1026,5 +1026,115 @@
   "syllabus": "遗传进化·进化发育生物学",
   "count": 1,
   "last": "2026-12-10"
+ },
+ "k-mers": {
+  "en": "K-mers",
+  "zh": "K-mers（固定长度 k 的连续核苷酸或氨基酸序列）",
+  "note": "生物信息学中的基本分析单元",
+  "syllabus": "生物信息学/通用",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "nucleotide": {
+  "en": "Nucleotide",
+  "zh": "核苷酸",
+  "note": "DNA 和 RNA 的基本组成单位",
+  "syllabus": "DNA/RNA 结构",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "amino acid": {
+  "en": "Amino acid",
+  "zh": "氨基酸",
+  "note": "蛋白质的基本组成单位",
+  "syllabus": "蛋白质合成",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "next-generation sequencing": {
+  "en": "Next-generation sequencing",
+  "zh": "下一代测序",
+  "note": "一种高通量的 DNA 测序技术",
+  "syllabus": "遗传学",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "dna damage and repair mechanisms": {
+  "en": "DNA damage and repair mechanisms",
+  "zh": "DNA 损伤和修复机制",
+  "note": "细胞维持基因组完整性的过程",
+  "syllabus": "遗传学",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "inquiry-based project laboratories": {
+  "en": "Inquiry-based project laboratories",
+  "zh": "探究式项目实验室",
+  "note": "学生主导设计实验流程的实验室课程",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "course-based undergraduate research experiences (cures)": {
+  "en": "course-based undergraduate research experiences (CUREs)",
+  "zh": "基于课程的本科研究体验",
+  "note": "将科研训练融入常规本科课程的教学模式",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "standardized analytical chemistry curriculum": {
+  "en": "standardized analytical chemistry curriculum",
+  "zh": "标准化的分析化学课程",
+  "note": "按照统一大纲和教材开设的课程体系",
+  "syllabus": "化学分析·课程体系",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "confirmatory experiments": {
+  "en": "confirmatory experiments",
+  "zh": "验证性实验",
+  "note": "旨在验证已知结论或数据的实验",
+  "syllabus": "化学实验·实验类型",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "titrations": {
+  "en": "titrations",
+  "zh": "滴定",
+  "note": "通过滴定剂与待测物反应测定物质浓度的定量分析技术",
+  "syllabus": "化学计量学·定量分析",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "spectrophotometry": {
+  "en": "spectrophotometry",
+  "zh": "分光光度法",
+  "note": "利用物质对特定波长光的吸收特性进行定量分析的方法",
+  "syllabus": "光谱分析·吸光光度法",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "chromatography": {
+  "en": "chromatography",
+  "zh": "色谱法",
+  "note": "利用混合物各组分在固定相和流动相中分配系数的差异进行分离的技术",
+  "syllabus": "分离技术·色谱分离",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "electrochemistry": {
+  "en": "electrochemistry",
+  "zh": "电化学",
+  "note": "研究电能与化学能相互转化的学科",
+  "syllabus": "电化学基础",
+  "count": 1,
+  "last": "2026-12-11"
+ },
+ "experiment design": {
+  "en": "experiment design",
+  "zh": "实验设计",
+  "note": "为验证假设或探究现象而规划实验步骤和变量的过程",
+  "syllabus": "科学探究·实验设计",
+  "count": 1,
+  "last": "2026-12-11"
  }
 }

@@ -1,0 +1,12 @@
+﻿术语,中文,解释/例句,出处,考纲
+K-mers,K-mers（固定长度 k 的连续核苷酸或氨基酸序列）,生物信息学中的基本分析单元,A survey of k-mer methods and applicatio,生物信息学/通用
+Nucleotide,核苷酸,DNA 和 RNA 的基本组成单位,A survey of k-mer methods and applicatio,DNA/RNA 结构
+Amino acid,氨基酸,蛋白质的基本组成单位,A survey of k-mer methods and applicatio,蛋白质合成
+Next-generation sequencing,下一代测序,一种高通量的 DNA 测序技术,A survey of k-mer methods and applicatio,遗传学
+DNA damage and repair mechanisms,DNA 损伤和修复机制,细胞维持基因组完整性的过程,A survey of k-mer methods and applicatio,遗传学
+Contiguous,连续的,(adj.) contiguous sequences,A survey of k-mer methods and applicatio,
+Integral,不可或缺的,(adj.) have become integral in addressing,A survey of k-mer methods and applicatio,
+Utilized,使用,(v.) are widely utilized across,A survey of k-mer methods and applicatio,
+Retrieval,检索,(n.) fast retrieval of targeted sequences,A survey of k-mer methods and applicatio,
+Facilitating,促进,(v.) facilitating efficient exploration,A survey of k-mer methods and applicatio,
+Downstream,下游的,(adj.) downstream analysis-based tasks,A survey of k-mer methods and applicatio,

@@ -203,5 +203,27 @@
    "title": "Nanothermodynamics: Stable Thermal Equilibrium and Nanoscale Fluctuations.",
    "terms": []
   }
+ ],
+ "生物信息学·比对与建树": [
+  {
+   "date": "2026-12-11",
+   "title": "A survey of k-mer methods and applications in bioinformatics.",
+   "terms": [
+    "K-mers",
+    "Nucleotide",
+    "Amino acid"
+   ]
+  }
+ ],
+ "物理化学·气体溶液与核化学": [
+  {
+   "date": "2026-12-11",
+   "title": "Pick Your Own Adventure: Orthogonal Methods for Analyzing Polyphenols.",
+   "terms": [
+    "Inquiry-based project laboratories",
+    "course-based undergraduate research experiences (CUREs)",
+    "standardized analytical chemistry curriculum"
+   ]
+  }
  ]
 }

@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-11",
+  "subject": "bio",
+  "topic": "生物信息学·比对与建树",
+  "title": "A survey of k-mer methods and applications in bioinformatics.",
+  "file": "archive/2026-12/bio-2026-12-11.html",
+  "md": "archive/2026-12/bio-2026-12-11.md",
+  "docx": "archive/2026-12/bio-2026-12-11.docx",
+  "audio": "",
+  "terms": 11
+ },
+ {
+  "date": "2026-12-11",
+  "subject": "chem",
+  "topic": "物理化学·气体溶液与核化学",
+  "title": "Pick Your Own Adventure: Orthogonal Methods for Analyzing Polyphenols.",
+  "file": "archive/2026-12/chem-2026-12-11.html",
+  "md": "archive/2026-12/chem-2026-12-11.md",
+  "docx": "archive/2026-12/chem-2026-12-11.docx",
+  "audio": "",
+  "terms": 28
+ },
+ {
   "date": "2026-12-10",
   "subject": "bio",
   "topic": "演化生物学",
