@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-12",
+  "subject": "bio",
+  "topic": "生物化学·氨基酸与蛋白质",
+  "title": "Camel Milk Shelf Life Optimization: Physicochemical Deterioration, Bioactive Preservation, and Non-Thermal Technologies: A Narrative Review.",
+  "file": "archive/2026-12/bio-2026-12-12.html",
+  "md": "archive/2026-12/bio-2026-12-12.md",
+  "docx": "archive/2026-12/bio-2026-12-12.docx",
+  "audio": "",
+  "terms": 8
+ },
+ {
+  "date": "2026-12-12",
+  "subject": "chem",
+  "topic": "物理化学·电化学与动力学",
+  "title": "Electrochemical Electron Transfer: Key Concepts, Theories, and Parameterization via Atomistic Simulations.",
+  "file": "archive/2026-12/chem-2026-12-12.html",
+  "md": "archive/2026-12/chem-2026-12-12.md",
+  "docx": "archive/2026-12/chem-2026-12-12.docx",
+  "audio": "",
+  "terms": 38
+ },
+ {
   "date": "2026-12-11",
   "subject": "bio",
   "topic": "生物信息学·比对与建树",

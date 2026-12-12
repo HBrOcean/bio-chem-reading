@@ -1,0 +1,205 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日精读 · chem · 2026-12-12</title><style>
+:root{--fg:#1f2328;--dim:#656d76;--line:#e5e7eb;--bg:#fbfaf8;--accent:#0d6efd}
+*{box-sizing:border-box}
+body{margin:0;padding:16px 14px 60px;background:var(--bg);color:var(--fg);
+font:16px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:860px;margin:0 auto}
+h1{font-size:22px;line-height:1.4;margin:8px 0 4px}
+h2{font-size:19px;margin:32px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:16px;margin:22px 0 8px;color:var(--dim)}
+.meta{color:var(--dim);font-size:13px;margin-bottom:18px}
+.para{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0}
+.en{color:#3b4252;font-size:15px;font-style:italic}
+.zh{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.tag{display:block;margin:6px 0;font-size:14px;line-height:1.6;padding-left:2px}
+.t{color:#0b5cad} .w{color:#8a4b00} .c{color:#0a7a4a}
+.warn{color:#b45309;background:#fef3c7;border-radius:6px;padding:4px 8px}
+figure{margin:16px 0;text-align:center}
+figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+figcaption{font-size:12.5px;color:var(--dim);margin-top:6px;text-align:left}
+audio{width:100%;margin:8px 0}
+.nav{position:sticky;bottom:0;background:rgba(251,250,248,.95);backdrop-filter:blur(6px);
+border-top:1px solid var(--line);padding:8px 0;font-size:13px;color:var(--dim)}
+</style></head><body><h1>每日精读（化学）｜ 2026-12-12</h1>
+<h2>Electrochemical Electron Transfer: Key Concepts, Theories, and Parameterization via Atomistic Simulations.</h2>
+<div class="para">
+<span class="tag">Zhang M et al. (2026) Chemical reviews ｜ 被引 1 ｜ DOI: <code>10.1021/acs.chemrev.5c00926</code></span>
+</div>
+<h3>Preamble</h3>
+<div class="para">
+<div class="en">Electron transfer (ET) is a fundamental process underlying a wide range of chemical, electrochemical, and biological phenomena and applications. Its fundamental concepts and theories have been established over several decades through seminal works − and are now systematically presented in standard textbooks. , However, achieving a detailed understanding of ET kinetics at electrochemical interfaces (electrochemical ET) remains a daunting challenge due to several layers of complexity. First, the experimentally observable electric current is due to the reaction kinetics of all elementary ET steps which could form a complex reaction pathway. While simplified concepts such as potential determining step , and rate-determining step , have been developed and widely used, they have been shown to be insufficient in many cases, , and a full microkinetic model with all ET steps − is required.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Second, each elementary ET step occurs in a highly complex, heterogeneous nanoscale interfacial region, namely, the electrical double layer (EDL) where the local reaction environment can be drastically different from the bulk conditions. In this sense, a comprehensive understanding of electrochemical ET needs to integrate the theory of ET itself and the EDL theory. EDL effects on electrochemical reactions have been extensively discussed in recent literature. ,,−</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Third, each elementary ET step in the EDL is a complex process involving the tunnelling of electrons between the electrode surface and redox species, accompanied by reorganization of the nuclear configuration from that of the initial state to that of the final state. Such nuclear reorganization, in a simple yet common scenario, includes reorganization of both the redox species itself (inner-sphere reorganization), i.e., adjustments of bond lengths and angles within the redox species, as well as its solvent environment (outer-sphere or solvent reorganization), e.g., changes in solvent polarization in response to charge redistribution. This scenario corresponds to outer-sphere ET and represents the theoretical minimum of ET, as the chemical structure of the redox species is preserved.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">In more complex cases, bond formation or breaking may occur during the ET process, e.g., chemisorption of the redox species onto the electrode surface, as in ion-coupled ET, or intramolecular bond dissociation, as in bond-breaking ET; such processes are referred to as inner-sphere ET. In general, descriptions of the ET process are based on the separation of fast electron tunnelling and slow nuclear reorganization, in which the nuclei first reorganize to a prerequisite configuration that permits instantaneous electron tunnelling. Electron tunnelling can be viewed as electronic transitions between the manifold of electronic states of the electrode surface and the valence electronic states of the redox species, which are coupled with nuclear dynamics.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Slower nuclear dynamics and stronger electronic coupling between the electrode surface and redox species both lead to stronger electron–nuclear coupling during the tunnelling process (as discussed in Section ). As the electron–nuclear coupling strength, which can be characterized by the Landau–Zener parameter, increases from weak to strong, the electron tunnelling probability increases, and the ET process crosses over from the nonadiabatic to the adiabatic limit.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Overall, ET theory at electrochemical interfaces necessitates theoretical treatments of nuclear reorganization, electron transitions between the electrode surface and redox species, and nuclear dynamics in both nonadiabatic and adiabatic reactions. This review aims to elucidate how these physical aspects contribute to ET kinetics and address the underlying concepts, theoretical basis, and computational parametrization of ET theories. This is achieved through detailed derivations of key equations that are frequently met in the literature while their derivations cannot be easily traced. By providing these details that have often been considered trivial in old papers, the present review will hopefully serve as an instrumental resource for undergraduate and graduate students who are not satisfied with just using the equations but want to know how they are obtained.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">To use these theoretical concepts in practice as explanatory and predictive methods, we discuss the application of theoretical computational methods, such as density functional theory (DFT) and molecular dynamics (MD) simulations, to simulate diabatic and adiabatic free energy surfaces (FESs) and quantities such as electronic coupling constants, reorganization energies, and solvent dynamics that influence ET rates. The examined quantities include nuclear reorganization energy, electronic coupling strength between the electrode surface and redox species, as well as those relevant to nuclear dynamics, such as the nuclear frequency, nuclear relaxation time, and friction. Important know-hows and existing challenges in computational parametrization of ET theories will be discussed.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">In the remainder of the Introduction, we clarify in detail several central concepts and approximations used in ET theory, and outline the historical development of ET theories. In Section , we introduce the general reaction rate theory, reaction coordinates (RCs), and time scales in electrochemistry. In Section , we focus on the Marcus theory of ET kinetics with emphasis on nuclear reorganization, in which the inner sphere (i.e., the redox species) is treated as a set of harmonic vibrational modes and the outer sphere (i.e., the solvent) as a dielectric continuum, and a single effective nuclear coordinate is introduced to describe their reorganization.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Sections and formulate ET rates under weak and strong electronic coupling between the electrode surface and redox species, primarily based on time-dependent perturbation theory and model Hamiltonian approach, respectively, while Section addresses the intermediate coupling regime with explicit consideration of nuclear dynamics based on generalized Langevin equation and Landau–Zener theory. As two commonly encountered types of inner-sphere ET in electrocatalytic reactions, namely chemisorption and bond-breaking ET, these processes can be treated theoretically by incorporating additional nuclear coordinates, i.e., reaction coordinates, associated with bond formation or breaking, such as the distance between the electrode surface and redox species in chemisorption, or the distance between two fragments in bond-breaking ET. Corresponding theoretical considerations are presented in Section .</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The impact of the EDL on ET kinetics is discussed in Section , mainly within a recent semiclassical continuum model of the EDL. − This gradual progression underscores the importance of nuclear reorganization, the electronic structure of the electrode surface, electrocatalytic effects, adiabaticity, and nonergodicity.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Given the breadth and variety of electrochemical ET, this review is by no means comprehensive. Focusing on metallic electrodes, this review does not cover ET at semiconductors and other materials; interested readers are referred to the classical review by Gerischer and more recent review by Santos and Schmickler. Long-range electrochemical ET reactions and ET reactions at semiconductor electrodes, which are usually considered nonadiabatic and share many concepts with ET reactions at metallic electrodes, will be briefly discussed in Section . A more comprehensive review has recently been provided by Nazmutdinov and Ulstrup and their co-workers.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Neither do we discuss proton-coupled electron transfer (PCET), as its theoretical description depends on the relative time scales of proton motion in different regimes and treatment of nuclear quantum effects for the transferring proton; excellent reviews are available in the literature. − Furthermore, we do not extensively discuss the applications of ET theory but refer readers to other excellent sources. − The preprint version of this manuscript is available in the arXiv repository.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Reaction Plane/Volume and Work Term</h3>
+<div class="para">
+<div class="en">The ET rate inherently depends on the distance from the electrode surface, as electronic coupling strength between the electrode surface and redox species, , solvent environment, and local concentration of redox species vary with the distance. Given that the electronic coupling strength decays exponentially from the electrode surface with a characteristic length of only a few angstroms, the electron tunnelling probability rapidly becomes negligible beyond this distance such that appreciable tunnelling occurs only for redox species within a finite volume near the electrode surface, referred to as the reaction volume. The reversible work is required for the redox species in the bulk solution to pass through the diffuse layer of the EDL to reach the reaction volume, which has a characteristic thickness corresponding to the Debye length of typically several nanometers.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">This work term mainly involves overcoming the changes in the solvation free energy and electrostatic potential energy due to the presence of the interfacial electric field; hence it depends on the local reaction environment, and its effect on ET kinetics is discussed in Section . As discussed, as the redox species approaches the electrode surface, the electron tunnelling probability increases rapidly due to stronger electronic coupling. However, the local concentration of the redox species decreases sharply because of repulsive interactions with the electrode surface. As a result, ET faces two competing effects: shorter distances would increase the electron tunnelling probability and thus increase the intrinsic rate constant but simultaneously reduce the local reactant concentration and thereby suppress the overall ET rate by the law of mass action.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Therefore, ET has an optimal distance at which the tunnelling probability and reactant concentration make the maximal contribution to the ET rate. This optimal distance can be identified as the reaction plane. Herein, we consider the reduced species donating an electron to the electrode surface (oxidation reaction) and oxidized species accepting an electron from the electrode surface (reduction reaction), each at its respective reaction plane for simplicity. A more precise evaluation of the ET rate can be achieved by integrating over the reaction volume, , which will be discussed in Section .</div>
+<div class="zh">因此，电子转移（ET）存在一个最佳距离，在该距离下，隧穿概率和反应物浓度对电子转移速率的贡献最大。这个最佳距离可以被确定为反应平面。在此，为了简化，我们考虑还原态物种向电极表面给出一个电子（氧化反应）和氧化态物种从电极表面接受一个电子（还原反应），分别处于各自的反应平面。通过对反应体积进行积分，可以更精确地评估电子转移速率，这将在第...节中讨论。</div>
+<span class="tag t">🔬 <b>ET</b> 电子转移 —— Electron Transfer，电子在分子或原子间的转移过程｜考纲：通用</span>
+<span class="tag t">🔬 <b>tunnelling probability</b> 隧穿概率 —— 粒子穿过势垒的概率｜考纲：通用</span>
+<span class="tag t">🔬 <b>reaction plane</b> 反应平面 —— 电子转移发生时的最佳距离平面｜考纲：电化学</span>
+<span class="tag t">🔬 <b>reaction volume</b> 反应体积 —— 发生反应的空间范围｜考纲：通用</span>
+<span class="tag t">🔬 <b>reduced species</b> 还原态物种 —— 得到电子或失去氧的分子/离子｜考纲：氧化还原反应</span>
+<span class="tag w">⭐ <b>optimal</b> <i>adj.</i> 最佳的 — <i>optimal distance</i></span>
+<span class="tag w">⭐ <b>contribution</b> <i>n.</i> 贡献 — <i>make the maximal contribution to</i></span>
+<span class="tag w">⭐ <b>identify</b> <i>v.</i> 确定/识别 — <i>can be identified as</i></span>
+<span class="tag w">⭐ <b>donating</b> <i>v.</i> 给出/捐赠 — <i>donating an electron</i></span>
+<span class="tag w">⭐ <b>respective</b> <i>adj.</i> 各自的 — <i>respective reaction plane</i></span>
+<span class="tag w">⭐ <b>precise</b> <i>adj.</i> 精确的 — <i>precise evaluation</i></span>
+<span class="tag c">📐 <b>A has an optimal distance at which B...</b> 描述某过程存在一个最佳条件（距离/时间等） — 仿写：The reaction rate has an optimal temperature at which enzyme activity is highest.</span>
+<span class="tag c">📐 <b>A can be achieved by B...</b> 表示结果可以通过某种方法/手段获得 — 仿写：A deeper understanding can be achieved by reading more books.</span>
+</div>
+<h3>Two-State/Level Model for ET</h3>
+<div class="para">
+<div class="en">As the electron donor or acceptor in electrochemical ET is a semi-infinite surface, the electronic structure of the electrode surface is essential for determining the intrinsic ET kinetics. Unlike the discrete electronic levels of an atom or a molecule, the electronic states of an electrode have a continuum of electronic states, i.e., energy bands, due to the overlap of atomic orbitals in the solid. These energy bands exhibit a continuous energy distribution characterized by the electron density of states (DOS). For metallic electrodes, electrons are filled up to the Fermi level at absolute zero temperature. At finite temperatures, the electron occupancy probability transitions smoothly from unity to zero due to the temperature dependence of the Fermi–Dirac distribution.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">This transition, dictated by the Fermi–Dirac distribution, spans an energy interval of several k B T, approximately 100 meV at room temperature.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Before treating all electronic states, it is beneficial to first consider the ET between a specific electronic state k on the metal surface and the valence electronic state a of the redox species (two-level system) to develop conceptual understanding. In this case, depending on whether the electron resides in the electronic state a or k, we can immediately recognize two stable electronic states of the ET system: a reduced one, including the reduced species and its solvation structure, and an oxidized one, including the oxidized species, its solvation structure, and the electron in the electronic state k. It is expected that the reduced and oxidized states will reach their minimum free energies at their respective equilibrium nuclear configurations, which includes both the redox species and the solvent.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The rate constant is then given as the number of transitions per unit time between the reduced and oxidized states, where each transition involves the quantum transition of the electron between the electronic states k and a, along with changes in nuclear configuration.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Franck–Condon Principle, Diabatic Free Energy Surface, and Nuclear Reorganization</h3>
+<div class="para">
+<div class="en">Owing to the almost instantaneous nature of electron tunnelling compared to the time scale of nuclear motion (see Section for details), as a first approximation the nuclear configuration can be assumed to remain frozen during electron transitions between the different electronic states: this is the Franck–Condon principle. When the system is in the oxidized state at its equilibrium nuclear configuration, the corresponding reduced state at this configuration has significantly higher free energy as this nuclear configuration is far from the equilibrium for the reduced state. This means that there is a substantial “Franck-Condon barrier” or a vertical energy gap for the electron transition and the tunnelling probability is low.</div>
+<div class="zh">由于电子隧穿几乎瞬间发生，而核运动的时间尺度要长得多（详见第X节），作为第一近似，可以假设核构型在电子在不同电子态之间跃迁时保持冻结：这就是弗兰克-康登原理。当系统处于氧化态且核构型处于平衡位置时，该构型下的对应还原态具有显著更高的自由能，因为该核构型对于还原态来说远离平衡位置。这意味着电子跃迁存在显著的“弗兰克-康登势垒”或垂直能隙，且隧穿概率很低。</div>
+<span class="tag t">🔬 <b>Electron tunnelling</b> 电子隧穿 —— 电子在势垒两侧发生的量子跃迁现象｜考纲：量子化学·电子跃迁</span>
+<span class="tag t">🔬 <b>Nuclear configuration</b> 核构型 —— 分子中原子核的空间排列状态｜考纲：结构化学·分子结构</span>
+<span class="tag t">🔬 <b>Franck-Condon principle</b> 弗兰克-康登原理 —— 电子跃迁时核构型瞬间冻结的原理｜考纲：量子化学·光谱学</span>
+<span class="tag t">🔬 <b>Vertical energy gap</b> 垂直能隙 —— 垂直跃迁所需的能量差｜考纲：量子化学·光谱学</span>
+<span class="tag t">🔬 <b>Tunnelling probability</b> 隧穿概率 —— 电子发生隧穿效应的可能性｜考纲：量子化学·电子跃迁</span>
+<span class="tag w">⭐ <b>Instantaneous</b> <i>adj.</i> 瞬间的 — <i>almost instantaneous nature</i></span>
+<span class="tag w">⭐ <b>Approximation</b> <i>n.</i> 近似 — <i>as a first approximation</i></span>
+<span class="tag w">⭐ <b>Corresponding</b> <i>adj.</i> 对应的 — <i>corresponding reduced state</i></span>
+<span class="tag w">⭐ <b>Significantly</b> <i>adv.</i> 显著地 — <i>significantly higher free energy</i></span>
+<span class="tag w">⭐ <b>Substantial</b> <i>adj.</i> 大量的/实质性的 — <i>substantial barrier</i></span>
+<span class="tag w">⭐ <b>Barrier</b> <i>n.</i> 势垒 — <i>Franck-Condon barrier</i></span>
+<span class="tag c">📐 <b>Owing to..., as a first approximation...</b> 表原因/假设 — 仿写：用于引出基于某种比较或近似条件的结论</span>
+<span class="tag c">📐 <b>When..., ... has ... as ...</b> 表条件/解释 — 仿写：用于描述特定条件下的状态及其原因</span>
+</div>
+<div class="para">
+<div class="en">In other words, the system is far from a nuclear configuration where the two states have the same energy and where the resonance between the states leads to high electron tunnelling probability. To remove this barrier and to achieve the resonance condition, the nuclei of the redox species and solvent need to gradually reorganize into a configuration away from the equilibrium in the oxidized state toward that of the reduced state. In this process, the oxidized state moves out of equilibrium, raising its free energy, while the reduced state approaches its equilibrium, lowering its free energy. At some nonequilibrium nuclear configurations resulting from the nuclear reorganization, the oxidized and reduced states have the same free energy, the resonance condition is satisfied, and electron tunnelling can take place at the maximal probability.</div>
+<div class="zh">换句话说，该系统远离一种核构型，即两种状态具有相同的能量，且状态间的共振导致高电子隧穿概率。为了消除这种障碍并实现共振条件，氧化还原物种和溶剂的原子核需要逐渐重组，形成一种偏离氧化态平衡、指向还原态平衡的构型。在此过程中，氧化态偏离平衡，升高其自由能，而还原态接近平衡，降低其自由能。在由核重组产生的一些非平衡核构型下，氧化态和还原态具有相同的自由能，共振条件得到满足，电子隧穿可以以最大概率发生。</div>
+<span class="tag t">🔬 <b>electron tunnelling</b> 电子隧穿 —— 微观粒子穿越势垒的现象｜考纲：物理化学·量子力学基础</span>
+<span class="tag t">🔬 <b>redox species</b> 氧化还原物种 —— 发生氧化还原反应的物质｜考纲：化学原理·氧化还原反应</span>
+<span class="tag t">🔬 <b>nuclear configuration</b> 核构型 —— 原子核周围电子排布的状态｜考纲：结构化学·原子结构</span>
+<span class="tag t">🔬 <b>free energy</b> 自由能 —— 判断化学反应自发性的热力学量｜考纲：热力学·吉布斯自由能</span>
+<span class="tag t">🔬 <b>resonance condition</b> 共振条件 —— 电子转移发生所需的特定能量匹配状态｜考纲：物理化学·电子转移理论</span>
+<span class="tag w">⭐ <b>probability</b> <i>n.</i> 概率 — <i>high electron tunnelling probability</i></span>
+<span class="tag w">⭐ <b>barrier</b> <i>n.</i> 障碍 — <i>remove this barrier</i></span>
+<span class="tag w">⭐ <b>gradually</b> <i>adv.</i> 逐渐 — <i>gradually reorganize</i></span>
+<span class="tag w">⭐ <b>approach</b> <i>v.</i> 接近 — <i>approaches its equilibrium</i></span>
+<span class="tag w">⭐ <b>resulting</b> <i>adj.</i> 产生的 — <i>resulting from the nuclear reorganization</i></span>
+<span class="tag c">📐 <b>To remove this barrier and to achieve..., ... need to...</b> 表达为了达到某种目的而采取的行动 — 仿写：仿写：To solve this problem and to improve efficiency, the team need to...</span>
+<span class="tag c">📐 <b>In this process, the A moves out of..., raising its B, while the C approaches its D, lowering its E.</b> 描述过程中两个对立动作及其产生的结果 — 仿写：仿写：In the reaction, the reactant moves out of equilibrium, raising its energy, while the product approaches its equilibrium, lowering its energy.</span>
+</div>
+<div class="para">
+<div class="en">The rearrangement of the nuclei from the equilibrium configuration of the reactant state (oxidized or reduced state) to these nonequilibrium configurations is referred to as nuclear reorganization.</div>
+<div class="zh">从反应物状态（氧化态或还原态）的平衡构型到这些非平衡构型的核重排作用，被称为核重排。</div>
+<span class="tag t">🔬 <b>equilibrium configuration</b> 平衡构型 —— 反应物处于最低能量时的稳定状态｜考纲：化学反应原理·化学平衡</span>
+<span class="tag t">🔬 <b>reactant state</b> 反应物状态 —— 反应发生前的初始状态｜考纲：化学反应原理·化学反应速率</span>
+<span class="tag t">🔬 <b>nuclear reorganization</b> 核重排 —— 反应过程中原子核的重新排列过程｜考纲：化学反应原理·化学反应速率</span>
+<span class="tag w">⭐ <b>rearrangement</b> <i>n.</i> 重新排列 — <i>rearrangement of the nuclei</i></span>
+<span class="tag w">⭐ <b>configuration</b> <i>n.</i> 构型 — <i>equilibrium configuration</i></span>
+<span class="tag w">⭐ <b>referred to as</b> <i>phrase</i> 被称为/指代为 — <i>is referred to as nuclear reorganization</i></span>
+<span class="tag c">📐 <b>The [noun phrase] from [source] to [destination] is referred to as [term].</b> 定义/命名一个过程或现象 — 仿写：用于定义特定的物理或化学过程</span>
+</div>
+<div class="para">
+<div class="en">The nuclear reorganization is driven by thermal fluctuations of the nuclei. For the ET system consisting of N nuclei in both the redox species and the surrounding solvent, thermal fluctuations of the nuclear coordinates naturally lead to 3N-dimensional free energy surfaces (FESs) for the oxidized and reduced states. Rather than using the highly complex 3N-dimensional FES, the 3N nuclear coordinates can be projected onto an effective one-dimensional nuclear coordinate ξ as the RC which captures the overall or collective nuclear reorganization driving the ET; the corresponding FESs along this nuclear coordinate are schematically plotted in Figure a. The two minima correspond to the oxidized (blue line) and reduced (red line) states at their respective equilibrium nuclear coordinates.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Small thermal fluctuations about the minima lead to parabolic FESs, as shown in Figure a, which constitute the typical graphical representation of Marcus theory. The Marcus parabolic representation becomes insufficient for ET reactions accompanied by major structural reorganizations, such as ligand substitution process and inner-sphere ET, , for which more specific theoretical treatments are required. The inner-sphere ET reactions, such as chemisorption and bond-breaking ET, are specifically discussed in Section . The difference in free energy between the minimum of the product and that of the reactant represents the reaction free energy, also known as the thermodynamic driving force of the reaction.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">If there is no electronic coupling between the electronic states k and a, corresponding to an infinite barrier or distance for electron tunnelling, electron tunnelling cannot occur, even at the intersection of the two FESs where the Franck–Condon barrier is practically zero. In this case, the electronic states of the oxidized or reduced states remain unchanged as the nuclear configuration fluctuates. This contrasts with the adiabatic approximation (Born–Oppenheimer approximation), where the motions of electrons and nuclei are concerted and electrons adjust instantaneously to nuclear motion. For this reason, we refer to the FESs of the oxidized and reduced states as the diabatic FESs, and label them according to their electronic states as the diabatic state k and the diabatic state a, respectively.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Adiabatic Free Energy Surface</h3>
+<div class="para">
+<div class="en">If sufficiently large electronic coupling exists between the electronic states k and a, the corresponding diabatic states are split into an adiabatic excited state β and an adiabatic ground state α, which give rise to two adiabatic FESs, as shown in Figure b. The coupling strength between the electronic states k and a can be characterized by the coupling matrix element, V, with twice its value corresponding to the energy gap between the adiabatic states at the point where the diabatic FESs cross. The characteristic region of the resonance splitting, i.e., sufficient electronic coupling, is denoted as Δξ, with ξ1 and ξ2 representing its boundaries. Beyond this region, the system remains in the adiabatic state α due to the large energy gap between the adiabatic states α and β.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">It is clear that the adiabatic state α resembles the diabatic state k for ξ &lt; ξ1 and the diabatic state a for ξ &lt; ξ2. Therefore, these two regions can be referred to as the reactant region and the product region, respectively. In the region within Δξ, the lower adiabatic ground state α is a constructive superposition of the diabatic states k and a, while the upper or excited adiabatic state β results from the destructive superposition of the diabatic states. Adiabatic ET then proceeds within the Δξ on the adiabatic FES of the ground state α and Δξ is the region where the electron transition actually occurs, and it is thus referred to as the transition region herein. However, when the system crosses this region, the state α has a certain probability of being excited to the state β due to the relatively small vertical energy gap compared to the reactant and product regions.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Evidently, this probability increases as the coupling strength V decreases. In other words, a stronger electronic coupling leads to a higher probability of electron transition along the adiabatic FES of the state α.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Effective Nuclear Frequency, Activation Free Energy, and Electronic Transmission Coefficient</h3>
+<div class="para">
+<div class="en">As shown in Figure b, for ET to occur, the nuclear configuration first fluctuates to a prerequisite configuration at the nuclear coordinate ξ1, after which the electron transition proceeds as the system crosses the transition region Δξ. Within this picture, the rate constant k ET, defined as the number of successful electron transitions per unit time, therefore depends on three key factors: (i) the effective nuclear frequency of thermal fluctuations (v n), which sets the number of attempts for the system to cross the transition region per unit time; (ii) the free energy barrier that the system must overcome (ΔG ≠), defined as the free energy difference between the top of the adiabatic ground state FES and the minimum in the reactant region.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">This barrier determines the probability of observing the prerequisite nuclear configuration through the Boltzmann factor ( e−ΔG≠/kBT ), where k B is the Boltzmann constant and T is the absolute temperature, assuming thermal equilibrium within the reactant region; and (iii) the probability of successful electron transition crossing the transition region, denoted by κelthe electronic transmission coefficient or tunnelling factor. , Combined, these elementary considerations give the rate constant as</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Generalized Langevin Equation and Friction</h3>
+<div class="para">
+<div class="en">A general separation between the system (S) and the bath (B) is achieved using the Zwanzig-Caldeira-Leggett (ZCL) Hamiltonian ,</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<hr></body></html>

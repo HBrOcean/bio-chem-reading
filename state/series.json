@@ -225,5 +225,27 @@
     "standardized analytical chemistry curriculum"
    ]
   }
+ ],
+ "生物化学·氨基酸与蛋白质": [
+  {
+   "date": "2026-12-12",
+   "title": "Camel Milk Shelf Life Optimization: Physicochemical Deterioration, Bioactive Pre",
+   "terms": [
+    "comparator species",
+    "deterioration mechanisms",
+    "analytical conclusions"
+   ]
+  }
+ ],
+ "物理化学·电化学与动力学": [
+  {
+   "date": "2026-12-12",
+   "title": "Electrochemical Electron Transfer: Key Concepts, Theories, and Parameterization ",
+   "terms": [
+    "ET",
+    "tunnelling probability",
+    "reaction plane"
+   ]
+  }
  ]
 }

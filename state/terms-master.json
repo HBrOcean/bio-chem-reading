@@ -1136,5 +1136,144 @@
   "syllabus": "科学探究·实验设计",
   "count": 1,
   "last": "2026-12-11"
+ },
+ "comparator species": {
+  "en": "comparator species",
+  "zh": "比较物种",
+  "note": "用于对比的参照生物或材料",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "deterioration mechanisms": {
+  "en": "deterioration mechanisms",
+  "zh": "降解机制",
+  "note": "导致材料或生物体结构破坏的过程",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "analytical conclusions": {
+  "en": "analytical conclusions",
+  "zh": "分析结论",
+  "note": "基于数据分析得出的最终判断",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "et": {
+  "en": "ET",
+  "zh": "电子转移",
+  "note": "Electron Transfer，电子在分子或原子间的转移过程",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "tunnelling probability": {
+  "en": "tunnelling probability",
+  "zh": "隧穿概率",
+  "note": "粒子穿过势垒的概率",
+  "count": 2,
+  "last": "2026-12-12",
+  "syllabus": "量子化学·电子跃迁"
+ },
+ "reaction plane": {
+  "en": "reaction plane",
+  "zh": "反应平面",
+  "note": "电子转移发生时的最佳距离平面",
+  "syllabus": "电化学",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "reaction volume": {
+  "en": "reaction volume",
+  "zh": "反应体积",
+  "note": "发生反应的空间范围",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "reduced species": {
+  "en": "reduced species",
+  "zh": "还原态物种",
+  "note": "得到电子或失去氧的分子/离子",
+  "syllabus": "氧化还原反应",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "electron tunnelling": {
+  "en": "Electron tunnelling",
+  "zh": "电子隧穿",
+  "note": "电子在势垒两侧发生的量子跃迁现象",
+  "syllabus": "物理化学·量子力学基础",
+  "count": 2,
+  "last": "2026-12-12"
+ },
+ "nuclear configuration": {
+  "en": "Nuclear configuration",
+  "zh": "核构型",
+  "note": "分子中原子核的空间排列状态",
+  "syllabus": "结构化学·原子结构",
+  "count": 2,
+  "last": "2026-12-12"
+ },
+ "franck-condon principle": {
+  "en": "Franck-Condon principle",
+  "zh": "弗兰克-康登原理",
+  "note": "电子跃迁时核构型瞬间冻结的原理",
+  "syllabus": "量子化学·光谱学",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "vertical energy gap": {
+  "en": "Vertical energy gap",
+  "zh": "垂直能隙",
+  "note": "垂直跃迁所需的能量差",
+  "syllabus": "量子化学·光谱学",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "redox species": {
+  "en": "redox species",
+  "zh": "氧化还原物种",
+  "note": "发生氧化还原反应的物质",
+  "syllabus": "化学原理·氧化还原反应",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "free energy": {
+  "en": "free energy",
+  "zh": "自由能",
+  "note": "判断化学反应自发性的热力学量",
+  "syllabus": "热力学·吉布斯自由能",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "resonance condition": {
+  "en": "resonance condition",
+  "zh": "共振条件",
+  "note": "电子转移发生所需的特定能量匹配状态",
+  "syllabus": "物理化学·电子转移理论",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "equilibrium configuration": {
+  "en": "equilibrium configuration",
+  "zh": "平衡构型",
+  "note": "反应物处于最低能量时的稳定状态",
+  "syllabus": "化学反应原理·化学平衡",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "reactant state": {
+  "en": "reactant state",
+  "zh": "反应物状态",
+  "note": "反应发生前的初始状态",
+  "syllabus": "化学反应原理·化学反应速率",
+  "count": 1,
+  "last": "2026-12-12"
+ },
+ "nuclear reorganization": {
+  "en": "nuclear reorganization",
+  "zh": "核重排",
+  "note": "反应过程中原子核的重新排列过程",
+  "syllabus": "化学反应原理·化学反应速率",
+  "count": 1,
+  "last": "2026-12-12"
  }
 }
