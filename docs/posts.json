@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-13",
+  "subject": "bio",
+  "topic": "生物化学·酶与米氏动力学",
+  "title": "The return of metabolism: biochemistry and physiology of glycolysis.",
+  "file": "archive/2026-12/bio-2026-12-13.html",
+  "md": "archive/2026-12/bio-2026-12-13.md",
+  "docx": "archive/2026-12/bio-2026-12-13.docx",
+  "audio": "",
+  "terms": 19
+ },
+ {
+  "date": "2026-12-13",
+  "subject": "chem",
+  "topic": "原子结构与周期律",
+  "title": "Magnetic order in Tsai-type icosahedral quasicrystals and periodic approximants.",
+  "file": "archive/2026-12/chem-2026-12-13.html",
+  "md": "archive/2026-12/chem-2026-12-13.md",
+  "docx": "archive/2026-12/chem-2026-12-13.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
   "date": "2026-12-12",
   "subject": "bio",
   "topic": "生物化学·氨基酸与蛋白质",

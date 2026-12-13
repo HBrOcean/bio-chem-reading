@@ -247,5 +247,23 @@
     "reaction plane"
    ]
   }
+ ],
+ "生物化学·酶与米氏动力学": [
+  {
+   "date": "2026-12-13",
+   "title": "The return of metabolism: biochemistry and physiology of glycolysis.",
+   "terms": [
+    "catabolized",
+    "metabolic intermediates",
+    "biosynthesis"
+   ]
+  }
+ ],
+ "原子结构与周期律": [
+  {
+   "date": "2026-12-13",
+   "title": "Magnetic order in Tsai-type icosahedral quasicrystals and periodic approximants.",
+   "terms": []
+  }
  ]
 }

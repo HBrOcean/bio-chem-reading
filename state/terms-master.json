@@ -1275,5 +1275,52 @@
   "syllabus": "化学反应原理·化学反应速率",
   "count": 1,
   "last": "2026-12-12"
+ },
+ "catabolized": {
+  "en": "catabolized",
+  "zh": "分解代谢",
+  "note": "将大分子或营养物质分解为小分子并释放能量的过程",
+  "syllabus": "新陈代谢·物质代谢",
+  "count": 1,
+  "last": "2026-12-13"
+ },
+ "metabolic intermediates": {
+  "en": "metabolic intermediates",
+  "zh": "代谢中间体",
+  "note": "代谢途径中产生的、可用于合成其他物质的中间化合物",
+  "syllabus": "新陈代谢·物质代谢",
+  "count": 1,
+  "last": "2026-12-13"
+ },
+ "biosynthesis": {
+  "en": "biosynthesis",
+  "zh": "生物合成",
+  "note": "利用代谢中间体合成生物大分子（如蛋白质、核酸）的过程",
+  "syllabus": "新陈代谢·物质代谢",
+  "count": 1,
+  "last": "2026-12-13"
+ },
+ "glycolysis": {
+  "en": "glycolysis",
+  "zh": "糖酵解",
+  "note": "葡萄糖分解代谢为丙酮酸的过程",
+  "syllabus": "糖代谢·糖酵解",
+  "count": 2,
+  "last": "2026-12-13"
+ },
+ "pyruvate": {
+  "en": "pyruvate",
+  "zh": "丙酮酸",
+  "note": "糖酵解的最终产物，也是三羧酸循环的进入点",
+  "syllabus": "糖代谢·糖酵解",
+  "count": 1,
+  "last": "2026-12-13"
+ },
+ "pathways": {
+  "en": "pathways",
+  "zh": "途径",
+  "note": "生物体内物质代谢的路径",
+  "count": 1,
+  "last": "2026-12-13"
  }
 }
