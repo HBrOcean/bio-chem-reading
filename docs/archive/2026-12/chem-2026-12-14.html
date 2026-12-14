@@ -1,0 +1,257 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日精读 · chem · 2026-12-14</title><style>
+:root{--fg:#1f2328;--dim:#656d76;--line:#e5e7eb;--bg:#fbfaf8;--accent:#0d6efd}
+*{box-sizing:border-box}
+body{margin:0;padding:16px 14px 60px;background:var(--bg);color:var(--fg);
+font:16px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:860px;margin:0 auto}
+h1{font-size:22px;line-height:1.4;margin:8px 0 4px}
+h2{font-size:19px;margin:32px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:16px;margin:22px 0 8px;color:var(--dim)}
+.meta{color:var(--dim);font-size:13px;margin-bottom:18px}
+.para{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0}
+.en{color:#3b4252;font-size:15px;font-style:italic}
+.zh{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.tag{display:block;margin:6px 0;font-size:14px;line-height:1.6;padding-left:2px}
+.t{color:#0b5cad} .w{color:#8a4b00} .c{color:#0a7a4a}
+.warn{color:#b45309;background:#fef3c7;border-radius:6px;padding:4px 8px}
+figure{margin:16px 0;text-align:center}
+figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+figcaption{font-size:12.5px;color:var(--dim);margin-top:6px;text-align:left}
+audio{width:100%;margin:8px 0}
+.nav{position:sticky;bottom:0;background:rgba(251,250,248,.95);backdrop-filter:blur(6px);
+border-top:1px solid var(--line);padding:8px 0;font-size:13px;color:var(--dim)}
+</style></head><body><h1>每日精读（化学）｜ 2026-12-14</h1>
+<h2>Carbon Nanodots from an In Silico Perspective.</h2>
+<div class="para">
+<span class="tag">Mocci F et al. (2022) Chemical reviews ｜ 被引 59 ｜ DOI: <code>10.1021/acs.chemrev.1c00864</code></span>
+</div>
+<h3>Introduction</h3>
+<div class="para">
+<div class="en">Nanosized systems of low dimensions have inspired the new research area known as “nanotechnology” since the mid-70s, when the very term was coined by Norio Taniguchi on a conference of production engineering in Tokyo.1 Tiny semiconductor nanostructures could be produced in laboratories and were called “quantum wells”, “quantum wires”, or “quantum dots”. In quantum dots (QD) the electron gas is restricted in a semiconductor heterostructure by electrostatic gates creating a bowl-like potential trapping the conduction electrons making it an artificial atom structure. Their quantum properties could be modified and controlled by moving the gates, modifying the atomistic microstructure of the dot either geometrically or by doping with impurities, this way shifting the band gap, or by applying fields.2</div>
+<div class="zh">自20世纪70年代中期以来，低维纳米系统激发了被称为“纳米技术”的新研究领域，当时该术语由东京生产工程会议上Norio Taniguchi创造。实验室可以制备微小的半导体纳米结构，它们被称为“量子阱”、“量子线”或“量子点”。在量子点（QD）中，电子气被限制在半导体异质结构中，由静电门产生碗状势阱捕获导带电子，使其成为人工原子结构。通过移动门、几何上或通过杂质掺杂改变点的原子微观结构，或施加电场，可以修改和控制其量子性质，从而改变能带隙。</div>
+<span class="tag t">🔬 <b>Quantum dots (QD)</b> 量子点 —— 人工原子结构，电子被限制在纳米尺度，具有量子效应｜考纲：通用</span>
+<span class="tag t">🔬 <b>Semiconductor heterostructure</b> 半导体异质结构 —— 由两种不同半导体材料组成的结构，用于限制载流子｜考纲：通用</span>
+<span class="tag t">🔬 <b>Electrostatic gates</b> 静电门 —— 施加电压的电极，用于调控量子点的能级和电子状态｜考纲：通用</span>
+<span class="tag t">🔬 <b>Band gap</b> 能带隙 —— 价带顶到导带底的能量差，决定材料的导电性｜考纲：通用</span>
+<span class="tag w">⭐ <b>inspired</b> <i>v.</i> 激励，启发 — <i>inspired the new research area</i></span>
+<span class="tag w">⭐ <b>coined</b> <i>v.</i> 创造（术语），杜撰 — <i>the very term was coined</i></span>
+<span class="tag w">⭐ <b>produced</b> <i>v.</i> 制备，生产 — <i>could be produced in laboratories</i></span>
+<span class="tag w">⭐ <b>restricted</b> <i>v.</i> 限制，约束 — <i>the electron gas is restricted</i></span>
+<span class="tag w">⭐ <b>modifying</b> <i>v.</i> 修改，改变 — <i>modifying the atomistic microstructure</i></span>
+<span class="tag c">📐 <b>Their [A] could be [B] by [C], [D], this way [E], or by [F].</b> 表并列手段，引出多种调控量子点性质的方法 — 仿写：仿写：Their [性能] could be [改变] by [方法1], [方法2], this way [结果1], or by [方法3].</span>
+</div>
+<div class="para">
+<div class="en">Several types of nanodots have been introduced since the pioneering days, all having unique optical, chemical, and electronic properties. Today, carbon dots (CDs), which are carbon-based nanoparticles with a remarkable fluorescence, represent an intensively studied family of nanodots. The term is derived from its semiconductor-based counterpart (QD),3 whose optical properties primarily depend on size and shape.4</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Since their serendipitous discovery in 2004 by Xu and colleagues during the purification of single-walled carbon nanotubes,5 CDs have received considerable attention because of their extraordinary properties and ease of syntheses.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Within the CD family, carbon atoms can arrange into one or more of the allotropes forms of carbon, from highly ordered graphene quantum dots (GQDs)6,7 to disordered carbonized polymer dots (CPDs).8,9 Carbon nanodots (CNDs) can be regarded somehow as intermediate between GQDs and CPDs in that CNDs share the characteristics both of the ordered quantum system of a few layers of sp2 graphene and of the disordered and cross-linked carbon chain of the conjugated polymer.10−12 Although there is not a clear-cut separation between different classes of dots, the shape of GQDs and CNDs differs in that the height of the former is smaller than the lateral size, while the latter can be nearly spherical.13</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">CNDs are carbon-based nanoparticles (NPs) or 0D nanostructures with all three dimensions &lt;10 nm, and they are frequently described by the “core-shell” model, in which an sp2 ordered core structure is surrounded by a disordered sp3 shell. Disordered CND core structures with various sp2/sp3 ratios have also been reported, with the disorder degree being dependent on synthesis and environmental conditions, resulting in surface oxidation or elemental doping.9 The latter has been largely applied to boost and tune the optical features of CNDs, which are characterized by an efficient visible emission, typically ranging from the blue-green range of the visible spectrum with the peculiar feature that the observed emission is, in general, excitation dependent: the emission peak red-shifts as the excitation wavelength increases.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">These features, shared with GQDs and CPDs, although ascribed to different emission mechanisms,13 compete with those of inorganic quantum dots and organic dyes but are connected with unmatched low toxicity, chemical inertness, high compatibility with the biological environment, large photostability, and water solubility/dispersibility. These properties make CNDs excellent candidates as suitable materials for luminescence based technological applications, such as display LEDs,14,15 drug delivery,16 for sensors,17 detectors,18 photocatalysis,19 biosensing, cell labeling, imaging,20 and thermoelectrics21 (Figure 1).</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>In Silico Methods for CND Studies</h3>
+<div class="para">
+<div class="en">In this section, the basic theory behind the computational methods used to study CND is summarized. For each method, the inferable information about CND properties is reported. It is important to note that, since the structure of the target system and its relationships with the chemical and physical properties are very complex, as mentioned in the previous section, some of the reported methods are applied to simplified models of CNDs, such as GQDs or CPDs. We will show, however, that results from such simplified models are also relevant for the more complex CND system.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Quantum Mechanical Methods</h3>
+<div class="para">
+<div class="en">The fundaments of quantum chemistry date back to late 1920s and the seminal paper of Dirac in 192924 with the well-known and often cited statement: “The underlying physical laws necessary for the mathematical theory of a large part of physics and the whole of chemistry are thus completely known, and the difficulty is only that the exact application of these laws leads to equations much too complicated to be soluble.” The equation became numerically soluble almost half a century later, thanks to mainframe computers along with numerous approximations to simplify the physical and mathematical description. Table 1 and Table 2 give an overview of relevant computational studies performed with QM methods, together with the properties that were calculated.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Early Ideas of Quantum Chemistry and the Hückel Model</h3>
+<div class="para">
+<div class="en">As there were no computational machines in the early years of quantum mechanics, there was time to think and lay a solid ground for molecular quantum mechanics. Early spectroscopic measurements did give the needed guidance. Ideas like the molecular orbital (MO) and valence bond (VB) models had their supporters and developers among the great pioneers of theoretical physics and chemistry.87 At the early stages, the complicated chemical and physical systems were addressed by very simple models like the Lewis dots in the valence shell electron pair repulsion model (VSEPR) for molecular geometries, MO diagrams for chemical bonding, or the free electron model for conjugated molecules assuming delocalized π-electrons.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Knowledge of intermolecular and intramolecular interactions grew from these studies, all contributing to understanding the nature of chemical bonding, electronic and molecular structures, and condensed phases. The first quantum chemical calculations on molecules of chemical interest were possible to be done solely with paper and pen by introducing approximation to the Schrödinger equation based on the combination of phenomenological, classical, and quantum mechanical models. Aromatic molecules and conjugated hydrocarbons, in particular, constituted ideal systems to test molecular quantum mechanics by applying the MO method proposed by Hückel (HMO).88,89 These types of molecules have regular topological structures and only one π-electron per atom. Additional σ-bonds could be attached for substituted derivatives.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">HMO introduces one-electron molecular orbitals as a linear combination of atomic orbitals to build molecular orbitals (LCAO-MO). However, without the spin function, there is no Pauli Exclusion Principle and there was originally no Pauli repulsion between the electrons. Despite the approximation level, HMO or the “simple Hückel method” (SHM) were successful theories in organic chemistry revealing details of quantum phenomena as well as being a solid framework to many more elaborate models. SHM was dramatically improved by Roald Hoffmann in his extended Hückel method (EHM)90 to treat both organic and inorganic molecules, inspired by a work of Wolfsberg and Helmholz,91,92 who used a decade earlier a Hückel type of MO theory in their pioneering work to compute spectra and electronic structure for transition metal complexes rather than applying the ligand-field theory.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">In spite of the generalizations, the EHM model with simple constant parameters was not enough to meet the complexity of generic molecular systems and to give accurate results, as it is a single electron method. The Hückel Hamiltonian is a simple starting model for tight-binding (TB) methods frequently used in materials science (vide infra). Historically, there have been a few attempts to improve the Hückel Hamiltonian and, in particular, to include sigma-electrons. For example, the Pariser–Parr-Pople (PPP) method included the Coulombic interactions between the atoms.93 PPP has two-electron interactions but uses so-called zero-differential overlap (ZDO) approximation, which eliminates most of the two-electron integrals and determines the rest of them empirically.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The Hückel method was applied to model ordinary and hydrogenated vacancies in large graphite-layers (from 114 to almost 4000 atoms)81 and to study the photoluminescence of functionalized CNDs.80 More recently, the extended Hückel method has been effectively applied to describe the optical properties of CNDs by Tepliakov et al.82 In their CND model, a disordered sp3 core was surrounded by partially hybridized sp2 islands (pyrene or perylene units). The computed absorption and emission properties match very well the experimental ones, relating the excitation-dependent emission to the sp2-sp3 relative content.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Although the EHM, relying only on valence electrons, is limited in the determination of the structural geometry of large organic molecules and its predictiveness largely depends on the parameters applied to calculate the electronic properties,94 the inverted core–shell model proposed by Tepliakov82 is worth mentioning and was further explored by other authors.53,79,95</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>From Particle-in-a-Box to Quantum Dots</h3>
+<div class="para">
+<div class="en">One of the simplest models to understand the quantization of energy in chemistry is the one-dimensional particle-in-a-box (PiB) model where a particle can move freely in a constrained linear space. This simple model demonstrated the failure of classical physics in describing many phenomena in the world of the tiny building blocks of atoms and molecules. PiB consists of a moving particle with a translational kinetic energy and zero potential energy inside the box, allowing the particle to move there unhindered, while it has a finite (or infinite) value at the two borders. Therefore, the particle is trapped inside the box and can only escape by tunneling. The solution of the Schrödinger equation gives the quantized energy levels and the corresponding wave functions. It can be solved analytically and exactly within the model.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The energies are shown to depend both on the mass of the particle and the length of the box (well). The narrower is the space and lighter is the particle, the larger the gaps between energy levels become. Wave functions can be used to compute the probabilities to find the particle in the box in its ground and excited states.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The model becomes chemically relevant when we assume that the length of the box corresponds to that of a conjugated polyene and the particles are the delocalized π-electrons (of the carbon atoms) moving along the molecular chain. The model can now be used to describe electronic excitations and explain electron spectra. By equaling the length of the box to the bond lengths and with suitable end corrections, the model can give surprisingly good results. For example, it can predict the color of the conjugated system or chromophore (longer chains will appear in the visible spectrum). The 1D PiB model can be made more realistic by applying different types of potentials inside the box and making the electron less free to move.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The electrons in QD can be described as particles in a 3D box, with spherical shape. In this case, the (side) length of the box (Lx, Ly, and Lz) has to be replaced by a radius R. In a 3D box of lengths Lx, Ly, and Lz, the energy levels for 3D PiB can be given as</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Brus96,97 did suggest a similar equation for the energy levels of confined particles in a spherical nanocrystal. The energy of the first excited state (in vacuum) becomes</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">where me<i> and mh</i> are the effective masses of the electron and the positive hole constituting the exciton and depend on the considered quantum dot, whereas r is the radius of the nanoparticle. Both the effective masses turn out to be only fractions of the electron mass which can be explained by the Coulombic attraction between the negative electron and positive hole that is strongly screened.96,97 The equation above has to be corrected to be valid for the QD inside a bulk crystal by adding the bandgap energy of the semiconductor Egap to it. This energy again depends on the given nanocrystal. The wavelength λ of the emission of the QD can be calculated from</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Several research and tutorial papers apply PiB to quantum dots. The fundamental modeling work for the excited electronic states is done by Brus96,97 for semiconductor crystallites of ∼5 nm in diameter and Nirmal and Brus98 for even smaller nanocrystals. In a number of educational papers, the 3D PiB is applied to explain the theory behind quantum dots. Boatman et al. present a synthesis of CdSe quantum dot nanocrystals explaining the transition energies using the PiB model.99 Rice and Giffin studied several quantum dots in a polyurethane/acrylic acid polymer composite100 using PiB calculations to rationalize the results. Bauer et al.101 employed PiB to determine the effective size of quantum dots as sensitizers in solar cells.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Onyia et al. applied PiB for several QDs, finding a reasonable prediction of the energy at all sizes of radius.102 Venitucci and Niquet used a simple PiB model for hole spin qubit in static electric, magnetic, and radiofrequency electric fields outlining all trends using the model.103 Jolie et al.104 studied graphene quantum dots grown on Ir(1,1,1) using scanning tunneling microscopy (STM) and applied the relativistic PiB model to investigate the linear dispersion relation between E(k) and k.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Nonempirical Wave Function Methods</h3>
+<div class="para">
+<div class="en">Nonempirical methods in quantum chemistry are also referred to as ab initio methods, assuming that no empirical information goes into calculations although there are approximations in the physical models to deal with the many-body character of the interactions as well as correlation effects, etc. The quantized energy of a system is computed by solving the Schrödinger equation which, in the time-independent and nonrelativistic framework, can be written as</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">with Ĥ being the Hamiltonian for a system of N electrons and M nuclei, with positions r and R, respectively, and ψ is the wave function containing all information of the system. The Hamiltonian can be written in atomic units as</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">where ∇2 is the Laplacian operator and MA the mass of nucleus A expressed as multiples of the mass of an electron and ZA its atomic number. By virtue of the Born–Oppenheimer approximation, and considering the nuclei effectively fixed in space while the electrons are moving, the Hamiltonian can be reduced to the following electronic form:</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Quantum Density Functional Theory (DFT)</h3>
+<div class="para">
+<div class="en">Among the quantum mechanical methods applied to the study of the optical properties of CDs, DFT methods are by far the most used. Compared to pure wave function theory methods such as HF, DFT methods has a greater capability of coupling reasonable accuracy with relatively low computational cost. DFT has the benefit to incorporate some of the correlation among electrons, with a much lower computational cost than correlated post HF wave function methods.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">DFT methods derive from the 1964 Hohenberg and Kohn theorems,136 stating that all the ground-state properties of an N-electron system are uniquely determined by the total electron density. In the later Kohn–Sham DFT formulation (by far the most used among those existing), the total energy of the ground state is expressed as a sum of exact terms, and an important (although small) contribution to the energy is given by the exchange-correlation term EXC:</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">where T is the noninteracting electron kinetic energy, J the Coulomb energy, and V is the energy due to the external field generated by the nuclei. The first three terms can be computed exactly, while the exact EXC functional form is not yet known except that for a uniform electron gas, and only approximate forms can be used. An increasing number of functionals, each one with its strength and limitations and differing in the way they approximate the exact XC term, is available in the most common quantum mechanics codes.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The simplest approximation of the XC term is the local density approximation137 (LDA) and its generalization including electron spin LSDA (local spin density approximation). The energy is typically separated to an exchange and in a correlation part:</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">While LDA has been widely used for studying bulk properties in solid state physics, it is not appropriate to study surfaces or molecules, since it overestimates the bond energies and produces too short bond lengths.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">A more sophisticated approximation emerged in the 1980s, making use of both the spin densities and of their gradients (GGA, generalized gradient approximation); typically, but not necessarily, the exchange and correlation terms are separated. The two main approaches to GGA make use of parameters obtained either by a fitting to some data sets, as in the B86 Becke approach,138 or derived using theoretical conditions, as in the Perdew and co-workers approach.139,140 The development of these functionals was fundamental for DFT to enter into chemistry.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">A broadly used variant of the GGA, largely applied to the study of the structure and properties of CDs, is constituted by the hybrid-GGA methods, which typically combine the HF exchange integrals with a GGA exchange functional. These types of functionals are commonly referred as “global hybrids” since they are applied on the whole spatial domain without any truncation in short- and long-range domains as in the case of range-separated (RS) hybrids. The popular B3LYP, developed by Stephens and co-workers,141 is an example of global hybrid functional, and it was derived from the three-parameter hybrid GGA functional B3PW91,142 obtained in 1993 by Becke, by replacing in the PW91143 the correlation terms with the LYP GGA.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">There is a large and increasing number of hybrid functionals, and popular quantum mechanical software packages, like Gaussian144,145 and NWChem,146 allow one to choose among dozens of them or even to tune them through a flexible combination of their HF and GGA components.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The most used functionals in chemistry and material science are those based on the B3LYP and PBE functionals,147 respectively. However, there are several limitations in using these functionals, such as the reproduction of dispersion forces and the incorrect behavior of the XC functional at long-range, which have relevant impact on the charge-transfer excitation. A promising approach is represented by the RS hybrids functionals in which, differently from the above-described functionals, the XC functional is divided into short-range and long-range contributions.148,149 The popular CAM-B3LYP and ωB97XD belong to this class.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Another DFT related approach which has been recently improved is the so-called multireference configuration interaction (DFT/MRCI) method.150,151 In this approach, the total electronic correlation is described by properly adding to the truncated multireference expansion, a DFT contribution in order to take into account the dynamic correlation. However, as shown in Table 3, the applications of DFT/MRCI methods to CDs systems are still very limited and mainly focused on benchmarking. In particular, the DFT/MRCI can outperform DFT in the case of (i) emission energies calculations, (ii) correct ordering of the excited states, and (iii) open-shell or double excited electronic configurations (see section 2.1.11 for a detailed description). However, this approach lead to an overall increase in the computational cost, due to its intrinsic multireference nature.152</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Focusing on the specific challenge of including the dispersion in DFT calculations, it must be noted that an important source of error is due to the inaccurate description of van der Waals interactions.153 In particular, LDA or GGA functionals and the majority of hybrids originating from a simple linear combination of them (as B3LYP) lack in the description of the long-range van der Waals interactions, therefore missing the accurate description of the typical attractive 1/R6 (where R is the internuclear distance) contribution.154 A straightforward solution to this problem is to add an empirical pairwise term proportional to C6/R6, which depends only on the internuclear distance. The main issue related to this approach is the actual choice of the tabulated C6 coefficients that are usually dependent on the chemical environment.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">This approach has been fully extended by Grimme, and the whole periodic table has been covered in order to describe different types of interactions.155 These kind of functionals are usually denoted as DFT-D. Finally, a fundamental source of error in standard DFT is the so-called “self-interaction error” (SIE) arising from the impossibility to distinguish two-body electrostatic interactions from spurious self-interaction contributions.156 Even if suitable procedures have been developed in order to partially reduce SIE, pure exchange correlation functionals cannot completely remove SIE, which is still an open problem in the DFT field.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The inclusion of a significative portion of HF exchange into the hybrid exchange-correlation functional is considered as the best solution to deal with SIE even if a complete SIE cancellation cannot be obtained.156 Alternative solutions involve the extension of the Perdew–Zunger self-interaction correction (SIC) to DFT,157 the use of localized orbital scaling corrections,158 or multiconfiguration pair-density functional theory (MC-PDFT).159</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Concerning the applications of DFT methods in CNDs studies, from the data reported in Table 1 and Table 2, where the most relevant computational details on the calculations performed with the QM method on CDs are summarized, it can be clearly seen that most investigations have focused on understanding CNDs structure and properties using small molecular models make use of DFT methods and that B3LYP is the most used functional. The target feature is in general the optical absorption since the computations of the emission properties are not always straightforward. Sometimes the density of states (DoS) or the vibrational spectra are also calculated and compared to the experimental results.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">It is important to note that the fact that the B3LYP functional is the most used does not imply that it is always to be recommended, and concerning this point, we refer the reader to the studies performed to compare the performance of different functionals in the system of interest for CNDs.113,160 A detailed description on benchmarking applied to CNDs can be found in section 2.1.11.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Time Dependent Density Functional Theory</h3>
+<div class="para">
+<div class="en">TDDFT is an increasingly popular method to treat the electronic excited states and study the optical properties of a variety of molecular and periodic systems. It solves numerically the time-dependent Schrödinger equation.176,177 Excitation energies, photoabsorption spectra, and frequency-dependent response properties can be calculated by analyzing the time response of the systems subject to an external time-dependent potential.178,147</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">As DFT, also TDDFT is based on the idea of replacing the real interacting many-body electronic system by a noninteracting one having the same electron density. However, the construction of such noninteracting system is much more complex for TDDFT, mainly because the time-dependent effective potential at any given time depends on the value of the electronic density at all previous instances.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">TDDFT is based on the theorem of Runge and Gross (RG)179 and a time-dependent equivalent to that of Hohenberg–Kohn,136 and for an initial electronic wave function ψ0, it can be shown that there is a 1:1 correspondence between the time-dependent external potential v(r,t) of a many-body system and its time-dependent density ρ(r,t). Therefore it is possible to write the external potential v(r,t) as a functional of the density:</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The RG theorem allows one to substitute the time-dependent many-body wave function with the corresponding time-dependent electron density. This reduces the number of variables from 3N down to the 3 (x, y, z) Cartesian variables, N being the number of electrons.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">As the potential of a functional of the density, the time-dependent Hamiltonian also becomes a density functional; therefore, the time-dependent wave function ψ and all the observables O(t) are given as</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Similarly, as for DFT, the final step of TDDFT becomes the determination of an analogous many-body noninteracting system of electrons, thereby having the same density as the real interacting system. Following DFT, this system is known as the time-dependent Kohn–Sham system.179</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">Likewise, the exact time dependent density, ρ(r,t), can then be calculated from a noninteracting system of N single-particle orbitals:</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">and where v(r,t) is the time-dependent external potential, vxc is the exchange and correlation functional and vH (r,t) is the time-dependent Hartree potential:</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">The main applications of TDDFT are the calculations of excited states energies of isolated systems. The excitation energies are obtained under the assumption of a linear response of the electronic density, applying an external time-dependent potential. It is therefore possible to estimate the excitation energies as poles of specific linear response functions.180</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<div class="para">
+<div class="en">To setup an accurate TDDFT calculation, the following requirements must be satisfied: (i) a reliable functional form for the time-dependent exchange and correlation potential, (ii) an efficient numerical solution of the Kohn–Sham equations, and (iii) an accurate numerical procedure to estimate all the meaningful physical observables from the time-dependent density.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Solvent Description</h3>
+<div class="para">
+<div class="en">Structural and electronic properties can be affected by the solvating environment. To include solvent effects in QM calculations of molecular properties or spectra, there are many methods and philosophies.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<h3>Sulfur, Boron, Phosphorus and Other Elements as Dopants</h3>
+<div class="para">
+<div class="en">Besides the largely exploited N doping, other elements are considered as possible dopants of CNDs to tune their optical, chemical, and physical properties, and the study of their effect is presently very active.</div>
+<span class="tag warn">⚠️ 本段标注失败（模型限流或超时），原文照常可读。</span>
+</div>
+<hr></body></html>

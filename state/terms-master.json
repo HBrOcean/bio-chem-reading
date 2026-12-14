@@ -1304,9 +1304,9 @@
   "en": "glycolysis",
   "zh": "糖酵解",
   "note": "葡萄糖分解代谢为丙酮酸的过程",
-  "syllabus": "糖代谢·糖酵解",
-  "count": 2,
-  "last": "2026-12-13"
+  "syllabus": "糖代谢·糖酵解调控",
+  "count": 3,
+  "last": "2026-12-14"
  },
  "pyruvate": {
   "en": "pyruvate",
@@ -1322,5 +1322,161 @@
   "note": "生物体内物质代谢的路径",
   "count": 1,
   "last": "2026-12-13"
+ },
+ "citrate": {
+  "en": "Citrate",
+  "zh": "柠檬酸",
+  "note": "三羧酸循环中的关键中间产物",
+  "syllabus": "糖代谢·糖酵解调控",
+  "count": 2,
+  "last": "2026-12-14"
+ },
+ "citric acid cycle": {
+  "en": "Citric acid cycle",
+  "zh": "柠檬酸循环",
+  "note": "又称三羧酸循环或克雷伯循环",
+  "syllabus": "糖代谢·三羧酸循环",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "mitochondrial matrix": {
+  "en": "Mitochondrial matrix",
+  "zh": "线粒体基质",
+  "note": "线粒体内部被内膜包围的液体环境",
+  "syllabus": "细胞呼吸·有氧呼吸",
+  "count": 2,
+  "last": "2026-12-14"
+ },
+ "acetyl-coa": {
+  "en": "Acetyl-CoA",
+  "zh": "乙酰辅酶A",
+  "note": "三羧酸循环中产生的重要中间产物，也是脂肪酸合成的原料",
+  "syllabus": "糖代谢·三羧酸循环",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "cancer-associated stroma": {
+  "en": "Cancer-associated stroma",
+  "zh": "肿瘤相关基质",
+  "note": "肿瘤周围的结缔组织等支持性环境",
+  "syllabus": "细胞信号转导·肿瘤微环境",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "tricarboxylic acid": {
+  "en": "Tricarboxylic acid",
+  "zh": "三羧酸",
+  "note": "含有三个羧基的有机酸",
+  "syllabus": "糖代谢·三羧酸循环",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "dissociation constant": {
+  "en": "Dissociation constant",
+  "zh": "解离常数",
+  "note": "衡量弱酸或弱碱解离程度的常数",
+  "syllabus": "化学平衡·电离平衡",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "deprotonated form": {
+  "en": "Deprotonated form",
+  "zh": "去质子化形式",
+  "note": "失去质子（H+）后的离子形式",
+  "syllabus": "化学平衡·电离平衡",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "metal chelator": {
+  "en": "Metal chelator",
+  "zh": "金属螯合剂",
+  "note": "能与金属离子形成稳定配合物的物质",
+  "syllabus": "化学平衡·配位平衡",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "tca cycle": {
+  "en": "TCA cycle",
+  "zh": "三羧酸循环",
+  "note": "细胞有氧呼吸的主要阶段，又称克雷伯氏循环",
+  "syllabus": "糖代谢·三羧酸循环",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "electron transport chain": {
+  "en": "Electron transport chain",
+  "zh": "电子传递链",
+  "note": "位于线粒体内膜上，负责传递电子并建立质子梯度",
+  "syllabus": "能量代谢·氧化磷酸化",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "f0f1-atpase": {
+  "en": "F0F1-ATPAse",
+  "zh": "F0F1-ATP合酶",
+  "note": "合成ATP的酶复合体，文中指出F0F1-ATPAse是ATP合酶的误称",
+  "syllabus": "能量代谢·ATP合酶",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "transmembrane h+ gradient": {
+  "en": "Transmembrane H+ gradient",
+  "zh": "跨膜质子梯度",
+  "note": "内膜两侧质子浓度差形成的电化学势",
+  "syllabus": "能量代谢·化学渗透",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "gluconeogenesis": {
+  "en": "Gluconeogenesis",
+  "zh": "糖异生",
+  "note": "从非糖前体合成葡萄糖的过程",
+  "syllabus": "糖代谢·糖酵解调控",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "phosphofructokinase-1": {
+  "en": "Phosphofructokinase-1",
+  "zh": "磷酸果糖激酶-1",
+  "note": "糖酵解限速酶，催化果糖-6-磷酸磷酸化",
+  "syllabus": "糖代谢·糖酵解调控",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "fructose-2,6-bisphosphate": {
+  "en": "Fructose-2,6-bisphosphate",
+  "zh": "果糖-2,6-二磷酸",
+  "note": "强效激活磷酸果糖激酶-1的代谢物",
+  "syllabus": "糖代谢·糖酵解调控",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "quantum dots (qd)": {
+  "en": "Quantum dots (QD)",
+  "zh": "量子点",
+  "note": "人工原子结构，电子被限制在纳米尺度，具有量子效应",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "semiconductor heterostructure": {
+  "en": "Semiconductor heterostructure",
+  "zh": "半导体异质结构",
+  "note": "由两种不同半导体材料组成的结构，用于限制载流子",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "electrostatic gates": {
+  "en": "Electrostatic gates",
+  "zh": "静电门",
+  "note": "施加电压的电极，用于调控量子点的能级和电子状态",
+  "count": 1,
+  "last": "2026-12-14"
+ },
+ "band gap": {
+  "en": "Band gap",
+  "zh": "能带隙",
+  "note": "价带顶到导带底的能量差，决定材料的导电性",
+  "count": 1,
+  "last": "2026-12-14"
  }
 }
