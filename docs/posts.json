@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-15",
+  "subject": "bio",
+  "topic": "生物化学·代谢联系与调控",
+  "title": "Multi-omics mechanisms underlying flavor evolution and quality regulation of dry-fermented meat products.",
+  "file": "archive/2026-12/bio-2026-12-15.html",
+  "md": "archive/2026-12/bio-2026-12-15.md",
+  "docx": "archive/2026-12/bio-2026-12-15.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
+  "date": "2026-12-15",
+  "subject": "chem",
+  "topic": "晶体结构",
+  "title": "Best practices in `0 K' DFT energy calculations on molecular crystal structures.",
+  "file": "archive/2026-12/chem-2026-12-15.html",
+  "md": "archive/2026-12/chem-2026-12-15.md",
+  "docx": "archive/2026-12/chem-2026-12-15.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
   "date": "2026-12-14",
   "subject": "bio",
   "topic": "生物化学·代谢与生物能学",

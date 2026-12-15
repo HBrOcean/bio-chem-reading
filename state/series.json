@@ -287,5 +287,19 @@
     "Electrostatic gates"
    ]
   }
+ ],
+ "生物化学·代谢联系与调控": [
+  {
+   "date": "2026-12-15",
+   "title": "Multi-omics mechanisms underlying flavor evolution and quality regulation of dry",
+   "terms": []
+  }
+ ],
+ "晶体结构": [
+  {
+   "date": "2026-12-15",
+   "title": "Best practices in `0 K' DFT energy calculations on molecular crystal structures.",
+   "terms": []
+  }
  ]
 }
