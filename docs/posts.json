@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-18",
+  "subject": "bio",
+  "topic": "分子生物学·基因工程与CRISPR",
+  "title": "Advances in gene editing tools for four typical Gram-positive bacteria.",
+  "file": "archive/2026-12/bio-2026-12-18.html",
+  "md": "archive/2026-12/bio-2026-12-18.md",
+  "docx": "archive/2026-12/bio-2026-12-18.docx",
+  "audio": "",
+  "terms": 11
+ },
+ {
+  "date": "2026-12-18",
+  "subject": "chem",
+  "topic": "分析化学·容量与误差",
+  "title": "Advances in applied supramolecular technologies 2021-2025.",
+  "file": "archive/2026-12/chem-2026-12-18.html",
+  "md": "archive/2026-12/chem-2026-12-18.md",
+  "docx": "archive/2026-12/chem-2026-12-18.docx",
+  "audio": "",
+  "terms": 9
+ },
+ {
   "date": "2026-12-16",
   "subject": "bio",
   "topic": "分子生物学·复制转录翻译",

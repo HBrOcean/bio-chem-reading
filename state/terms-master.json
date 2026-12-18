@@ -344,8 +344,8 @@
   "zh": "非共价相互作用",
   "note": "不涉及共用电子对的相互作用",
   "syllabus": "生物化学·分子间作用力",
-  "count": 1,
-  "last": "2026-12-03"
+  "count": 2,
+  "last": "2026-12-18"
  },
  "pro-inflammatory immune activation": {
   "en": "pro-inflammatory immune activation",
@@ -1478,5 +1478,66 @@
   "note": "价带顶到导带底的能量差，决定材料的导电性",
   "count": 1,
   "last": "2026-12-14"
+ },
+ "chassis microorganisms": {
+  "en": "chassis microorganisms",
+  "zh": "底盘微生物",
+  "note": "合成生物学中作为基因改造载体的微生物",
+  "syllabus": "合成生物学·底盘设计",
+  "count": 1,
+  "last": "2026-12-18"
+ },
+ "gene editing technologies": {
+  "en": "gene editing technologies",
+  "zh": "基因编辑技术",
+  "note": "对生物体基因组进行定点修饰的技术",
+  "syllabus": "遗传工程·基因编辑",
+  "count": 1,
+  "last": "2026-12-18"
+ },
+ "engineered strains": {
+  "en": "engineered strains",
+  "zh": "工程菌",
+  "note": "通过基因工程改造后的微生物菌株",
+  "syllabus": "遗传工程·菌株改造",
+  "count": 1,
+  "last": "2026-12-18"
+ },
+ "homologous recombination": {
+  "en": "homologous recombination",
+  "zh": "同源重组",
+  "note": "利用同源序列进行DNA片段交换的重组过程",
+  "syllabus": "遗传学·重组机制",
+  "count": 1,
+  "last": "2026-12-18"
+ },
+ "crispr-cas9": {
+  "en": "CRISPR-Cas9",
+  "zh": "CRISPR-Cas9系统",
+  "note": "一种基于RNA引导的基因编辑工具",
+  "syllabus": "遗传工程·基因编辑",
+  "count": 1,
+  "last": "2026-12-18"
+ },
+ "supramolecular chemistry": {
+  "en": "Supramolecular chemistry",
+  "zh": "超分子化学",
+  "note": "研究分子间非共价相互作用的化学分支",
+  "count": 1,
+  "last": "2026-12-18"
+ },
+ "molecular self-assembly": {
+  "en": "Molecular self-assembly",
+  "zh": "分子自组装",
+  "note": "分子在非共价力作用下自发形成有序结构的过程",
+  "count": 1,
+  "last": "2026-12-18"
+ },
+ "translational potential": {
+  "en": "Translational potential",
+  "zh": "转化潜力",
+  "note": "从实验室研究走向实际应用的可能性",
+  "count": 1,
+  "last": "2026-12-18"
  }
 }

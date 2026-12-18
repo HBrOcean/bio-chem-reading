@@ -315,5 +315,27 @@
    "title": "Precision Chemical Design for Reticular Spintronics.",
    "terms": []
   }
+ ],
+ "分子生物学·基因工程与CRISPR": [
+  {
+   "date": "2026-12-18",
+   "title": "Advances in gene editing tools for four typical Gram-positive bacteria.",
+   "terms": [
+    "chassis microorganisms",
+    "gene editing technologies",
+    "engineered strains"
+   ]
+  }
+ ],
+ "分析化学·容量与误差": [
+  {
+   "date": "2026-12-18",
+   "title": "Advances in applied supramolecular technologies 2021-2025.",
+   "terms": [
+    "Supramolecular chemistry",
+    "Molecular self-assembly",
+    "Non-covalent interactions"
+   ]
+  }
  ]
 }
