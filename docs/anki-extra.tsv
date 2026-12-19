@@ -470,3 +470,59 @@ elegant<br>very elegant systems	优雅的，精妙的<br>(adj.)	biochem chem wor
 viable<br>commercially viable products	可行的，切实可行的<br>(adj.)	biochem chem word
 commercially<br>commercially viable products	商业上地<br>(adv.)	biochem chem word
 inspire<br>inspire researchers	激励，启发<br>(v.)	biochem chem word gaokao3500
+MAPK	丝裂原活化蛋白激酶<br>细胞信号转导通路中的关键激酶，参与调控细胞生长、分化等多种生理过程	biochem bio term
+osmoregulation	渗透调节<br>生物体维持体内水分和溶质平衡的过程	biochem bio term
+gill epithelia	鳃上皮<br>鱼类等水生动物呼吸和渗透调节的主要组织结构	biochem bio term
+hyposalinity	低盐度<br>环境盐度低于正常水平的状态，常作为环境胁迫因子	biochem bio term
+salinity<br>salinity-triggered	盐度<br>(n.)	biochem bio word
+triggered<br>salinity-triggered stress signaling	触发<br>(v.)	biochem bio word
+adaptive<br>adaptive phenotypes	适应性的<br>(adj.)	biochem bio word
+phenotypes<br>adaptive phenotypes	表型<br>(n.)	biochem bio word
+coordination<br>coordination of immune/inflammatory gene expression	协调<br>(n.)	biochem bio word
+modulation<br>modulation of antioxidant/stress-response programs	调节<br>(n.)	biochem bio word
+phosphoinositide 3-kinase/protein kinase B (PI3K/Akt) pathway	PI3K/Akt 信号通路<br>细胞内重要的信号转导通路，调控细胞生长、存活和代谢	biochem bio term
+low-salinity stress	低盐胁迫<br>环境胁迫的一种，指盐分浓度低于适宜水平	biochem bio term
+signaling pathways	信号通路<br>细胞内传递信息的分子网络	biochem bio term
+cell survival	细胞存活<br>细胞维持生命状态的能力	biochem bio term
+proliferation	增殖<br>细胞数量的增加	biochem bio term
+crucial<br>plays a crucial role	关键的<br>(adj.)	biochem bio word
+activated<br>is typically activated by	激活<br>(v.)	biochem bio word
+extracellular<br>extracellular signals	胞外的<br>(adj.)	biochem bio word
+stimuli<br>environmental stimuli	刺激<br>(n.)	biochem bio word
+initiating<br>initiating the activation of PI3K	启动<br>(v.)	biochem bio word
+PI3K	3-磷酸肌醇激酶<br>催化 PIP3 生成的关键酶。	biochem bio term
+PIP3	磷脂酰肌醇三磷酸<br>PI3K 的产物，作为第二信使。	biochem bio term
+Akt	蛋白激酶 B<br>被 PIP3 激活的下游激酶。	biochem bio term
+mTOR	雷帕霉素靶点<br>被 Akt 磷酸化的下游靶点。	biochem bio term
+程序性细胞死亡	程序性细胞死亡<br>细胞的一种主动死亡过程。	biochem bio term
+catalyzes<br>catalyzes the production of	催化<br>(v.)	biochem bio word
+messenger<br>key messenger	信使（指信号分子）<br>(n.)	biochem bio word
+triggers<br>triggers a series of	触发<br>(v.)	biochem bio word
+downstream<br>downstream effects	下游的<br>(adj.)	biochem bio word
+phosphorylates<br>phosphorylates the mechanistic target	磷酸化<br>(v.)	biochem bio word
+anabolic<br>anabolic metabolism	合成的（指合成代谢）<br>(adj.)	biochem bio word
+prevent<br>prevent programmed cell death	防止<br>(v.)	biochem bio word gaokao3500
+inhibiting<br>inhibiting proteins in apoptotic pathways	抑制<br>(v.)	biochem bio word
+pathways<br>apoptotic pathways	通路<br>(n.)	biochem bio word
+associated<br>Bcl-2-associated death promoter	相关的<br>(adj.)	biochem bio word
+PI3K/Akt pathway	PI3K/Akt 通路<br>细胞内重要的信号转导通路，参与细胞生长、存活和代谢调控	biochem bio term
+cellular homeostasis	细胞稳态<br>细胞内部环境保持相对稳定的状态	biochem bio term
+negative feedback regulatory mechanisms	负反馈调节机制<br>当信号通路过度激活时，通过抑制自身来维持平衡的调节方式	biochem bio term
+osmoregulation	渗透压调节<br>生物体调节体内渗透压以适应环境盐度的过程	biochem bio term
+hemolymph	血淋巴<br>节肢动物（如虾）的循环系统液体，相当于脊椎动物的血液	biochem bio term
+essential<br>are essential for maintaining	至关重要的，必需的<br>(adj.)	biochem bio word
+stress-induced<br>stress-induced damage	应激诱导的<br>(adj.)	biochem bio word
+dephosphorylation<br>dephosphorylation of PIP3	去磷酸化<br>(n.)	biochem bio word
+pathological<br>pathological changes	病理的，病态的<br>(adj.)	biochem bio word
+organismal<br>At the organismal level	个体水平的，生物体的<br>(adj.)	biochem bio word
+acclimation<br>during acclimation	驯化，适应<br>(n.)	biochem bio word
+competencies	胜任力<br>指学生具备的能力水平或技能熟练度	biochem chem term
+mean and median	平均值和中位数<br>统计学中用于描述数据集中趋势的指标	biochem chem term
+laboratory components	实验室环节<br>实验的组成部分或步骤	biochem chem term
+ASA concentration determinations	ASA浓度测定<br>通过实验手段确定ASA（可能是乙酰水杨酸）的浓度	biochem chem term
+demonstrated<br>This was demonstrated by...	证明，展示<br>(v.)	biochem chem word
+corresponding<br>corresponding to very high levels...	对应的，一致的<br>(adj.)	biochem chem word
+evaluated<br>were evaluated within the frame of...	评估，评价<br>(v.)	biochem chem word
+utilized<br>mostly utilized for the first time	使用，利用<br>(v.)	biochem chem word
+refined<br>or refined (group #2)	完善，改进，精炼<br>(v.)	biochem chem word
+subsequent<br>in the subsequent laboratory component #2	随后的，后来的<br>(adj.)	biochem chem word

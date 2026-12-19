@@ -1539,5 +1539,177 @@
   "note": "从实验室研究走向实际应用的可能性",
   "count": 1,
   "last": "2026-12-18"
+ },
+ "mapk": {
+  "en": "MAPK",
+  "zh": "丝裂原活化蛋白激酶",
+  "note": "细胞信号转导通路中的关键激酶，参与调控细胞生长、分化等多种生理过程",
+  "syllabus": "细胞信号转导·MAPK通路",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "osmoregulation": {
+  "en": "osmoregulation",
+  "zh": "渗透压调节",
+  "note": "生物体维持体内水分和溶质平衡的过程",
+  "syllabus": "生理·渗透压调节",
+  "count": 2,
+  "last": "2026-12-19"
+ },
+ "gill epithelia": {
+  "en": "gill epithelia",
+  "zh": "鳃上皮",
+  "note": "鱼类等水生动物呼吸和渗透调节的主要组织结构",
+  "syllabus": "动物生理·呼吸与渗透调节",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "hyposalinity": {
+  "en": "hyposalinity",
+  "zh": "低盐度",
+  "note": "环境盐度低于正常水平的状态，常作为环境胁迫因子",
+  "syllabus": "环境生理·盐度应激",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "phosphoinositide 3-kinase/protein kinase b (pi3k/akt) pathway": {
+  "en": "phosphoinositide 3-kinase/protein kinase B (PI3K/Akt) pathway",
+  "zh": "PI3K/Akt 信号通路",
+  "note": "细胞内重要的信号转导通路，调控细胞生长、存活和代谢",
+  "syllabus": "细胞代谢·信号转导",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "low-salinity stress": {
+  "en": "low-salinity stress",
+  "zh": "低盐胁迫",
+  "note": "环境胁迫的一种，指盐分浓度低于适宜水平",
+  "syllabus": "植物生理·逆境生理",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "signaling pathways": {
+  "en": "signaling pathways",
+  "zh": "信号通路",
+  "note": "细胞内传递信息的分子网络",
+  "syllabus": "细胞代谢·信号转导",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "cell survival": {
+  "en": "cell survival",
+  "zh": "细胞存活",
+  "note": "细胞维持生命状态的能力",
+  "syllabus": "细胞代谢·细胞凋亡",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "proliferation": {
+  "en": "proliferation",
+  "zh": "增殖",
+  "note": "细胞数量的增加",
+  "syllabus": "细胞代谢·细胞周期",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "pi3k": {
+  "en": "PI3K",
+  "zh": "3-磷酸肌醇激酶",
+  "note": "催化 PIP3 生成的关键酶。",
+  "syllabus": "细胞代谢·信号转导",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "pip3": {
+  "en": "PIP3",
+  "zh": "磷脂酰肌醇三磷酸",
+  "note": "PI3K 的产物，作为第二信使。",
+  "syllabus": "细胞代谢·信号转导",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "akt": {
+  "en": "Akt",
+  "zh": "蛋白激酶 B",
+  "note": "被 PIP3 激活的下游激酶。",
+  "syllabus": "细胞代谢·信号转导",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "mtor": {
+  "en": "mTOR",
+  "zh": "雷帕霉素靶点",
+  "note": "被 Akt 磷酸化的下游靶点。",
+  "syllabus": "细胞代谢·信号转导",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "程序性细胞死亡": {
+  "en": "程序性细胞死亡",
+  "zh": "程序性细胞死亡",
+  "note": "细胞的一种主动死亡过程。",
+  "syllabus": "稳态·细胞凋亡",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "pi3k/akt pathway": {
+  "en": "PI3K/Akt pathway",
+  "zh": "PI3K/Akt 通路",
+  "note": "细胞内重要的信号转导通路，参与细胞生长、存活和代谢调控",
+  "syllabus": "信号转导·PI3K/Akt通路",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "cellular homeostasis": {
+  "en": "cellular homeostasis",
+  "zh": "细胞稳态",
+  "note": "细胞内部环境保持相对稳定的状态",
+  "syllabus": "稳态·细胞稳态维持",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "negative feedback regulatory mechanisms": {
+  "en": "negative feedback regulatory mechanisms",
+  "zh": "负反馈调节机制",
+  "note": "当信号通路过度激活时，通过抑制自身来维持平衡的调节方式",
+  "syllabus": "调节·反馈调节",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "hemolymph": {
+  "en": "hemolymph",
+  "zh": "血淋巴",
+  "note": "节肢动物（如虾）的循环系统液体，相当于脊椎动物的血液",
+  "syllabus": "生理·体液调节",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "competencies": {
+  "en": "competencies",
+  "zh": "胜任力",
+  "note": "指学生具备的能力水平或技能熟练度",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "mean and median": {
+  "en": "mean and median",
+  "zh": "平均值和中位数",
+  "note": "统计学中用于描述数据集中趋势的指标",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "laboratory components": {
+  "en": "laboratory components",
+  "zh": "实验室环节",
+  "note": "实验的组成部分或步骤",
+  "count": 1,
+  "last": "2026-12-19"
+ },
+ "asa concentration determinations": {
+  "en": "ASA concentration determinations",
+  "zh": "ASA浓度测定",
+  "note": "通过实验手段确定ASA（可能是乙酰水杨酸）的浓度",
+  "count": 1,
+  "last": "2026-12-19"
  }
 }

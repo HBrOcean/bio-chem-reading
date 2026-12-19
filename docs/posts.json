@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-19",
+  "subject": "bio",
+  "topic": "细胞生物学·膜与信号转导",
+  "title": "Molecular and physiological adaptations to low-salinity stress in penaeid shrimp: a focus on Litopenaeus vannamei and Penaeus monodon.",
+  "file": "archive/2026-12/bio-2026-12-19.html",
+  "md": "archive/2026-12/bio-2026-12-19.md",
+  "docx": "archive/2026-12/bio-2026-12-19.docx",
+  "audio": "",
+  "terms": 47
+ },
+ {
+  "date": "2026-12-19",
+  "subject": "chem",
+  "topic": "分析化学·仪器分析",
+  "title": "A Laboratory Module for Physical Chemistry and Analytical Chemistry: The Kinetics of Aspirin Hydrolysis and Its Quantitation in Pharmaceutical Tablets.",
+  "file": "archive/2026-12/chem-2026-12-19.html",
+  "md": "archive/2026-12/chem-2026-12-19.md",
+  "docx": "archive/2026-12/chem-2026-12-19.docx",
+  "audio": "",
+  "terms": 10
+ },
+ {
   "date": "2026-12-18",
   "subject": "bio",
   "topic": "分子生物学·基因工程与CRISPR",
