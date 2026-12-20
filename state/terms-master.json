@@ -1711,5 +1711,116 @@
   "note": "通过实验手段确定ASA（可能是乙酰水杨酸）的浓度",
   "count": 1,
   "last": "2026-12-19"
+ },
+ "plastid": {
+  "en": "plastid",
+  "zh": "质体",
+  "note": "植物细胞内的细胞器，包括叶绿体、淀粉体等，负责光合作用、脂质合成等",
+  "syllabus": "细胞结构·叶绿体起源",
+  "count": 2,
+  "last": "2026-12-20"
+ },
+ "organelle": {
+  "en": "organelle",
+  "zh": "细胞器",
+  "note": "细胞内具有特定结构和功能的微细结构",
+  "syllabus": "细胞生物学",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "lipid biosynthesis": {
+  "en": "lipid biosynthesis",
+  "zh": "脂质生物合成",
+  "note": "合成脂质（如脂肪、磷脂）的过程",
+  "syllabus": "生物化学",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "interconversion process": {
+  "en": "interconversion process",
+  "zh": "互变过程",
+  "note": "质体在不同类型之间相互转化的过程",
+  "syllabus": "植物生理学",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "plastid interconversion": {
+  "en": "plastid interconversion",
+  "zh": "质体转化",
+  "note": "质体在不同类型（如叶绿体、有色体等）之间的转变过程",
+  "syllabus": "植物细胞结构·质体",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "cellular architectures": {
+  "en": "cellular architectures",
+  "zh": "细胞架构",
+  "note": "细胞的结构组织方式",
+  "syllabus": "细胞生物学·细胞结构",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "developmental programs": {
+  "en": "developmental programs",
+  "zh": "发育程序",
+  "note": "细胞或个体发育过程中的基因调控蓝图",
+  "syllabus": "遗传学·发育调控",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "photosynthetic prokaryote": {
+  "en": "photosynthetic prokaryote",
+  "zh": "光合作用原核生物",
+  "note": "能进行光合作用的单细胞生物，如蓝细菌",
+  "syllabus": "细胞结构·原核细胞",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "primary endosymbiotic event": {
+  "en": "primary endosymbiotic event",
+  "zh": "主要内共生事件",
+  "note": "真核细胞吞噬蓝细菌并形成叶绿体的关键进化事件",
+  "syllabus": "细胞结构·内共生学说",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "cellular compartments": {
+  "en": "cellular compartments",
+  "zh": "细胞区室",
+  "note": "细胞内具有特定膜结构的独立空间",
+  "syllabus": "细胞结构·细胞器",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "chloroplast envelope": {
+  "en": "chloroplast envelope",
+  "zh": "叶绿体包膜",
+  "note": "包裹叶绿体内部结构的双层膜系统",
+  "syllabus": "细胞结构·叶绿体",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "stromules": {
+  "en": "stromules",
+  "zh": "基粒管",
+  "note": "叶绿体包膜伸出的充满基质的管状突起",
+  "syllabus": "细胞结构·叶绿体",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "stroma": {
+  "en": "stroma",
+  "zh": "基质",
+  "note": "叶绿体内部充满水的胶状物质，光合作用发生场所",
+  "syllabus": "细胞结构·叶绿体",
+  "count": 1,
+  "last": "2026-12-20"
+ },
+ "morphology": {
+  "en": "morphology",
+  "zh": "形态学",
+  "note": "研究生物体形态和结构的学科",
+  "count": 1,
+  "last": "2026-12-20"
  }
 }

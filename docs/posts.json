@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-20",
+  "subject": "bio",
+  "topic": "细胞生物学·细胞器与骨架",
+  "title": "Plant plastids: from evolutionary origins to functional specialization and organelle interactions.",
+  "file": "archive/2026-12/bio-2026-12-20.html",
+  "md": "archive/2026-12/bio-2026-12-20.md",
+  "docx": "archive/2026-12/bio-2026-12-20.docx",
+  "audio": "",
+  "terms": 36
+ },
+ {
+  "date": "2026-12-20",
+  "subject": "chem",
+  "topic": "有机化学·机理与立体化学",
+  "title": "Asymmetric Synthesis of Propargylic and Allenic Silanes, Germanes, and Stannanes.",
+  "file": "archive/2026-12/chem-2026-12-20.html",
+  "md": "archive/2026-12/chem-2026-12-20.md",
+  "docx": "archive/2026-12/chem-2026-12-20.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
   "date": "2026-12-19",
   "subject": "bio",
   "topic": "细胞生物学·膜与信号转导",
