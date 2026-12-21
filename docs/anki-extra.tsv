@@ -560,3 +560,21 @@ generate<br>generates stroma-filled	产生，生成<br>(v.)	biochem bio word
 facilitate<br>facilitate interactions with	促进，使便利<br>(v.)	biochem bio word
 tubular<br>tubular extensions	管状的<br>(adj.)	biochem bio word
 functional<br>functional role	功能的<br>(adj.)	biochem bio word
+oxidative stress	氧化应激<br>细胞内活性氧过量积累导致的病理状态	biochem bio term
+cryopreservation	冷冻保存<br>利用低温技术保存生物组织或细胞	biochem bio term
+oocyte	卵母细胞<br>雌性生殖细胞，经减数分裂形成卵子	biochem bio term
+mitochondrial dysfunction	线粒体功能障碍<br>线粒体结构或功能受损	biochem bio term
+chromosomal aneuploidy	染色体非整倍体<br>染色体数目异常（非整倍体）	biochem bio term
+pivotal<br>pivotal area of focus	关键的<br>(adj.)	biochem bio word
+oncological<br>oncological treatments	肿瘤学的<br>(adj.)	biochem bio word
+inaugural<br>inaugural successful	首次的<br>(adj.)	biochem bio word
+ROS<br>overproduction of ROS	活性氧<br>(n.)	biochem bio word
+diminishing<br>diminishing oocyte quality	降低/减少<br>(v.)	biochem bio word
+apoptosis	细胞凋亡<br>细胞在基因调控下的程序性死亡	biochem bio term
+follicular loss	卵泡丢失<br>指卵巢中卵泡数量减少的现象	biochem bio term
+fertility preservation	生育力保存<br>指通过医疗手段保存个体生育能力的技术	biochem bio term
+antioxidant	抗氧化剂<br>能清除自由基、减轻氧化损伤的化学物质	biochem bio term
+prompts<br>prompts apoptosis and follicular loss	促使，引发<br>(v.)	biochem bio word
+undermining<br>undermining the success of fertility preservation efforts	削弱，破坏<br>(v.)	biochem bio word
+mitigate<br>mitigate oxidative stress	减轻，缓和<br>(v.)	biochem bio word
+interventions<br>antioxidant interventions	干预，介入措施<br>(n.)	biochem bio word

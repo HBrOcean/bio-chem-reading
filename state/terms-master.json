@@ -1822,5 +1822,77 @@
   "note": "研究生物体形态和结构的学科",
   "count": 1,
   "last": "2026-12-20"
+ },
+ "oxidative stress": {
+  "en": "oxidative stress",
+  "zh": "氧化应激",
+  "note": "细胞内活性氧过量积累导致的病理状态",
+  "syllabus": "细胞代谢·氧化还原平衡",
+  "count": 2,
+  "last": "2026-12-21"
+ },
+ "cryopreservation": {
+  "en": "cryopreservation",
+  "zh": "冷冻保存",
+  "note": "利用低温技术保存生物组织或细胞",
+  "syllabus": "细胞生物学·细胞工程",
+  "count": 1,
+  "last": "2026-12-21"
+ },
+ "oocyte": {
+  "en": "oocyte",
+  "zh": "卵母细胞",
+  "note": "雌性生殖细胞，经减数分裂形成卵子",
+  "syllabus": "遗传学·减数分裂",
+  "count": 1,
+  "last": "2026-12-21"
+ },
+ "mitochondrial dysfunction": {
+  "en": "mitochondrial dysfunction",
+  "zh": "线粒体功能障碍",
+  "note": "线粒体结构或功能受损",
+  "syllabus": "细胞呼吸·线粒体",
+  "count": 1,
+  "last": "2026-12-21"
+ },
+ "chromosomal aneuploidy": {
+  "en": "chromosomal aneuploidy",
+  "zh": "染色体非整倍体",
+  "note": "染色体数目异常（非整倍体）",
+  "syllabus": "遗传学·染色体变异",
+  "count": 1,
+  "last": "2026-12-21"
+ },
+ "apoptosis": {
+  "en": "apoptosis",
+  "zh": "细胞凋亡",
+  "note": "细胞在基因调控下的程序性死亡",
+  "syllabus": "细胞生物学·细胞死亡方式",
+  "count": 1,
+  "last": "2026-12-21"
+ },
+ "follicular loss": {
+  "en": "follicular loss",
+  "zh": "卵泡丢失",
+  "note": "指卵巢中卵泡数量减少的现象",
+  "syllabus": "生殖生物学·卵巢功能",
+  "count": 1,
+  "last": "2026-12-21"
+ },
+ "fertility preservation": {
+  "en": "fertility preservation",
+  "zh": "生育力保存",
+  "note": "指通过医疗手段保存个体生育能力的技术",
+  "syllabus": "生殖生物学·辅助生殖技术",
+  "count": 1,
+  "last": "2026-12-21"
+ },
+ "antioxidant": {
+  "en": "antioxidant",
+  "zh": "抗氧化剂",
+  "note": "能清除自由基、减轻氧化损伤的化学物质",
+  "syllabus": "细胞代谢·抗氧化防御",
+  "count": 1,
+  "last": "2026-12-21"
  }
 }
