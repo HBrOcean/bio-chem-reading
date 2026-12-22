@@ -40,6 +40,15 @@
     "privileged structural motif",
     "medicinal chemistry"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Recent Advances in Intramolecular C─N Bond Formation for Pyrrolidine Synthesis.",
+   "terms": [
+    "tandem synthesis",
+    "Meyer–Schuster reaction",
+    "cross metathesis"
+   ]
   }
  ],
  "动物生理·循环呼吸排泄": [
@@ -393,6 +402,13 @@
   {
    "date": "2026-12-21",
    "title": "Artificial Intelligence in Natural Product Drug Discovery: Current Applications ",
+   "terms": []
+  }
+ ],
+ "微生物学·原核结构与代谢": [
+  {
+   "date": "2026-12-22",
+   "title": "Advances in gut microbiota functions in inflammatory bowel disease: Dysbiosis, m",
    "terms": []
   }
  ]

@@ -1894,5 +1894,101 @@
   "syllabus": "细胞代谢·抗氧化防御",
   "count": 1,
   "last": "2026-12-21"
+ },
+ "tandem synthesis": {
+  "en": "tandem synthesis",
+  "zh": "串联合成",
+  "note": "指在一个反应体系中连续进行多个反应步骤，中间体不分离直接进行下一步反应。",
+  "syllabus": "有机合成·多步合成策略",
+  "count": 1,
+  "last": "2026-12-22"
+ },
+ "meyer–schuster reaction": {
+  "en": "Meyer–Schuster reaction",
+  "zh": "Meyer–Schuster反应",
+  "note": "炔醇在酸催化下重排生成α,β-不饱和羰基化合物的反应。",
+  "syllabus": "有机合成·炔烃转化",
+  "count": 1,
+  "last": "2026-12-22"
+ },
+ "cross metathesis": {
+  "en": "cross metathesis",
+  "zh": "交叉复分解",
+  "note": "两种不同的烯烃在催化剂作用下发生碳碳双键断裂并重组的反应。",
+  "syllabus": "有机合成·烯烃反应",
+  "count": 1,
+  "last": "2026-12-22"
+ },
+ "aza-michael addition": {
+  "en": "aza-Michael addition",
+  "zh": "aza-Michael加成",
+  "note": "亲核试剂（含氮）对α,β-不饱和羰基化合物的加成反应。",
+  "syllabus": "有机合成·亲核加成",
+  "count": 1,
+  "last": "2026-12-22"
+ },
+ "intramolecular": {
+  "en": "intramolecular",
+  "zh": "分子内的",
+  "note": "指反应发生在同一个分子内部，而不是两个分子之间。",
+  "syllabus": "有机合成·环化反应",
+  "count": 1,
+  "last": "2026-12-22"
+ },
+ "5-exo-trig pathway": {
+  "en": "5-exo-trig pathway",
+  "zh": "5-exo-trig 路径",
+  "note": "有机化学中描述五元环形成的环化反应机制（exo指环外键断裂，trig指三中心双键）",
+  "syllabus": "有机化学·有机合成",
+  "count": 1,
+  "last": "2026-12-22"
+ },
+ "6-endo-trig pathway": {
+  "en": "6-endo-trig pathway",
+  "zh": "6-endo-trig 路径",
+  "note": "有机化学中描述六元环形成的环化反应机制",
+  "syllabus": "有机化学·有机合成",
+  "count": 1,
+  "last": "2026-12-22"
+ },
+ "amine protecting groups": {
+  "en": "amine protecting groups",
+  "zh": "氨基保护基团",
+  "note": "用于在有机合成中暂时保护氨基，防止其发生副反应的化学基团",
+  "syllabus": "有机化学·有机合成",
+  "count": 1,
+  "last": "2026-12-22"
+ },
+ "sulfonamide protecting groups": {
+  "en": "sulfonamide protecting groups",
+  "zh": "磺酰胺保护基团",
+  "note": "一类用于保护氨基的有机化学基团，化学性质较稳定",
+  "syllabus": "有机化学·有机合成",
+  "count": 1,
+  "last": "2026-12-22"
+ },
+ "palladacycle intermediate": {
+  "en": "palladacycle intermediate",
+  "zh": "钯环状中间体",
+  "note": "一种金属有机化合物，钯原子与环状配体结合形成的中间体",
+  "syllabus": "有机化学·金属有机化学",
+  "count": 1,
+  "last": "2026-12-22"
+ },
+ "reductive elimination": {
+  "en": "reductive elimination",
+  "zh": "还原消除",
+  "note": "有机合成中，两个基团结合并从金属中心脱除的反应步骤",
+  "syllabus": "有机化学·有机合成反应",
+  "count": 1,
+  "last": "2026-12-22"
+ },
+ "pyrrolidine side chain": {
+  "en": "pyrrolidine side chain",
+  "zh": "吡咯烷侧链",
+  "note": "分子中连接在主链上的吡咯烷环结构片段",
+  "syllabus": "有机化学·杂环化合物",
+  "count": 1,
+  "last": "2026-12-22"
  }
 }
