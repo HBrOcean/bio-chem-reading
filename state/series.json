@@ -18,6 +18,11 @@
     "Pharmacokinetics",
     "Biodistribution"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Advances in Polymer Micelles for Cancer Therapy: From Conventional to Smart Deli",
+   "terms": []
   }
  ],
  "动物生理·神经与内分泌": [
@@ -410,6 +415,17 @@
    "date": "2026-12-22",
    "title": "Advances in gut microbiota functions in inflammatory bowel disease: Dysbiosis, m",
    "terms": []
+  }
+ ],
+ "微生物学·病毒与噬菌体": [
+  {
+   "date": "2026-12-23",
+   "title": "The Role of Genomics in Advancing and Standardising Bacteriophage Therapy.",
+   "terms": [
+    "Antimicrobial resistance (AMR)",
+    "Pathogens",
+    "Efficacy"
+   ]
   }
  ]
 }

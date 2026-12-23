@@ -1990,5 +1990,68 @@
   "syllabus": "有机化学·杂环化合物",
   "count": 1,
   "last": "2026-12-22"
+ },
+ "antimicrobial resistance (amr)": {
+  "en": "Antimicrobial resistance (AMR)",
+  "zh": "抗菌药物耐药性",
+  "note": "微生物对药物产生抵抗力，导致治疗失败",
+  "syllabus": "微生物学·耐药机制",
+  "count": 1,
+  "last": "2026-12-23"
+ },
+ "pathogens": {
+  "en": "Pathogens",
+  "zh": "病原体",
+  "note": "能引起疾病的微生物或寄生虫",
+  "syllabus": "免疫学·病原微生物",
+  "count": 1,
+  "last": "2026-12-23"
+ },
+ "efficacy": {
+  "en": "Efficacy",
+  "zh": "有效性",
+  "note": "药物或治疗手段达到预期治疗效果的程度",
+  "syllabus": "药理学·药物评价",
+  "count": 1,
+  "last": "2026-12-23"
+ },
+ "phage therapy": {
+  "en": "phage therapy",
+  "zh": "噬菌体疗法",
+  "note": "利用病毒（噬菌体）感染并裂解细菌来治疗感染的方法",
+  "syllabus": "微生物·噬菌体",
+  "count": 1,
+  "last": "2026-12-23"
+ },
+ "phenotypic methods": {
+  "en": "phenotypic methods",
+  "zh": "表型方法",
+  "note": "通过观察生物体的表现型特征（如裂解区）来评估其性质的方法",
+  "syllabus": "遗传·表型与基因型",
+  "count": 1,
+  "last": "2026-12-23"
+ },
+ "lysis zones / plaques": {
+  "en": "lysis zones / plaques",
+  "zh": "裂解区（噬菌斑）",
+  "note": "固体培养基上噬菌体裂解细菌后形成的透明圆斑",
+  "syllabus": "微生物·噬菌体",
+  "count": 1,
+  "last": "2026-12-23"
+ },
+ "molecular mechanisms": {
+  "en": "molecular mechanisms",
+  "zh": "分子机制",
+  "note": "涉及分子层面（如蛋白质结构、基因表达）的作用原理",
+  "count": 1,
+  "last": "2026-12-23"
+ },
+ "resistance": {
+  "en": "resistance",
+  "zh": "抗药性",
+  "note": "细菌对噬菌体或药物产生耐受，不再被裂解或抑制",
+  "syllabus": "进化·自然选择",
+  "count": 1,
+  "last": "2026-12-23"
  }
 }
