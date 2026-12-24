@@ -2053,5 +2053,169 @@
   "syllabus": "进化·自然选择",
   "count": 1,
   "last": "2026-12-23"
+ },
+ "biomolecules": {
+  "en": "Biomolecules",
+  "zh": "生物分子",
+  "note": "生物体产生的化学物质，包括小分子和大分子",
+  "count": 2,
+  "last": "2026-12-24"
+ },
+ "metabolites": {
+  "en": "Metabolites",
+  "zh": "代谢物",
+  "note": "细胞代谢过程中的中间产物",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "physiological roles": {
+  "en": "Physiological roles",
+  "zh": "生理作用",
+  "note": "在生物体内发挥的功能",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "atherosclerosis": {
+  "en": "Atherosclerosis",
+  "zh": "动脉粥样硬化",
+  "note": "血管壁内脂质沉积导致的慢性炎症性疾病",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "analytical measurement techniques": {
+  "en": "analytical measurement techniques",
+  "zh": "分析测量技术",
+  "note": "用于检测和量化物质的方法",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "point-of-use measurement": {
+  "en": "point-of-use measurement",
+  "zh": "现场测量",
+  "note": "在需要测量的地点直接进行测量",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "polymer sensor": {
+  "en": "polymer sensor",
+  "zh": "聚合物传感器",
+  "note": "利用聚合物材料制成的传感器",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "polymer-based sensitive matrix": {
+  "en": "polymer-based sensitive matrix",
+  "zh": "聚合物基敏感基质",
+  "note": "用于生物分子检测的聚合物载体材料",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "biosensor": {
+  "en": "biosensor",
+  "zh": "生物传感器",
+  "note": "结合生物识别元件的传感器",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "fine property tuning": {
+  "en": "fine property tuning",
+  "zh": "精细性质调控",
+  "note": "对材料性质进行精细调节",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "analytes": {
+  "en": "analytes",
+  "zh": "分析物",
+  "note": "待检测的目标物质",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "biosensors": {
+  "en": "biosensors",
+  "zh": "生物传感器",
+  "note": "结合生物识别元件的传感器",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "analyte": {
+  "en": "analyte",
+  "zh": "分析物",
+  "note": "待检测的目标物质",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "bio-sensor": {
+  "en": "bio-sensor",
+  "zh": "生物传感器",
+  "note": "能将生物信号转换为电信号的装置",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "transducer": {
+  "en": "transducer",
+  "zh": "换能器",
+  "note": "将一种形式的能量转换为另一种的装置",
+  "count": 3,
+  "last": "2026-12-24"
+ },
+ "receptor layer": {
+  "en": "receptor layer",
+  "zh": "受体层",
+  "note": "生物传感器中用于结合分析物的部分",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "electrochemical sensor": {
+  "en": "electrochemical sensor",
+  "zh": "电化学传感器",
+  "note": "利用电化学反应来检测特定物质的传感器",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "redox processes": {
+  "en": "redox processes",
+  "zh": "氧化还原过程",
+  "note": "涉及电子转移的化学反应过程",
+  "syllabus": "氧化还原反应",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "substrate": {
+  "en": "substrate",
+  "zh": "底物",
+  "note": "被酶或传感器反应所作用的分子",
+  "syllabus": "酶促反应",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "voltage": {
+  "en": "voltage",
+  "zh": "电压",
+  "note": "电势差，此处指施加在电极上的电位",
+  "syllabus": "电化学基础",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "optical sensor": {
+  "en": "optical sensor",
+  "zh": "光学传感器",
+  "note": "利用光特性进行检测的传感器",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "biorecognition element": {
+  "en": "biorecognition element",
+  "zh": "生物识别元件",
+  "note": "生物传感器中识别目标物质的特异性部分（如抗体、酶）",
+  "count": 1,
+  "last": "2026-12-24"
+ },
+ "polymeric matrices": {
+  "en": "polymeric matrices",
+  "zh": "聚合物基质",
+  "note": "生物识别元件嵌入其中的高分子材料载体",
+  "count": 1,
+  "last": "2026-12-24"
  }
 }

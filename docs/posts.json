@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-24",
+  "subject": "bio",
+  "topic": "植物学·组织与器官解剖",
+  "title": "Agricultural nanomaterials and plant interactions from agronomic benefits to ecological risks.",
+  "file": "archive/2026-12/bio-2026-12-24.html",
+  "md": "archive/2026-12/bio-2026-12-24.md",
+  "docx": "archive/2026-12/bio-2026-12-24.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
+  "date": "2026-12-24",
+  "subject": "chem",
+  "topic": "生物有机化学",
+  "title": "Polymer-based matrices for electrochemical detection of biomolecules: a review of recent advances and future perspectives",
+  "file": "archive/2026-12/chem-2026-12-24.html",
+  "md": "archive/2026-12/chem-2026-12-24.md",
+  "docx": "archive/2026-12/chem-2026-12-24.docx",
+  "audio": "",
+  "terms": 69
+ },
+ {
   "date": "2026-12-23",
   "subject": "bio",
   "topic": "微生物学·病毒与噬菌体",

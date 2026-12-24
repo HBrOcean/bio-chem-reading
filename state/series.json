@@ -98,6 +98,15 @@
    "date": "2026-12-04",
    "title": "Sulfur(VI) Fluoride Exchange Chemistry in Polymer Functionalization: Post-Polyme",
    "terms": []
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Polymer-based matrices for electrochemical detection of biomolecules: a review o",
+   "terms": [
+    "Biomolecules",
+    "Metabolites",
+    "Physiological roles"
+   ]
   }
  ],
  "生态学·种群与群落": [
@@ -426,6 +435,13 @@
     "Pathogens",
     "Efficacy"
    ]
+  }
+ ],
+ "植物学·组织与器官解剖": [
+  {
+   "date": "2026-12-24",
+   "title": "Agricultural nanomaterials and plant interactions from agronomic benefits to eco",
+   "terms": []
   }
  ]
 }
