@@ -139,6 +139,15 @@
     "Crosslinked",
     "Biocompatibility"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Engineering Smart Hydrogels Through Dynamic Polymer Networks for Controlled Drug",
+   "terms": [
+    "Hydrogels",
+    "biomaterials",
+    "crosslinked"
+   ]
   }
  ],
  "生态学·生态系统与保护": [
@@ -442,6 +451,17 @@
    "date": "2026-12-24",
    "title": "Agricultural nanomaterials and plant interactions from agronomic benefits to eco",
    "terms": []
+  }
+ ],
+ "植物学·分类与系统发育": [
+  {
+   "date": "2026-12-25",
+   "title": "Roles of the 2-Oxoglutarate-Dependent Dioxygenase Superfamily in the Flavonoid P",
+   "terms": [
+    "Flavonoids",
+    "C6–C3–C6",
+    "Serine carboxypeptidase-like (SCPL)"
+   ]
   }
  ]
 }

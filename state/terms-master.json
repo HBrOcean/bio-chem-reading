@@ -661,33 +661,33 @@
   "en": "Hydrogels",
   "zh": "水凝胶",
   "note": "具有高含水量和三维网络结构的高分子材料",
-  "syllabus": "高分子化学·交联",
-  "count": 1,
-  "last": "2026-12-05"
+  "syllabus": "高分子化学·高分子合成",
+  "count": 4,
+  "last": "2026-12-25"
  },
  "crosslinked": {
   "en": "Crosslinked",
-  "zh": "交联的",
+  "zh": "交联",
   "note": "聚合物链之间通过化学键连接形成网络",
   "syllabus": "高分子化学·交联",
-  "count": 1,
-  "last": "2026-12-05"
+  "count": 3,
+  "last": "2026-12-25"
  },
  "biocompatibility": {
   "en": "Biocompatibility",
   "zh": "生物相容性",
   "note": "材料与生物体接触时不产生毒性或免疫排斥反应",
-  "syllabus": "生物化学·蛋白质/细胞外基质",
-  "count": 1,
-  "last": "2026-12-05"
+  "syllabus": "生物化学·蛋白质与酶",
+  "count": 2,
+  "last": "2026-12-25"
  },
  "controlled drug delivery": {
   "en": "Controlled drug delivery",
-  "zh": "控释给药",
+  "zh": "控释药物递送",
   "note": "按照预定速率和模式释放药物的技术",
-  "syllabus": "药物化学",
-  "count": 1,
-  "last": "2026-12-05"
+  "syllabus": "生物化学·代谢调节",
+  "count": 2,
+  "last": "2026-12-25"
  },
  "localized depots": {
   "en": "Localized depots",
@@ -709,17 +709,17 @@
   "en": "systemic administration",
   "zh": "全身给药",
   "note": "药物进入血液循环，作用于全身的治疗方式。",
-  "syllabus": "生物化学·物质代谢",
-  "count": 1,
-  "last": "2026-12-05"
+  "syllabus": "药剂学·给药途径",
+  "count": 2,
+  "last": "2026-12-25"
  },
  "off-target exposure": {
   "en": "off-target exposure",
   "zh": "脱靶暴露",
   "note": "药物作用于非预期的靶点或组织，通常指副作用。",
-  "syllabus": "生物化学·酶促反应",
-  "count": 1,
-  "last": "2026-12-05"
+  "syllabus": "药理学·药物作用机制",
+  "count": 2,
+  "last": "2026-12-25"
  },
  "residence time": {
   "en": "residence time",
@@ -733,9 +733,9 @@
   "en": "polymers",
   "zh": "聚合物",
   "note": "由重复单元通过共价键连接而成的大分子。",
-  "syllabus": "有机化学·有机合成",
-  "count": 1,
-  "last": "2026-12-05"
+  "syllabus": "化学·有机化学",
+  "count": 2,
+  "last": "2026-12-25"
  },
  "polymer network": {
   "en": "polymer network",
@@ -2217,5 +2217,189 @@
   "note": "生物识别元件嵌入其中的高分子材料载体",
   "count": 1,
   "last": "2026-12-24"
+ },
+ "flavonoids": {
+  "en": "Flavonoids",
+  "zh": "黄酮类化合物",
+  "note": "一类重要的植物次生代谢产物，具有C6-C3-C6骨架。",
+  "syllabus": "植物代谢·黄酮类化合物",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "c6–c3–c6": {
+  "en": "C6–C3–C6",
+  "zh": "C6-C3-C6骨架",
+  "note": "黄酮类化合物的基本碳骨架结构。",
+  "syllabus": "植物代谢·黄酮类骨架",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "serine carboxypeptidase-like (scpl)": {
+  "en": "Serine carboxypeptidase-like (SCPL)",
+  "zh": "丝氨酸羧肽酶样",
+  "note": "催化酰化修饰的酶家族。",
+  "syllabus": "酶工程·SCPL酶家族",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "cytochrome p450 hydroxylase": {
+  "en": "Cytochrome P450 hydroxylase",
+  "zh": "细胞色素P450羟化酶",
+  "note": "催化羟基化反应的酶，属于细胞色素P450超家族。",
+  "syllabus": "酶工程·细胞色素P450",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "biomaterials": {
+  "en": "biomaterials",
+  "zh": "生物材料",
+  "note": "用于生物系统的材料",
+  "syllabus": "生物化学·生物材料",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "hydrogel-based delivery": {
+  "en": "hydrogel-based delivery",
+  "zh": "水凝胶递送",
+  "note": "利用水凝胶作为载体进行药物输送的技术",
+  "syllabus": "药剂学·给药系统",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "chemical versatility": {
+  "en": "chemical versatility",
+  "zh": "化学多功能性",
+  "note": "材料能够进行多种化学反应或适应多种用途的特性",
+  "syllabus": "化学·高分子化学",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "dynamic polymer networks": {
+  "en": "Dynamic polymer networks",
+  "zh": "动态聚合物网络",
+  "note": "具有可逆键合的聚合物网络，能随时间发生结构重组",
+  "syllabus": "高分子化学·动态共价键",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "reversible covalent": {
+  "en": "Reversible covalent",
+  "zh": "可逆共价",
+  "note": "化学键可断裂并重新形成的共价键类型",
+  "syllabus": "有机化学·共价键",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "supramolecular": {
+  "en": "Supramolecular",
+  "zh": "超分子",
+  "note": "通过非共价相互作用形成的分子聚集体",
+  "syllabus": "有机化学·分子间作用力",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "exchange kinetics": {
+  "en": "Exchange kinetics",
+  "zh": "交换动力学",
+  "note": "分子间相互作用或化学键断裂/形成的过程速率",
+  "syllabus": "物理化学·化学动力学",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "polymer architecture": {
+  "en": "Polymer architecture",
+  "zh": "聚合物架构",
+  "note": "聚合物分子的链结构（如线性、支化、网状等）",
+  "syllabus": "高分子化学·高分子结构",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "dynamic covalent networks": {
+  "en": "Dynamic covalent networks",
+  "zh": "动态共价网络",
+  "note": "指通过可逆共价键形成的网络结构",
+  "syllabus": "高分子化学·动态共价化学",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "reaction kinetics": {
+  "en": "Reaction kinetics",
+  "zh": "反应动力学",
+  "note": "研究化学反应速率及速率控制步骤的学科",
+  "syllabus": "化学原理·反应速率",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "gelation": {
+  "en": "Gelation",
+  "zh": "凝胶化",
+  "note": "溶胶转变为凝胶的相变过程",
+  "syllabus": "高分子化学·凝胶化",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "hydrazone-based networks": {
+  "en": "hydrazone-based networks",
+  "zh": "基于腙的网络",
+  "note": "含有腙键的聚合物网络结构",
+  "syllabus": "有机化学·官能团",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "crosslinker": {
+  "en": "crosslinker",
+  "zh": "交联剂",
+  "note": "连接聚合物链以形成三维结构的分子",
+  "syllabus": "高分子化学·交联",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "dynamic covalent reactions": {
+  "en": "dynamic covalent reactions",
+  "zh": "动态共价反应",
+  "note": "在特定条件下可逆形成共价键的反应",
+  "syllabus": "有机化学·可逆反应",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "reversible diels–alder chemistries": {
+  "en": "reversible Diels–Alder chemistries",
+  "zh": "可逆狄尔斯-阿尔德反应",
+  "note": "一种有机环加成反应，具有可逆性",
+  "syllabus": "有机化学·环加成反应",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "schiff base reactions": {
+  "en": "Schiff base reactions",
+  "zh": "席夫碱反应",
+  "note": "伯胺与醛酮反应生成亚胺键的有机反应",
+  "syllabus": "有机化学·亲核取代",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "imine bonds": {
+  "en": "imine bonds",
+  "zh": "亚胺键",
+  "note": "由伯胺与醛酮缩合形成的共价键",
+  "syllabus": "有机化学·亲核取代",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "polysaccharides": {
+  "en": "polysaccharides",
+  "zh": "多糖",
+  "note": "由多个单糖单元组成的高分子",
+  "syllabus": "生物化学·糖代谢",
+  "count": 1,
+  "last": "2026-12-25"
+ },
+ "aldehyde functionalities": {
+  "en": "aldehyde functionalities",
+  "zh": "醛基官能团",
+  "note": "分子中具有醛基(-CHO)的化学基团",
+  "syllabus": "有机化学·醛酮",
+  "count": 1,
+  "last": "2026-12-25"
  }
 }
