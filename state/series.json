@@ -185,6 +185,15 @@
    "date": "2026-12-07",
    "title": "Zero-dimensional anodes across monovalent and multivalent batteries: a critical ",
    "terms": []
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Zero-dimensional anodes across monovalent and multivalent batteries: a critical ",
+   "terms": [
+    "0D model",
+    "DFT-derived descriptors",
+    "nanocages"
+   ]
   }
  ],
  "遗传学·孟德尔定律与变异": [
@@ -474,6 +483,17 @@
    "date": "2026-12-26",
    "title": "Techniques and challenges in studying photosynthetic diversity in freshwater sub",
    "terms": []
+  }
+ ],
+ "植物生理·激素与发育": [
+  {
+   "date": "2026-12-27",
+   "title": "Hormonal crosstalk in the regulation of lignification: where do we stand?",
+   "terms": [
+    "xylem",
+    "lignification",
+    "middle lamellae"
+   ]
   }
  ]
 }

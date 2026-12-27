@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-27",
+  "subject": "bio",
+  "topic": "植物生理·激素与发育",
+  "title": "Hormonal crosstalk in the regulation of lignification: where do we stand?",
+  "file": "archive/2026-12/bio-2026-12-27.html",
+  "md": "archive/2026-12/bio-2026-12-27.md",
+  "docx": "archive/2026-12/bio-2026-12-27.docx",
+  "audio": "",
+  "terms": 31
+ },
+ {
+  "date": "2026-12-27",
+  "subject": "chem",
+  "topic": "材料化学",
+  "title": "Zero-dimensional anodes across monovalent and multivalent batteries: a critical review of interfacial dynamics, bottlenecks, and solutions.",
+  "file": "archive/2026-12/chem-2026-12-27.html",
+  "md": "archive/2026-12/chem-2026-12-27.md",
+  "docx": "archive/2026-12/chem-2026-12-27.docx",
+  "audio": "",
+  "terms": 13
+ },
+ {
   "date": "2026-12-26",
   "subject": "bio",
   "topic": "植物生理·光合与水分",

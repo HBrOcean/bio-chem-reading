@@ -2401,5 +2401,144 @@
   "syllabus": "有机化学·醛酮",
   "count": 1,
   "last": "2026-12-25"
+ },
+ "xylem": {
+  "en": "xylem",
+  "zh": "木质部",
+  "note": "植物维管组织，负责运输水分和无机盐",
+  "syllabus": "植物激素·植物运输",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "lignification": {
+  "en": "lignification",
+  "zh": "木质化",
+  "note": "植物细胞壁中沉积木质素的过程",
+  "syllabus": "植物激素·植物运输",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "middle lamellae": {
+  "en": "middle lamellae",
+  "zh": "胞间层",
+  "note": "相邻细胞之间的一层果胶基质",
+  "syllabus": "细胞壁结构·细胞连接",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "primary": {
+  "en": "primary",
+  "zh": "初生细胞壁",
+  "note": "植物细胞生长初期形成的细胞壁",
+  "syllabus": "细胞壁结构·细胞连接",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "scw": {
+  "en": "SCW",
+  "zh": "次生细胞壁",
+  "note": "植物细胞生长后期在初生壁内侧加厚的细胞壁",
+  "syllabus": "细胞壁结构·细胞连接",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "biotic": {
+  "en": "biotic",
+  "zh": "生物的",
+  "note": "由生物因素引起的（如病原体感染）",
+  "syllabus": "稳态调节·免疫防御",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "abiotic": {
+  "en": "abiotic",
+  "zh": "非生物的",
+  "note": "由非生物因素引起的（如干旱、盐渍）",
+  "syllabus": "稳态调节·环境适应",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "developmental lignins": {
+  "en": "developmental lignins",
+  "zh": "发育木质素",
+  "note": "植物正常生长过程中形成的木质素",
+  "syllabus": "植物激素·植物运输",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "stress lignins": {
+  "en": "stress lignins",
+  "zh": "胁迫木质素",
+  "note": "植物受到环境胁迫时形成的木质素",
+  "syllabus": "稳态调节·环境适应",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "h units": {
+  "en": "H units",
+  "zh": "H 单元",
+  "note": "木质素结构单元之一，由苯丙烷单体构成",
+  "syllabus": "有机化学·芳香族化合物",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "distributional variations": {
+  "en": "distributional variations",
+  "zh": "分布变异",
+  "note": "木质素在不同细胞类型或组织中的分布差异",
+  "syllabus": "植物激素·植物运输",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "temporal deposition patterns": {
+  "en": "temporal deposition patterns",
+  "zh": "时间沉积模式",
+  "note": "木质素在时间维度上的沉积规律",
+  "syllabus": "植物激素·植物运输",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "structural variability": {
+  "en": "structural variability",
+  "zh": "结构变异性",
+  "note": "木质素化学结构的差异程度",
+  "syllabus": "有机化学·芳香族化合物",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "0d model": {
+  "en": "0D model",
+  "zh": "零维模型",
+  "note": "指几何尺寸在三个维度上都很小的模型",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "dft-derived descriptors": {
+  "en": "DFT-derived descriptors",
+  "zh": "DFT 导出的描述符",
+  "note": "通过密度泛函理论计算得到的材料特征参数",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "nanocages": {
+  "en": "nanocages",
+  "zh": "纳米笼",
+  "note": "具有笼状结构的纳米材料",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "convex hull": {
+  "en": "convex hull",
+  "zh": "凸包",
+  "note": "材料相图中表示热力学稳定性的边界",
+  "count": 1,
+  "last": "2026-12-27"
+ },
+ "quantum-assisted ml": {
+  "en": "quantum-assisted ML",
+  "zh": "量子辅助机器学习",
+  "note": "结合量子计算优势的机器学习方法",
+  "count": 1,
+  "last": "2026-12-27"
  }
 }

@@ -762,3 +762,41 @@ harsh<br>harsh reaction conditions	苛刻的<br>(adj.)	biochem chem word
 suitable<br>suitable for this strategy	适合的<br>(adj.)	biochem chem word gaokao3500
 whereas<br>whereas chitosan...	然而<br>(conj.)	biochem chem word gaokao3500
 reversible<br>reversible imine bonds	可逆的<br>(adj.)	biochem chem word
+xylem	木质部<br>植物维管组织，负责运输水分和无机盐	biochem bio term
+lignification	木质化<br>植物细胞壁中沉积木质素的过程	biochem bio term
+middle lamellae	胞间层<br>相邻细胞之间的一层果胶基质	biochem bio term
+primary	初生细胞壁<br>植物细胞生长初期形成的细胞壁	biochem bio term
+SCW	次生细胞壁<br>植物细胞生长后期在初生壁内侧加厚的细胞壁	biochem bio term
+biotic	生物的<br>由生物因素引起的（如病原体感染）	biochem bio term
+abiotic	非生物的<br>由非生物因素引起的（如干旱、盐渍）	biochem bio term
+developmental lignins	发育木质素<br>植物正常生长过程中形成的木质素	biochem bio term
+stress lignins	胁迫木质素<br>植物受到环境胁迫时形成的木质素	biochem bio term
+H units	H 单元<br>木质素结构单元之一，由苯丙烷单体构成	biochem bio term
+distributional variations	分布变异<br>木质素在不同细胞类型或组织中的分布差异	biochem bio term
+temporal deposition patterns	时间沉积模式<br>木质素在时间维度上的沉积规律	biochem bio term
+structural variability	结构变异性<br>木质素化学结构的差异程度	biochem bio term
+primary<br>primary and SCW layers	初生的<br>(adj.)	biochem bio word gaokao3500
+developmental<br>developmental lignins	发育的<br>(adj.)	biochem bio word
+stress<br>stress lignins	胁迫<br>(n.)	biochem bio word gaokao3500
+elevated<br>elevated content of H units	增高的<br>(adj.)	biochem bio word
+composition<br>structure and composition	组成<br>(n.)	biochem bio word gaokao3500
+apart from<br>Apart from distributional variations	除了...之外<br>(prep.)	biochem bio word
+distributional<br>distributional variations	分布的<br>(adj.)	biochem bio word
+variations<br>distributional variations	变异<br>(n.)	biochem bio word
+temporal<br>temporal deposition patterns	时间的<br>(adj.)	biochem bio word
+deposition<br>temporal deposition patterns	沉积<br>(n.)	biochem bio word
+patterns<br>temporal deposition patterns	模式<br>(n.)	biochem bio word
+determinative<br>important determinative factors	决定性的<br>(adj.)	biochem bio word
+0D model	零维模型<br>指几何尺寸在三个维度上都很小的模型	biochem chem term
+DFT-derived descriptors	DFT 导出的描述符<br>通过密度泛函理论计算得到的材料特征参数	biochem chem term
+nanocages	纳米笼<br>具有笼状结构的纳米材料	biochem chem term
+convex hull	凸包<br>材料相图中表示热力学稳定性的边界	biochem chem term
+quantum-assisted ML	量子辅助机器学习<br>结合量子计算优势的机器学习方法	biochem chem term
+predict<br>predict the cell voltage	预测<br>(v.)	biochem chem word gaokao3500
+pristine<br>pristine and O/Se-doped	原始的<br>(adj.)	biochem chem word
+scale<br>On a much larger scale	尺度<br>(n.)	biochem chem word
+screening<br>battery screening	筛选<br>(n.)	biochem chem word
+candidate<br>32 million candidates	候选者<br>(n.)	biochem chem word gaokao3500
+realise<br>had already been realised	实现<br>(v.)	biochem chem word
+correlate<br>correlated stability... to rank	关联<br>(v.)	biochem chem word gaokao3500
+rank<br>rank promising LIB anodes	排序/分级<br>(v.)	biochem chem word gaokao3500
