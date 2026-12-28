@@ -2540,5 +2540,103 @@
   "note": "结合量子计算优势的机器学习方法",
   "count": 1,
   "last": "2026-12-27"
+ },
+ "grey literature": {
+  "en": "grey literature",
+  "zh": "灰色文献",
+  "note": "指非正式出版的文献，如报告、会议录、技术报告等",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "eligibility criteria": {
+  "en": "eligibility criteria",
+  "zh": "纳入标准",
+  "note": "筛选研究是否符合研究要求的标准",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "mechanical recycling": {
+  "en": "mechanical recycling",
+  "zh": "机械回收",
+  "note": "通过物理手段回收材料，不改变其化学性质",
+  "syllabus": "化学工程/环境科学",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "pollutant removal": {
+  "en": "pollutant removal",
+  "zh": "污染物去除",
+  "note": "从环境中移除有害物质的过程",
+  "syllabus": "环境化学",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "co2 capture medium": {
+  "en": "CO2 capture medium",
+  "zh": "二氧化碳捕获介质",
+  "note": "指用于吸收或捕获二氧化碳的化学物质或材料环境",
+  "syllabus": "环境化学·碳捕获技术",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "sorbents": {
+  "en": "Sorbents",
+  "zh": "吸附剂",
+  "note": "能从流体中吸附溶质或气体的固体物质",
+  "syllabus": "化学·表面化学",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "digital object identifier (doi)": {
+  "en": "Digital object identifier (DOI)",
+  "zh": "数字对象标识符",
+  "note": "用于唯一标识数字对象（如学术论文）的字符串",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "qualitative synthesis": {
+  "en": "Qualitative synthesis",
+  "zh": "定性综合",
+  "note": "对研究结果进行非定量的综合分析",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "eligibility assessment": {
+  "en": "Eligibility assessment",
+  "zh": "资格评估",
+  "note": "判断研究是否符合纳入标准的过程",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "prisma flow diagram": {
+  "en": "PRISMA flow diagram",
+  "zh": "PRISMA流程图",
+  "note": "展示研究筛选和纳入过程的图表",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "carbon capture, utilization and storage (ccus)": {
+  "en": "Carbon Capture, Utilization and Storage (CCUS)",
+  "zh": "碳捕获、利用与封存",
+  "note": "一种将二氧化碳从大气中分离并储存的技术，用于减少温室气体排放",
+  "syllabus": "化学·化学与生活",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "substrates": {
+  "en": "Substrates",
+  "zh": "底物",
+  "note": "化学反应中被酶或催化剂作用的物质",
+  "syllabus": "化学·有机化学基础",
+  "count": 1,
+  "last": "2026-12-28"
+ },
+ "co2 capture": {
+  "en": "CO2 capture",
+  "zh": "二氧化碳捕获",
+  "note": "从气体混合物中分离出二氧化碳的过程",
+  "syllabus": "化学·化学与生活",
+  "count": 1,
+  "last": "2026-12-28"
  }
 }
