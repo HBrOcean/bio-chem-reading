@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-29",
+  "subject": "bio",
+  "topic": "动物生理·神经与内分泌",
+  "title": "Conceptual Evolution of Cell Signaling.",
+  "file": "archive/2026-12/bio-2026-12-29.html",
+  "md": "archive/2026-12/bio-2026-12-29.md",
+  "docx": "archive/2026-12/bio-2026-12-29.docx",
+  "audio": "",
+  "terms": 39
+ },
+ {
+  "date": "2026-12-29",
+  "subject": "chem",
+  "topic": "实验化学",
+  "title": "The python project: a unique model for extending research opportunities to undergraduate students.",
+  "file": "archive/2026-12/chem-2026-12-29.html",
+  "md": "archive/2026-12/chem-2026-12-29.md",
+  "docx": "archive/2026-12/chem-2026-12-29.docx",
+  "audio": "",
+  "terms": 11
+ },
+ {
   "date": "2026-12-28",
   "subject": "bio",
   "topic": "动物学·体制与比较解剖",

@@ -11,9 +11,9 @@
   "en": "receptors",
   "zh": "受体",
   "note": "能与特定配体结合并启动细胞内反应的蛋白质",
-  "syllabus": "细胞通讯",
-  "count": 2,
-  "last": "2026-12-02"
+  "syllabus": "细胞代谢·信号转导",
+  "count": 3,
+  "last": "2026-12-29"
  },
  "ligand": {
   "en": "ligand",
@@ -57,18 +57,19 @@
  },
  "cellular signaling": {
   "en": "Cellular signaling",
-  "zh": "细胞信号传导",
+  "zh": "细胞信号转导",
   "note": "细胞间传递信息的过程",
-  "count": 1,
-  "last": "2026-12-02"
+  "count": 3,
+  "last": "2026-12-29",
+  "syllabus": "细胞代谢·信号转导"
  },
  "phototropism": {
   "en": "Phototropism",
-  "zh": "光向性",
+  "zh": "向光性",
   "note": "植物向光生长的现象",
   "syllabus": "植物激素调节",
-  "count": 1,
-  "last": "2026-12-02"
+  "count": 2,
+  "last": "2026-12-29"
  },
  "coleoptile": {
   "en": "Coleoptile",
@@ -83,8 +84,8 @@
   "zh": "生长素",
   "note": "一种植物激素，主要促进细胞伸长",
   "syllabus": "植物激素调节",
-  "count": 1,
-  "last": "2026-12-02"
+  "count": 2,
+  "last": "2026-12-29"
  },
  "pyrrolidine scaffold": {
   "en": "pyrrolidine scaffold",
@@ -1664,9 +1665,9 @@
   "en": "cellular homeostasis",
   "zh": "细胞稳态",
   "note": "细胞内部环境保持相对稳定的状态",
-  "syllabus": "稳态·细胞稳态维持",
-  "count": 1,
-  "last": "2026-12-19"
+  "syllabus": "稳态·细胞稳态",
+  "count": 2,
+  "last": "2026-12-29"
  },
  "negative feedback regulatory mechanisms": {
   "en": "negative feedback regulatory mechanisms",
@@ -2638,5 +2639,131 @@
   "syllabus": "化学·化学与生活",
   "count": 1,
   "last": "2026-12-28"
+ },
+ "hormone": {
+  "en": "Hormone",
+  "zh": "激素",
+  "note": "由内分泌细胞分泌的化学信使",
+  "syllabus": "激素调节",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "chemical messengers": {
+  "en": "Chemical messengers",
+  "zh": "化学信使",
+  "note": "在细胞间传递信息的物质",
+  "syllabus": "激素调节",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "neurite outgrowth": {
+  "en": "Neurite outgrowth",
+  "zh": "神经突生长",
+  "note": "神经细胞突起延伸的过程",
+  "syllabus": "神经调节",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "nerve growth factor (ngf)": {
+  "en": "Nerve growth factor (NGF)",
+  "zh": "神经生长因子",
+  "note": "促进神经突生长的蛋白质",
+  "syllabus": "神经调节",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "epidermal growth factor": {
+  "en": "epidermal growth factor",
+  "zh": "表皮生长因子",
+  "note": "一种能促进表皮细胞增殖的蛋白质",
+  "syllabus": "细胞信号传导·受体与配体",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "g-proteins": {
+  "en": "G-proteins",
+  "zh": "G蛋白",
+  "note": "结合GTP的信号转导蛋白",
+  "syllabus": "细胞信号传导·信号转导通路",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "tumor necrosis factor": {
+  "en": "tumor necrosis factor",
+  "zh": "肿瘤坏死因子",
+  "note": "能引起肿瘤组织坏死的细胞因子",
+  "syllabus": "免疫调节·细胞因子",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "tyrosine-specific kinase": {
+  "en": "tyrosine-specific kinase",
+  "zh": "酪氨酸特异性激酶",
+  "note": "催化酪氨酸残基磷酸化的酶",
+  "syllabus": "酶工程·酶的分类",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "mechanotransduction": {
+  "en": "mechanotransduction",
+  "zh": "机械转导",
+  "note": "细胞将机械刺激转化为生化信号的过程",
+  "syllabus": "信号转导·细胞通讯",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "chemotransduction": {
+  "en": "chemotransduction",
+  "zh": "化学转导",
+  "note": "细胞将化学刺激转化为生化信号的过程",
+  "syllabus": "信号转导·细胞通讯",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "endocrine signaling": {
+  "en": "endocrine signaling",
+  "zh": "内分泌信号",
+  "note": "通过激素进行的长距离细胞间通讯",
+  "syllabus": "信号转导·细胞通讯",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "biosafety": {
+  "en": "biosafety",
+  "zh": "生物安全",
+  "note": "指实验室环境中防止生物危害的措施和规范。",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "material safety data sheets": {
+  "en": "material safety data sheets",
+  "zh": "材料安全数据表",
+  "note": "化学品生产商提供的关于化学品安全信息的文件。",
+  "syllabus": "化学安全",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "personal protective equipment": {
+  "en": "personal protective equipment",
+  "zh": "个人防护装备",
+  "note": "用于保护使用者免受物理、化学或生物危害的装备。",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "hazardous chemicals": {
+  "en": "hazardous chemicals",
+  "zh": "危险化学物质",
+  "note": "具有毒性、腐蚀性或其他危害性的化学物质。",
+  "syllabus": "化学安全",
+  "count": 1,
+  "last": "2026-12-29"
+ },
+ "visualize dna": {
+  "en": "visualize DNA",
+  "zh": "可视化 DNA",
+  "note": "利用紫外光观察和检测 DNA 的存在或位置。",
+  "syllabus": "分子生物学",
+  "count": 1,
+  "last": "2026-12-29"
  }
 }
