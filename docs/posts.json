@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-30",
+  "subject": "bio",
+  "topic": "动物生理·循环呼吸排泄",
+  "title": "The gut as a central hub for multi-organ crosstalk in aging.",
+  "file": "archive/2026-12/bio-2026-12-30.html",
+  "md": "archive/2026-12/bio-2026-12-30.md",
+  "docx": "archive/2026-12/bio-2026-12-30.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
+  "date": "2026-12-30",
+  "subject": "chem",
+  "topic": "物理化学·热力学与平衡",
+  "title": "Electron upconversion in living systems: transient high-energy electrons generated &lt;i&gt;in situ&lt;/i&gt; by exergonic chemical reactions.",
+  "file": "archive/2026-12/chem-2026-12-30.html",
+  "md": "archive/2026-12/chem-2026-12-30.md",
+  "docx": "archive/2026-12/chem-2026-12-30.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
   "date": "2026-12-29",
   "subject": "bio",
   "topic": "动物生理·神经与内分泌",
