@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-31",
+  "subject": "bio",
+  "topic": "动物生理·免疫",
+  "title": "Innate immune responses underlying local and systemic adverse reactions to mRNA-lipid nanoparticle vaccines.",
+  "file": "archive/2026-12/bio-2026-12-31.html",
+  "md": "archive/2026-12/bio-2026-12-31.md",
+  "docx": "archive/2026-12/bio-2026-12-31.docx",
+  "audio": "",
+  "terms": 12
+ },
+ {
+  "date": "2026-12-31",
+  "subject": "chem",
+  "topic": "物理化学·气体溶液与核化学",
+  "title": "Pick Your Own Adventure: Orthogonal Methods for Analyzing Polyphenols.",
+  "file": "archive/2026-12/chem-2026-12-31.html",
+  "md": "archive/2026-12/chem-2026-12-31.md",
+  "docx": "archive/2026-12/chem-2026-12-31.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
   "date": "2026-12-30",
   "subject": "bio",
   "topic": "动物生理·循环呼吸排泄",

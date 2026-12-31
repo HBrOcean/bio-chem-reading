@@ -528,9 +528,9 @@
   "en": "Protective immunity",
   "zh": "保护性免疫",
   "note": "能保护机体免受病原体侵害的免疫状态",
-  "syllabus": "免疫调节·免疫应答",
-  "count": 1,
-  "last": "2026-12-04"
+  "syllabus": "免疫学·获得性免疫",
+  "count": 2,
+  "last": "2026-12-31"
  },
  "upstream sensor": {
   "en": "upstream sensor",
@@ -2765,5 +2765,37 @@
   "syllabus": "分子生物学",
   "count": 1,
   "last": "2026-12-29"
+ },
+ "vaccine reactogenicity": {
+  "en": "Vaccine reactogenicity",
+  "zh": "疫苗反应原性",
+  "note": "指疫苗引起不良反应的倾向",
+  "syllabus": "免疫学·疫苗机制",
+  "count": 1,
+  "last": "2026-12-31"
+ },
+ "innate inflammation": {
+  "en": "Innate inflammation",
+  "zh": "先天炎症",
+  "note": "机体对病原体或损伤的早期非特异性炎症反应",
+  "syllabus": "免疫学·先天免疫",
+  "count": 1,
+  "last": "2026-12-31"
+ },
+ "mrna-lipid nanoparticle (lnp)": {
+  "en": "mRNA-lipid nanoparticle (LNP)",
+  "zh": "mRNA-脂质纳米颗粒",
+  "note": "一种递送mRNA疫苗的载体",
+  "syllabus": "生物化学·分子生物学",
+  "count": 1,
+  "last": "2026-12-31"
+ },
+ "ionizable lipid-driven signaling": {
+  "en": "Ionizable lipid-driven signaling",
+  "zh": "可电离脂质驱动的信号传导",
+  "note": "由可电离脂质分子介导的细胞内信号通路",
+  "syllabus": "生物化学·细胞信号转导",
+  "count": 1,
+  "last": "2026-12-31"
  }
 }
