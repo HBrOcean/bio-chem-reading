@@ -614,33 +614,33 @@
   "en": "intervention studies",
   "zh": "干预研究",
   "note": "医学或生物统计中，对某种干预措施（如药物、手术）效果进行评估的研究",
-  "syllabus": "实验设计·干预研究",
-  "count": 2,
-  "last": "2026-12-05"
+  "syllabus": "通用/生物统计",
+  "count": 3,
+  "last": "2027-01-01"
  },
  "meta-analyses": {
   "en": "meta-analyses",
   "zh": "荟萃分析",
   "note": "对多项研究结果进行统计合并分析的高级研究方法",
-  "syllabus": "生物统计学·荟萃分析",
-  "count": 2,
-  "last": "2026-12-05"
+  "syllabus": "通用/生物统计",
+  "count": 3,
+  "last": "2027-01-01"
  },
  "systematic approach": {
   "en": "systematic approach",
-  "zh": "系统性方法",
+  "zh": "系统方法",
   "note": "按照预设的严格方案和步骤进行研究和分析的方法",
-  "syllabus": "生物统计·研究方法",
-  "count": 1,
-  "last": "2026-12-05"
+  "syllabus": "通用/实验设计",
+  "count": 2,
+  "last": "2027-01-01"
  },
  "dairy cattle reproduction": {
   "en": "dairy cattle reproduction",
   "zh": "奶牛繁殖",
   "note": "关于奶牛生殖生理及繁殖管理的研究领域",
-  "syllabus": "动物生理·生殖系统",
-  "count": 1,
-  "last": "2026-12-05"
+  "syllabus": "动物生理/动物育种",
+  "count": 2,
+  "last": "2027-01-01"
  },
  "internal and external validity": {
   "en": "Internal and external validity",

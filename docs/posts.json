@@ -1,5 +1,27 @@
 [
  {
+  "date": "2027-01-01",
+  "subject": "bio",
+  "topic": "生态学·种群与群落",
+  "title": "Invited review: Recommendations for reporting intervention studies on reproductive performance in dairy cattle: Improving design, analysis, and interpretation of research on reproduction.",
+  "file": "archive/2027-01/bio-2027-01-01.html",
+  "md": "archive/2027-01/bio-2027-01-01.md",
+  "docx": "archive/2027-01/bio-2027-01-01.docx",
+  "audio": "",
+  "terms": 10
+ },
+ {
+  "date": "2027-01-01",
+  "subject": "chem",
+  "topic": "物理化学·电化学与动力学",
+  "title": "Electrochemical Electron Transfer: Key Concepts, Theories, and Parameterization via Atomistic Simulations.",
+  "file": "archive/2027-01/chem-2027-01-01.html",
+  "md": "archive/2027-01/chem-2027-01-01.md",
+  "docx": "archive/2027-01/chem-2027-01-01.docx",
+  "audio": "",
+  "terms": 0
+ },
+ {
   "date": "2026-12-31",
   "subject": "bio",
   "topic": "动物生理·免疫",
