@@ -2797,5 +2797,152 @@
   "syllabus": "生物化学·细胞信号转导",
   "count": 1,
   "last": "2026-12-31"
+ },
+ "tsai-type qcs": {
+  "en": "Tsai-type QCs",
+  "zh": "蔡氏型准晶体",
+  "note": "一种具有特定对称性的准晶体结构",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "site selectivity": {
+  "en": "site selectivity",
+  "zh": "位点选择性",
+  "note": "分子或结构对特定位置的选择性结合或占据能力",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "crystal electric field effects": {
+  "en": "Crystal Electric Field effects",
+  "zh": "晶体电场效应",
+  "note": "晶体环境对电子能级和磁矩的影响",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "rkky-mediated exchange interactions": {
+  "en": "RKKY-mediated exchange interactions",
+  "zh": "RKKY介导的交换相互作用",
+  "note": "通过传导电子介导的磁性原子间的相互作用",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "glassy magnetic freezing": {
+  "en": "glassy magnetic freezing",
+  "zh": "玻璃态磁冻结",
+  "note": "磁矩在低温下无序排列并冻结的现象",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "compositional flexibility": {
+  "en": "compositional flexibility",
+  "zh": "成分灵活性",
+  "note": "指材料组成成分可以灵活调整的特性",
+  "syllabus": "材料科学·合金设计",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "ternary and multicomponent alloys": {
+  "en": "ternary and multicomponent alloys",
+  "zh": "三元和多组分合金",
+  "note": "由三种或多种元素组成的合金",
+  "syllabus": "材料科学·合金分类",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "magnetic order": {
+  "en": "magnetic order",
+  "zh": "磁有序",
+  "note": "磁性材料中原子磁矩的规则排列状态",
+  "syllabus": "物理·磁学基础",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "emergent magnetism": {
+  "en": "emergent magnetism",
+  "zh": "涌现磁性",
+  "note": "在特定条件下新出现的磁性现象",
+  "syllabus": "物理·凝聚态物理",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "iqcs": {
+  "en": "iQCs",
+  "zh": "准周期晶体",
+  "note": "一种具有长程有序但无周期性平移对称性的晶体结构",
+  "syllabus": "结构化学·晶体结构",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "e/a values": {
+  "en": "e/a values",
+  "zh": "电子/原子比",
+  "note": "衡量金属中电子浓度的参数，影响磁性",
+  "syllabus": "结构化学·晶体结构",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "mackay-type": {
+  "en": "Mackay-type",
+  "zh": "Mackay型",
+  "note": "一种特定的准晶体结构类型",
+  "syllabus": "结构化学·晶体结构",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "emergent magnetic ground states": {
+  "en": "emergent magnetic ground states",
+  "zh": "涌现磁基态",
+  "note": "在复杂系统中自发形成的磁有序状态",
+  "syllabus": "结构化学·磁性",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "correlation effects": {
+  "en": "correlation effects",
+  "zh": "关联效应",
+  "note": "粒子间相互作用导致的集体行为",
+  "syllabus": "结构化学·磁性",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "valence electron concentration": {
+  "en": "valence electron concentration",
+  "zh": "价电子浓度",
+  "note": "衡量原子中价电子数量的指标，常用于描述金属间化合物的性质",
+  "syllabus": "无机化学·金属键与晶体结构",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "intermetallic compounds": {
+  "en": "intermetallic compounds",
+  "zh": "金属间化合物",
+  "note": "由两种或两种以上金属元素按一定比例组成的化合物",
+  "syllabus": "无机化学·金属键与晶体结构",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "body-centred cubic structures": {
+  "en": "body-centred cubic structures",
+  "zh": "体心立方结构",
+  "note": "一种常见的晶体堆积方式，原子排列在立方体的中心和八个顶点",
+  "syllabus": "无机化学·晶体结构",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "hexagonal close-packed phases": {
+  "en": "hexagonal close-packed phases",
+  "zh": "六方最密堆积相",
+  "note": "原子在六方晶格中呈最紧密堆积的方式",
+  "syllabus": "无机化学·晶体结构",
+  "count": 1,
+  "last": "2027-01-02"
+ },
+ "phase stability": {
+  "en": "phase stability",
+  "zh": "相稳定性",
+  "note": "物质在不同条件下保持其特定相态（如晶体结构）的能力",
+  "syllabus": "无机化学·物质结构与性质",
+  "count": 1,
+  "last": "2027-01-02"
  }
 }
